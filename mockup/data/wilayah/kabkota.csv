@@ -1,0 +1,515 @@
+kode,nama,kode_provinsi,kode_lama
+1101,Simeulue,11,1101
+1102,Aceh Singkil,11,1102
+1103,Aceh Selatan,11,1103
+1104,Aceh Tenggara,11,1104
+1105,Aceh Timur,11,1105
+1106,Aceh Tengah,11,1106
+1107,Aceh Barat,11,1107
+1108,Aceh Besar,11,1108
+1109,Pidie,11,1109
+1110,Bireuen,11,1110
+1111,Aceh Utara,11,1111
+1112,Aceh Barat Daya,11,1112
+1113,Gayo Lues,11,1113
+1114,Aceh Tamiang,11,1114
+1115,Nagan Raya,11,1115
+1116,Aceh Jaya,11,1116
+1117,Bener Meriah,11,1117
+1118,Pidie Jaya,11,1118
+1171,Kota Banda Aceh,11,1171
+1172,Kota Sabang,11,1172
+1173,Kota Langsa,11,1173
+1174,Kota Lhokseumawe,11,1174
+1175,Kota Subulussalam,11,1175
+1201,Nias,12,1201
+1202,Mandailing Natal,12,1202
+1203,Tapanuli Selatan,12,1203
+1204,Tapanuli Tengah,12,1204
+1205,Tapanuli Utara,12,1205
+1206,Toba Samosir,12,1206
+1207,Labuhan Batu,12,1207
+1208,Asahan,12,1208
+1209,Simalungun,12,1209
+1210,Dairi,12,1210
+1211,Karo,12,1211
+1212,Deli Serdang,12,1212
+1213,Langkat,12,1213
+1214,Nias Selatan,12,1214
+1215,Humbang Hasundutan,12,1215
+1216,Pakpak Bharat,12,1216
+1217,Samosir,12,1217
+1218,Serdang Bedagai,12,1218
+1219,Batu Bara,12,1219
+1220,Padang Lawas Utara,12,1220
+1221,Padang Lawas,12,1221
+1222,Labuhan Batu Selatan,12,1222
+1223,Labuhan Batu Utara,12,1223
+1224,Nias Utara,12,1224
+1225,Nias Barat,12,1225
+1271,Kota Sibolga,12,1271
+1272,Kota Tanjung Balai,12,1272
+1273,Kota Pematang Siantar,12,1273
+1274,Kota Tebing Tinggi,12,1274
+1275,Kota Medan,12,1275
+1276,Kota Binjai,12,1276
+1277,Kota Padangsidimpuan,12,1277
+1278,Kota Gunungsitoli,12,1278
+1301,Kepulauan Mentawai,13,1301
+1302,Pesisir Selatan,13,1302
+1303,Solok,13,1303
+1304,Sijunjung,13,1304
+1305,Tanah Datar,13,1305
+1306,Padang Pariaman,13,1306
+1307,Agam,13,1307
+1308,Lima Puluh Kota,13,1308
+1309,Pasaman,13,1309
+1310,Solok Selatan,13,1310
+1311,Dharmasraya,13,1311
+1312,Pasaman Barat,13,1312
+1371,Kota Padang,13,1371
+1372,Kota Solok,13,1372
+1373,Kota Sawah Lunto,13,1373
+1374,Kota Padang Panjang,13,1374
+1375,Kota Bukittinggi,13,1375
+1376,Kota Payakumbuh,13,1376
+1377,Kota Pariaman,13,1377
+1401,Kuantan Singingi,14,1401
+1402,Indragiri Hulu,14,1402
+1403,Indragiri Hilir,14,1403
+1404,Pelalawan,14,1404
+1405,Siak,14,1405
+1406,Kampar,14,1406
+1407,Rokan Hulu,14,1407
+1408,Bengkalis,14,1408
+1409,Rokan Hilir,14,1409
+1410,Kepulauan Meranti,14,1410
+1471,Kota Pekanbaru,14,1471
+1473,Kota Dumai,14,1473
+1501,Kerinci,15,1501
+1502,Merangin,15,1502
+1503,Sarolangun,15,1503
+1504,Batang Hari,15,1504
+1505,Muaro Jambi,15,1505
+1506,Tanjung Jabung Timur,15,1506
+1507,Tanjung Jabung Barat,15,1507
+1508,Tebo,15,1508
+1509,Bungo,15,1509
+1571,Kota Jambi,15,1571
+1572,Kota Sungai Penuh,15,1572
+1601,Ogan Komering Ulu,16,1601
+1602,Ogan Komering Ilir,16,1602
+1603,Muara Enim,16,1603
+1604,Lahat,16,1604
+1605,Musi Rawas,16,1605
+1606,Musi Banyuasin,16,1606
+1607,Banyu Asin,16,1607
+1608,Ogan Komering Ulu Selatan,16,1608
+1609,Ogan Komering Ulu Timur,16,1609
+1610,Ogan Ilir,16,1610
+1611,Empat Lawang,16,1611
+1612,Penukal Abab Lematang Ilir,16,1612
+1613,Musi Rawas Utara,16,1613
+1671,Kota Palembang,16,1671
+1672,Kota Prabumulih,16,1672
+1673,Kota Pagar Alam,16,1673
+1674,Kota Lubuklinggau,16,1674
+1701,Bengkulu Selatan,17,1701
+1702,Rejang Lebong,17,1702
+1703,Bengkulu Utara,17,1703
+1704,Kaur,17,1704
+1705,Seluma,17,1705
+1706,Mukomuko,17,1706
+1707,Lebong,17,1707
+1708,Kepahiang,17,1708
+1709,Bengkulu Tengah,17,1709
+1771,Kota Bengkulu,17,1771
+1801,Lampung Barat,18,1801
+1802,Tanggamus,18,1802
+1803,Lampung Selatan,18,1803
+1804,Lampung Timur,18,1804
+1805,Lampung Tengah,18,1805
+1806,Lampung Utara,18,1806
+1807,Way Kanan,18,1807
+1808,Tulangbawang,18,1808
+1809,Pesawaran,18,1809
+1810,Pringsewu,18,1810
+1811,Mesuji,18,1811
+1812,Tulang Bawang Barat,18,1812
+1813,Pesisir Barat,18,1813
+1871,Kota Bandar Lampung,18,1871
+1872,Kota Metro,18,1872
+1901,Bangka,19,1901
+1902,Belitung,19,1902
+1903,Bangka Barat,19,1903
+1904,Bangka Tengah,19,1904
+1905,Bangka Selatan,19,1905
+1906,Belitung Timur,19,1906
+1971,Kota Pangkal Pinang,19,1971
+2101,Karimun,21,2101
+2102,Bintan,21,2102
+2103,Natuna,21,2103
+2104,Lingga,21,2104
+2105,Kepulauan Anambas,21,2105
+2171,Kota Batam,21,2171
+2172,Kota Tanjung Pinang,21,2172
+3101,Kepulauan Seribu,31,3101
+3171,Kota Jakarta Selatan,31,3171
+3172,Kota Jakarta Timur,31,3172
+3173,Kota Jakarta Pusat,31,3173
+3174,Kota Jakarta Barat,31,3174
+3175,Kota Jakarta Utara,31,3175
+3201,Bogor,32,3201
+3202,Sukabumi,32,3202
+3203,Cianjur,32,3203
+3204,Bandung,32,3204
+3205,Garut,32,3205
+3206,Tasikmalaya,32,3206
+3207,Ciamis,32,3207
+3208,Kuningan,32,3208
+3209,Cirebon,32,3209
+3210,Majalengka,32,3210
+3211,Sumedang,32,3211
+3212,Indramayu,32,3212
+3213,Subang,32,3213
+3214,Purwakarta,32,3214
+3215,Karawang,32,3215
+3216,Bekasi,32,3216
+3217,Bandung Barat,32,3217
+3218,Pangandaran,32,3218
+3271,Kota Bogor,32,3271
+3272,Kota Sukabumi,32,3272
+3273,Kota Bandung,32,3273
+3274,Kota Cirebon,32,3274
+3275,Kota Bekasi,32,3275
+3276,Kota Depok,32,3276
+3277,Kota Cimahi,32,3277
+3278,Kota Tasikmalaya,32,3278
+3279,Kota Banjar,32,3279
+3301,Cilacap,33,3301
+3302,Banyumas,33,3302
+3303,Purbalingga,33,3303
+3304,Banjarnegara,33,3304
+3305,Kebumen,33,3305
+3306,Purworejo,33,3306
+3307,Wonosobo,33,3307
+3308,Magelang,33,3308
+3309,Boyolali,33,3309
+3310,Klaten,33,3310
+3311,Sukoharjo,33,3311
+3312,Wonogiri,33,3312
+3313,Karanganyar,33,3313
+3314,Sragen,33,3314
+3315,Grobogan,33,3315
+3316,Blora,33,3316
+3317,Rembang,33,3317
+3318,Pati,33,3318
+3319,Kudus,33,3319
+3320,Jepara,33,3320
+3321,Demak,33,3321
+3322,Semarang,33,3322
+3323,Temanggung,33,3323
+3324,Kendal,33,3324
+3325,Batang,33,3325
+3326,Pekalongan,33,3326
+3327,Pemalang,33,3327
+3328,Tegal,33,3328
+3329,Brebes,33,3329
+3371,Kota Magelang,33,3371
+3372,Kota Surakarta,33,3372
+3373,Kota Salatiga,33,3373
+3374,Kota Semarang,33,3374
+3375,Kota Pekalongan,33,3375
+3376,Kota Tegal,33,3376
+3401,Kulon Progo,34,3401
+3402,Bantul,34,3402
+3403,Gunung Kidul,34,3403
+3404,Sleman,34,3404
+3471,Kota Yogyakarta,34,3471
+3501,Pacitan,35,3501
+3502,Ponorogo,35,3502
+3503,Trenggalek,35,3503
+3504,Tulungagung,35,3504
+3505,Blitar,35,3505
+3506,Kediri,35,3506
+3507,Malang,35,3507
+3508,Lumajang,35,3508
+3509,Jember,35,3509
+3510,Banyuwangi,35,3510
+3511,Bondowoso,35,3511
+3512,Situbondo,35,3512
+3513,Probolinggo,35,3513
+3514,Pasuruan,35,3514
+3515,Sidoarjo,35,3515
+3516,Mojokerto,35,3516
+3517,Jombang,35,3517
+3518,Nganjuk,35,3518
+3519,Madiun,35,3519
+3520,Magetan,35,3520
+3521,Ngawi,35,3521
+3522,Bojonegoro,35,3522
+3523,Tuban,35,3523
+3524,Lamongan,35,3524
+3525,Gresik,35,3525
+3526,Bangkalan,35,3526
+3527,Sampang,35,3527
+3528,Pamekasan,35,3528
+3529,Sumenep,35,3529
+3571,Kota Kediri,35,3571
+3572,Kota Blitar,35,3572
+3573,Kota Malang,35,3573
+3574,Kota Probolinggo,35,3574
+3575,Kota Pasuruan,35,3575
+3576,Kota Mojokerto,35,3576
+3577,Kota Madiun,35,3577
+3578,Kota Surabaya,35,3578
+3579,Kota Batu,35,3579
+3601,Pandeglang,36,3601
+3602,Lebak,36,3602
+3603,Tangerang,36,3603
+3604,Serang,36,3604
+3671,Kota Tangerang,36,3671
+3672,Kota Cilegon,36,3672
+3673,Kota Serang,36,3673
+3674,Kota Tangerang Selatan,36,3674
+5101,Jembrana,51,5101
+5102,Tabanan,51,5102
+5103,Badung,51,5103
+5104,Gianyar,51,5104
+5105,Klungkung,51,5105
+5106,Bangli,51,5106
+5107,Karangasem,51,5107
+5108,Buleleng,51,5108
+5171,Kota Denpasar,51,5171
+5201,Lombok Barat,52,5201
+5202,Lombok Tengah,52,5202
+5203,Lombok Timur,52,5203
+5204,Sumbawa,52,5204
+5205,Dompu,52,5205
+5206,Bima,52,5206
+5207,Sumbawa Barat,52,5207
+5208,Lombok Utara,52,5208
+5271,Kota Mataram,52,5271
+5272,Kota Bima,52,5272
+5301,Sumba Barat,53,5301
+5302,Sumba Timur,53,5302
+5303,Kupang,53,5303
+5304,Timor Tengah Selatan,53,5304
+5305,Timor Tengah Utara,53,5305
+5306,Belu,53,5306
+5307,Alor,53,5307
+5308,Lembata,53,5308
+5309,Flores Timur,53,5309
+5310,Sikka,53,5310
+5311,Ende,53,5311
+5312,Ngada,53,5312
+5313,Manggarai,53,5313
+5314,Rote Ndao,53,5314
+5315,Manggarai Barat,53,5315
+5316,Sumba Tengah,53,5316
+5317,Sumba Barat Daya,53,5317
+5318,Nagekeo,53,5318
+5319,Manggarai Timur,53,5319
+5320,Sabu Raijua,53,5320
+5321,Malaka,53,5321
+5371,Kota Kupang,53,5371
+6101,Sambas,61,6101
+6102,Bengkayang,61,6102
+6103,Landak,61,6103
+6104,Mempawah,61,6104
+6105,Sanggau,61,6105
+6106,Ketapang,61,6106
+6107,Sintang,61,6107
+6108,Kapuas Hulu,61,6108
+6109,Sekadau,61,6109
+6110,Melawi,61,6110
+6111,Kayong Utara,61,6111
+6112,Kubu Raya,61,6112
+6171,Kota Pontianak,61,6171
+6172,Kota Singkawang,61,6172
+6201,Kotawaringin Barat,62,6201
+6202,Kotawaringin Timur,62,6202
+6203,Kapuas,62,6203
+6204,Barito Selatan,62,6204
+6205,Barito Utara,62,6205
+6206,Sukamara,62,6206
+6207,Lamandau,62,6207
+6208,Seruyan,62,6208
+6209,Katingan,62,6209
+6210,Pulang Pisau,62,6210
+6211,Gunung Mas,62,6211
+6212,Barito Timur,62,6212
+6213,Murung Raya,62,6213
+6271,Kota Palangka Raya,62,6271
+6301,Tanah Laut,63,6301
+6302,Kota Baru,63,6302
+6303,Banjar,63,6303
+6304,Barito Kuala,63,6304
+6305,Tapin,63,6305
+6306,Hulu Sungai Selatan,63,6306
+6307,Hulu Sungai Tengah,63,6307
+6308,Hulu Sungai Utara,63,6308
+6309,Tabalong,63,6309
+6310,Tanah Bumbu,63,6310
+6311,Balangan,63,6311
+6371,Kota Banjarmasin,63,6371
+6372,Kota Banjar Baru,63,6372
+6401,Paser,64,6401
+6402,Kutai Barat,64,6402
+6403,Kutai Kartanegara,64,6403
+6404,Kutai Timur,64,6404
+6405,Berau,64,6405
+6409,Penajam Paser Utara,64,6409
+6411,Mahakam Ulu,64,6411
+6471,Kota Balikpapan,64,6471
+6472,Kota Samarinda,64,6472
+6474,Kota Bontang,64,6474
+6501,Malinau,65,6501
+6502,Bulungan,65,6502
+6503,Tana Tidung,65,6503
+6504,Nunukan,65,6504
+6571,Kota Tarakan,65,6571
+7101,Bolaang Mongondow,71,7101
+7102,Minahasa,71,7102
+7103,Kepulauan Sangihe,71,7103
+7104,Kepulauan Talaud,71,7104
+7105,Minahasa Selatan,71,7105
+7106,Minahasa Utara,71,7106
+7107,Bolaang Mongondow Utara,71,7107
+7108,Siau Tagulandang Biaro,71,7108
+7109,Minahasa Tenggara,71,7109
+7110,Bolaang Mongondow Selatan,71,7110
+7111,Bolaang Mongondow Timur,71,7111
+7171,Kota Manado,71,7171
+7172,Kota Bitung,71,7172
+7173,Kota Tomohon,71,7173
+7174,Kota Kotamobagu,71,7174
+7201,Banggai Kepulauan,72,7201
+7202,Banggai,72,7202
+7203,Morowali,72,7203
+7204,Poso,72,7204
+7205,Donggala,72,7205
+7206,Toli-Toli,72,7206
+7207,Buol,72,7207
+7208,Parigi Moutong,72,7208
+7209,Tojo Una-Una,72,7209
+7210,Sigi,72,7210
+7211,Banggai Laut,72,7211
+7212,Morowali Utara,72,7212
+7271,Kota Palu,72,7271
+7301,Kepulauan Selayar,73,7301
+7302,Bulukumba,73,7302
+7303,Bantaeng,73,7303
+7304,Jeneponto,73,7304
+7305,Takalar,73,7305
+7306,Gowa,73,7306
+7307,Sinjai,73,7307
+7308,Maros,73,7308
+7309,Pangkajene dan Kepulauan,73,7309
+7310,Barru,73,7310
+7311,Bone,73,7311
+7312,Soppeng,73,7312
+7313,Wajo,73,7313
+7314,Sidenreng Rappang,73,7314
+7315,Pinrang,73,7315
+7316,Enrekang,73,7316
+7317,Luwu,73,7317
+7318,Tana Toraja,73,7318
+7322,Luwu Utara,73,7322
+7325,Luwu Timur,73,7325
+7326,Toraja Utara,73,7326
+7371,Kota Makassar,73,7371
+7372,Kota Parepare,73,7372
+7373,Kota Palopo,73,7373
+7401,Buton,74,7401
+7402,Muna,74,7402
+7403,Konawe,74,7403
+7404,Kolaka,74,7404
+7405,Konawe Selatan,74,7405
+7406,Bombana,74,7406
+7407,Wakatobi,74,7407
+7408,Kolaka Utara,74,7408
+7409,Buton Utara,74,7409
+7410,Konawe Utara,74,7410
+7411,Kolaka Timur,74,7411
+7412,Konawe Kepulauan,74,7412
+7413,Muna Barat,74,7413
+7414,Buton Tengah,74,7414
+7415,Buton Selatan,74,7415
+7471,Kota Kendari,74,7471
+7472,Kota Baubau,74,7472
+7501,Boalemo,75,7501
+7502,Gorontalo,75,7502
+7503,Pohuwato,75,7503
+7504,Bone Bolango,75,7504
+7505,Gorontalo Utara,75,7505
+7571,Kota Gorontalo,75,7571
+7601,Majene,76,7601
+7602,Polewali Mandar,76,7602
+7603,Mamasa,76,7603
+7604,Mamuju,76,7604
+7605,Mamuju Utara,76,7605
+7606,Mamuju Tengah,76,7606
+8101,Maluku Tenggara Barat,81,8101
+8102,Maluku Tenggara,81,8102
+8103,Maluku Tengah,81,8103
+8104,Buru,81,8104
+8105,Kepulauan Aru,81,8105
+8106,Seram Bagian Barat,81,8106
+8107,Seram Bagian Timur,81,8107
+8108,Maluku Barat Daya,81,8108
+8109,Buru Selatan,81,8109
+8171,Kota Ambon,81,8171
+8172,Kota Tual,81,8172
+8201,Halmahera Barat,82,8201
+8202,Halmahera Tengah,82,8202
+8203,Kepulauan Sula,82,8203
+8204,Halmahera Selatan,82,8204
+8205,Halmahera Utara,82,8205
+8206,Halmahera Timur,82,8206
+8207,Pulau Morotai,82,8207
+8208,Pulau Taliabu,82,8208
+8271,Kota Ternate,82,8271
+8272,Kota Tidore Kepulauan,82,8272
+9101,Fakfak,91,9101
+9102,Kaimana,91,9102
+9103,Teluk Wondama,91,9103
+9104,Teluk Bintuni,91,9104
+9105,Manokwari,91,9105
+9111,Manokwari Selatan,91,9111
+9112,Pegunungan Arfak,91,9112
+9201,Raja Ampat,92,9108
+9202,Sorong,92,9107
+9203,Sorong Selatan,92,9106
+9204,Maybrat,92,9110
+9205,Tambrauw,92,9109
+9271,Kota Sorong,92,9171
+9403,Jayapura,94,9403
+9408,Kepulauan Yapen,94,9408
+9409,Biak Numfor,94,9409
+9419,Sarmi,94,9419
+9420,Keerom,94,9420
+9426,Waropen,94,9426
+9427,Supiori,94,9427
+9428,Mamberamo Raya,94,9428
+9471,Kota Jayapura,94,9471
+9501,Merauke,95,9401
+9502,Boven Digoel,95,9413
+9503,Mappi,95,9414
+9504,Asmat,95,9415
+9601,Mimika,96,9412
+9602,Dogiyai,96,9434
+9603,Deiyai,96,9436
+9604,Nabire,96,9404
+9605,Paniai,96,9410
+9606,Intan Jaya,96,9435
+9607,Puncak,96,9433
+9608,Puncak Jaya,96,9411
+9701,Nduga,97,9429
+9702,Jayawijaya,97,9402
+9703,Lanny Jaya,97,9430
+9704,Tolikara,97,9418
+9705,Mamberamo Tengah,97,9431
+9706,Yalimo,97,9432
+9707,Yahukimo,97,9416
+9708,Pegunungan Bintang,97,9417

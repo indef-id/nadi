@@ -1,0 +1,8 @@
+kode,level,n_wilayah,n_baris,awal,akhir,pembaruan,sumber_terbaru,ukuran_kb
+inflasi_umum_yoy,negara,1,107,2018-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1709+2261 disambung dengan m-to-m var 1, y-on-y resmi var 2263, diambil 2026-12-19",15
+ihk_umum,negara,1,107,2018-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1709+2261 disambung dengan m-to-m var 1, diambil 2026-12-19",12
+ntp_provinsi,provinsi,38,3370,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1741, diambil 2026-12-19",288
+ntp_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1741, diambil 2026-12-19",8
+inflasi_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2263, diambil 2026-12-19",112
+inflasi_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2249, diambil 2026-12-19",439
+pdb_konsumsi_rt_yoy,negara,1,67,2010-01,2026-07,2026-12-19,"BPS, WebAPI BPS var 108, diambil 2026-12-19",6

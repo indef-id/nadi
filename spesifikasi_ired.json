@@ -1,0 +1,250 @@
+{
+ "dibangkitkan_dari": "config/ired_spec.yaml + config/sources.yaml",
+ "periode_dasar": {
+  "start": "2019-01-01",
+  "end": "2019-12-01"
+ },
+ "mulai": "2018-01-01",
+ "bobot": {
+  "alpha": 0.5,
+  "omega_k": 0.6
+ },
+ "pilar": {
+  "A": {
+   "name": "Aktivitas Riil",
+   "subindex": "kondisi"
+  },
+  "B": {
+   "name": "Daya Beli",
+   "subindex": "kondisi"
+  },
+  "C": {
+   "name": "Ekspektasi",
+   "subindex": "ekspektasi"
+  }
+ },
+ "komponen": [
+  {
+   "series": "ntl_national",
+   "nama": "Radiansi cahaya malam (NASA Black Marble VNP46A3), rata-rata nasional",
+   "pilar": "A",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "NASA LAADS DAAC",
+   "status": "perlu_akses"
+  },
+  {
+   "series": "no2_national_dw",
+   "nama": "Kolom troposferik NO2 Sentinel-5P, deweathered",
+   "pilar": "A",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "ESA Copernicus via Google Earth Engine",
+   "status": "perlu_akses"
+  },
+  {
+   "series": "penjualan_mobil",
+   "nama": "Penjualan mobil (wholesales)",
+   "pilar": "A",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "Gaikindo",
+   "status": "manual"
+  },
+  {
+   "series": "penjualan_motor",
+   "nama": "Penjualan sepeda motor",
+   "pilar": "A",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": false,
+   "sumber": "AISI",
+   "status": "manual"
+  },
+  {
+   "series": "penjualan_semen",
+   "nama": "Penjualan semen domestik",
+   "pilar": "A",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": false,
+   "sumber": "Asosiasi Semen Indonesia",
+   "status": "manual"
+  },
+  {
+   "series": "penjualan_listrik",
+   "nama": "Penjualan listrik PLN",
+   "pilar": "A",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": false,
+   "sumber": "PLN",
+   "status": "manual"
+  },
+  {
+   "series": "inflasi_umum_yoy",
+   "nama": "Inflasi umum y-on-y (nasional)",
+   "pilar": "B",
+   "arah": -1,
+   "transformasi": "rate",
+   "penyesuaian_musiman": false,
+   "mvp": true,
+   "sumber": "BPS",
+   "status": "siap"
+  },
+  {
+   "series": "inflasi_bergejolak_yoy",
+   "nama": "Inflasi komponen bergejolak y-on-y (nasional)",
+   "pilar": "B",
+   "arah": -1,
+   "transformasi": "rate",
+   "penyesuaian_musiman": false,
+   "mvp": true,
+   "sumber": "BPS",
+   "status": "perlu_id"
+  },
+  {
+   "series": "ntp_nasional",
+   "nama": "Nilai Tukar Petani nasional",
+   "pilar": "B",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "BPS",
+   "status": "siap"
+  },
+  {
+   "series": "upah_riil_buruh_tani",
+   "nama": "Upah riil buruh tani (Rp/hari)",
+   "pilar": "B",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "BPS",
+   "status": "perlu_id"
+  },
+  {
+   "series": "upah_riil_buruh_bangunan",
+   "nama": "Upah riil buruh bangunan (Rp/hari)",
+   "pilar": "B",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "BPS",
+   "status": "perlu_id"
+  },
+  {
+   "series": "ipr_penjualan_eceran",
+   "nama": "Indeks Riil Penjualan (Survei Penjualan Eceran BI)",
+   "pilar": "B",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "Bank Indonesia",
+   "status": "perlu_id"
+  },
+  {
+   "series": "pindar_twp90",
+   "nama": "TWP90 pinjaman daring (nasional)",
+   "pilar": "B",
+   "arah": -1,
+   "transformasi": "rate",
+   "penyesuaian_musiman": false,
+   "mvp": true,
+   "sumber": "OJK",
+   "status": "perlu_id"
+  },
+  {
+   "series": "simpanan_kecil_lps",
+   "nama": "Simpanan nominal di bawah Rp100 juta",
+   "pilar": "B",
+   "arah": 1,
+   "transformasi": "pct_yoy",
+   "penyesuaian_musiman": true,
+   "mvp": false,
+   "sumber": "LPS",
+   "status": "manual"
+  },
+  {
+   "series": "iek_bi",
+   "nama": "Indeks Ekspektasi Konsumen (Survei Konsumen BI)",
+   "pilar": "C",
+   "arah": 1,
+   "transformasi": "level",
+   "penyesuaian_musiman": false,
+   "mvp": true,
+   "sumber": "Bank Indonesia",
+   "status": "perlu_id"
+  },
+  {
+   "series": "continuum_sentimen",
+   "nama": "Indeks sentimen ekonomi rumah tangga (Continuum)",
+   "pilar": "C",
+   "arah": 1,
+   "transformasi": "level",
+   "penyesuaian_musiman": false,
+   "mvp": true,
+   "sumber": "Continuum INDEF",
+   "status": "perlu_akses"
+  },
+  {
+   "series": "continuum_kekhawatiran",
+   "nama": "Pangsa percakapan kekhawatiran ekonomi (Continuum)",
+   "pilar": "C",
+   "arah": -1,
+   "transformasi": "level",
+   "penyesuaian_musiman": false,
+   "mvp": true,
+   "sumber": "Continuum INDEF",
+   "status": "perlu_akses"
+  },
+  {
+   "series": "gtrends_lowongan",
+   "nama": "Pencarian \"lowongan kerja\"",
+   "pilar": "C",
+   "arah": -1,
+   "transformasi": "level",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "Google Trends",
+   "status": "perlu_akses"
+  },
+  {
+   "series": "gtrends_pinjol",
+   "nama": "Pencarian \"pinjaman online\"",
+   "pilar": "C",
+   "arah": -1,
+   "transformasi": "level",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "Google Trends",
+   "status": "perlu_akses"
+  },
+  {
+   "series": "gtrends_gadai",
+   "nama": "Pencarian \"gadai\"",
+   "pilar": "C",
+   "arah": -1,
+   "transformasi": "level",
+   "penyesuaian_musiman": true,
+   "mvp": true,
+   "sumber": "Google Trends",
+   "status": "perlu_akses"
+  }
+ ],
+ "target_triwulanan": "pdb_konsumsi_rt_yoy",
+ "min_komponen_per_pilar": 1
+}

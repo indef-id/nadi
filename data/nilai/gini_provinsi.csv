@@ -1,0 +1,1066 @@
+kode_wilayah,nama_wilayah,level,tahun,bulan,nilai,sumber,catatan
+11,Aceh,provinsi,2010,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2011,3,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2011,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2012,3,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2012,9,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2013,3,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2013,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2014,3,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2014,9,0.337,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2015,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2015,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2016,3,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2016,9,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2017,3,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2017,9,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2018,3,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2018,9,0.318,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2019,3,0.319,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2019,9,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2020,3,0.323,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2020,9,0.319,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2021,3,0.324,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2021,9,0.323,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2022,3,0.311,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2022,9,0.291,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2023,3,0.296,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2024,3,0.294,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2024,9,0.294,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2025,3,0.282,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+11,Aceh,provinsi,2025,9,0.274,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+11,Aceh,provinsi,2026,3,0.275,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2010,3,0.346,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2011,3,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2011,9,0.305,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2012,3,0.332,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2012,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2013,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2013,9,0.328,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2014,3,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2014,9,0.31,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2015,3,0.336,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2015,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2016,3,0.319,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2016,9,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2017,3,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2017,9,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2018,3,0.318,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2018,9,0.311,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2019,3,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2019,9,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2020,3,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2020,9,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2021,3,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2021,9,0.313,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2022,3,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2022,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2023,3,0.309,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2024,3,0.297,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2024,9,0.306,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2025,3,0.295,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+12,Sumatera Utara,provinsi,2025,9,0.283,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+12,Sumatera Utara,provinsi,2026,3,0.278,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2010,3,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2011,3,0.353,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2011,9,0.332,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2012,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2012,9,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2013,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2013,9,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2014,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2014,9,0.332,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2015,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2015,9,0.319,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2016,3,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2016,9,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2017,3,0.318,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2017,9,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2018,3,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2018,9,0.305,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2019,3,0.306,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2019,9,0.307,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2020,3,0.305,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2020,9,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2021,3,0.306,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2021,9,0.3,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2022,3,0.3,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2022,9,0.292,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2023,3,0.28,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2024,3,0.283,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2024,9,0.287,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2025,3,0.282,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+13,Sumatera Barat,provinsi,2025,9,0.28,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+13,Sumatera Barat,provinsi,2026,3,0.285,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2010,3,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2011,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2011,9,0.324,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2012,3,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2012,9,0.383,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2013,3,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2013,9,0.393,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2014,3,0.353,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2014,9,0.379,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2015,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2015,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2016,3,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2016,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2017,3,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2017,9,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2018,3,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2018,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2019,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2019,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2020,3,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2020,9,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2021,3,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2021,9,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2022,3,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2022,9,0.323,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2023,3,0.324,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2024,3,0.307,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2024,9,0.306,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2025,3,0.307,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+14,Riau,provinsi,2025,9,0.304,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+14,Riau,provinsi,2026,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2010,3,0.304,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2011,3,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2011,9,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2012,3,0.345,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2012,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2013,3,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2013,9,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2014,3,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2014,9,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2015,3,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2015,9,0.344,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2016,3,0.349,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2016,9,0.346,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2017,3,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2017,9,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2018,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2018,9,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2019,3,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2019,9,0.324,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2020,3,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2020,9,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2021,3,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2021,9,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2022,3,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2022,9,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2023,3,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2024,3,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2024,9,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2025,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+15,Jambi,provinsi,2025,9,0.291,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+15,Jambi,provinsi,2026,3,0.305,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2010,3,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2011,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2011,9,0.401,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2012,3,0.396,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2012,9,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2013,3,0.383,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2013,9,0.375,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2014,3,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2014,9,0.381,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2015,3,0.36,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2015,9,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2016,3,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2016,9,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2017,3,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2017,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2018,3,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2018,9,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2019,3,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2019,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2020,3,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2020,9,0.338,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2021,3,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2021,9,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2022,3,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2022,9,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2023,3,0.338,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2024,3,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2024,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2025,3,0.311,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+16,Sumatera Selatan,provinsi,2025,9,0.298,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+16,Sumatera Selatan,provinsi,2026,3,0.285,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2010,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2011,3,0.36,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2011,9,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2012,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2012,9,0.36,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2013,3,0.386,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2013,9,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2014,3,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2014,9,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2015,3,0.376,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2015,9,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2016,3,0.357,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2016,9,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2017,3,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2017,9,0.349,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2018,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2018,9,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2019,3,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2019,9,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2020,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2020,9,0.323,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2021,3,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2021,9,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2022,3,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2022,9,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2023,3,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2024,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2024,9,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2025,3,0.349,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+17,Bengkulu,provinsi,2025,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+17,Bengkulu,provinsi,2026,3,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2010,3,0.36,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2011,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2011,9,0.322,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2012,3,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2012,9,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2013,3,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2013,9,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2014,3,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2014,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2015,3,0.376,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2015,9,0.352,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2016,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2016,9,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2017,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2017,9,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2018,3,0.346,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2018,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2019,3,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2019,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2020,3,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2020,9,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2021,3,0.323,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2021,9,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2022,3,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2022,9,0.313,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2023,3,0.324,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2024,3,0.302,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2024,9,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2025,3,0.292,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+18,Lampung,provinsi,2025,9,0.287,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+18,Lampung,provinsi,2026,3,0.29,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2010,3,0.296,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2011,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2011,9,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2012,3,0.294,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2012,9,0.311,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2013,3,0.313,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2013,9,0.307,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2014,3,0.303,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2014,9,0.295,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2015,3,0.283,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2015,9,0.275,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2016,3,0.275,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2016,9,0.288,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2017,3,0.282,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2017,9,0.276,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2018,3,0.281,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2018,9,0.272,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2019,3,0.269,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2019,9,0.262,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2020,3,0.262,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2020,9,0.257,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2021,3,0.256,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2021,9,0.247,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2022,3,0.236,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2022,9,0.255,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2023,3,0.245,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2024,3,0.244,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2024,9,0.235,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2025,3,0.222,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2025,9,0.214,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2026,3,0.214,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2010,3,0.293,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2011,3,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2011,9,0.379,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2012,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2012,9,0.393,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2013,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2013,9,0.38,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2014,3,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2014,9,0.437,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2015,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2015,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2016,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2016,9,0.352,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2017,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2017,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2018,3,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2018,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2019,3,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2019,9,0.337,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2020,3,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2020,9,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2021,3,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2021,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2022,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2022,9,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2023,3,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2024,3,0.349,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2024,9,0.357,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2025,3,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+21,Kepulauan Riau,provinsi,2025,9,0.385,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+21,Kepulauan Riau,provinsi,2026,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2010,3,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2011,3,0.438,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2011,9,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2012,3,0.421,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2012,9,0.437,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2013,3,0.433,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2013,9,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2014,3,0.431,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2014,9,0.436,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2015,3,0.431,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2015,9,0.421,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2016,3,0.411,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2016,9,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2017,3,0.413,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2017,9,0.409,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2018,3,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2018,9,0.39,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2019,3,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2019,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2020,3,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2020,9,0.4,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2021,3,0.409,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2021,9,0.411,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2022,3,0.423,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2022,9,0.412,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2023,3,0.431,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2024,3,0.423,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2024,9,0.431,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2025,3,0.441,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+31,DKI Jakarta,provinsi,2025,9,0.423,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+31,DKI Jakarta,provinsi,2026,3,0.435,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2010,3,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2011,3,0.411,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2011,9,0.38,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2012,3,0.412,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2012,9,0.422,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2013,3,0.411,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2013,9,0.406,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2014,3,0.413,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2014,9,0.398,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2015,3,0.415,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2015,9,0.426,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2016,3,0.413,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2016,9,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2017,3,0.403,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2017,9,0.393,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2018,3,0.407,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2018,9,0.405,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2019,3,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2019,9,0.398,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2020,3,0.403,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2020,9,0.398,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2021,3,0.412,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2021,9,0.406,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2022,3,0.417,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2022,9,0.412,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2023,3,0.425,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2024,3,0.421,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2024,9,0.428,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2025,3,0.416,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+32,Jawa Barat,provinsi,2025,9,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+32,Jawa Barat,provinsi,2026,3,0.413,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2010,3,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2011,3,0.383,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2011,9,0.357,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2012,3,0.383,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2012,9,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2013,3,0.387,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2013,9,0.39,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2014,3,0.376,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2014,9,0.388,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2015,3,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2015,9,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2016,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2016,9,0.357,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2017,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2017,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2018,3,0.378,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2018,9,0.357,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2019,3,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2019,9,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2020,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2020,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2021,3,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2021,9,0.368,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2022,3,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2022,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2023,3,0.369,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2024,3,0.367,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2024,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2025,3,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+33,Jawa Tengah,provinsi,2025,9,0.35,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+33,Jawa Tengah,provinsi,2026,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2010,3,0.407,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2011,3,0.401,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2011,9,0.423,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2012,3,0.434,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2012,9,0.449,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2013,3,0.439,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2013,9,0.416,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2014,3,0.419,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2014,9,0.435,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2015,3,0.433,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2015,9,0.42,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2016,3,0.42,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2016,9,0.425,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2017,3,0.432,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2017,9,0.44,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2018,3,0.441,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2018,9,0.422,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2019,3,0.423,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2019,9,0.428,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2020,3,0.434,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2020,9,0.437,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2021,3,0.441,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2021,9,0.436,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2022,3,0.439,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2022,9,0.459,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2023,3,0.449,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2024,3,0.435,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2024,9,0.428,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2025,3,0.426,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2025,9,0.414,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2026,3,0.411,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2010,3,0.337,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2011,3,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2011,9,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2012,3,0.357,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2012,9,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2013,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2013,9,0.368,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2014,3,0.369,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2014,9,0.403,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2015,3,0.415,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2015,9,0.403,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2016,3,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2016,9,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2017,3,0.396,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2017,9,0.415,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2018,3,0.379,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2018,9,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2019,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2019,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2020,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2020,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2021,3,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2021,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2022,3,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2022,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2023,3,0.387,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2024,3,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2024,9,0.373,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2025,3,0.369,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+35,Jawa Timur,provinsi,2025,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+35,Jawa Timur,provinsi,2026,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2010,3,0.419,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2011,3,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2011,9,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2012,3,0.387,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2012,9,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2013,3,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2013,9,0.38,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2014,3,0.395,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2014,9,0.424,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2015,3,0.401,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2015,9,0.386,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2016,3,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2016,9,0.392,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2017,3,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2017,9,0.379,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2018,3,0.385,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2018,9,0.367,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2019,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2019,9,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2020,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2020,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2021,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2021,9,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2022,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2022,9,0.377,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2023,3,0.368,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2024,3,0.353,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2024,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2025,3,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+36,Banten,provinsi,2025,9,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+36,Banten,provinsi,2026,3,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2010,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2011,3,0.407,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2011,9,0.387,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2012,3,0.431,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2012,9,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2013,3,0.403,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2013,9,0.44,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2014,3,0.415,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2014,9,0.442,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2015,3,0.377,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2015,9,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2016,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2016,9,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2017,3,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2017,9,0.379,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2018,3,0.377,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2018,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2019,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2019,9,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2020,3,0.369,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2020,9,0.369,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2021,3,0.378,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2021,9,0.375,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2022,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2022,9,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2023,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2024,3,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2024,9,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2025,3,0.353,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+51,Bali,provinsi,2025,9,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+51,Bali,provinsi,2026,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2010,3,0.396,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2011,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2011,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2012,3,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2012,9,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2013,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2013,9,0.349,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2014,3,0.377,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2014,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2015,3,0.368,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2015,9,0.36,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2016,3,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2016,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2017,3,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2017,9,0.378,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2018,3,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2018,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2019,3,0.379,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2019,9,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2020,3,0.376,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2020,9,0.386,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2021,3,0.381,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2021,9,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2022,3,0.373,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2022,9,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2023,3,0.375,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2024,3,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2024,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2025,3,0.369,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+52,Nusa Tenggara Barat,provinsi,2025,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+52,Nusa Tenggara Barat,provinsi,2026,3,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2010,3,0.378,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2011,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2011,9,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2012,3,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2012,9,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2013,3,0.352,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2013,9,0.344,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2014,3,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2014,9,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2015,3,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2015,9,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2016,3,0.336,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2016,9,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2017,3,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2017,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2018,3,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2018,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2019,3,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2019,9,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2020,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2020,9,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2021,3,0.346,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2021,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2022,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2022,9,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2023,3,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2024,3,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2024,9,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2025,3,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+53,Nusa Tenggara Timur,provinsi,2025,9,0.322,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+53,Nusa Tenggara Timur,provinsi,2026,3,0.319,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2010,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2011,3,0.401,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2011,9,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2012,3,0.381,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2012,9,0.395,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2013,3,0.396,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2013,9,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2014,3,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2014,9,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2015,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2015,9,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2016,3,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2016,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2017,3,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2017,9,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2018,3,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2018,9,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2019,3,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2019,9,0.318,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2020,3,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2020,9,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2021,3,0.313,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2021,9,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2022,3,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2022,9,0.311,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2023,3,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2024,3,0.31,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2024,9,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2025,3,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+61,Kalimantan Barat,provinsi,2025,9,0.308,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+61,Kalimantan Barat,provinsi,2026,3,0.311,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2010,3,0.304,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2011,3,0.338,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2011,9,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2012,3,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2012,9,0.332,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2013,3,0.35,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2013,9,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2014,3,0.35,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2014,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2015,3,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2015,9,0.3,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2016,3,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2016,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2017,3,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2017,9,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2018,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2018,9,0.344,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2019,3,0.336,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2019,9,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2020,3,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2020,9,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2021,3,0.323,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2021,9,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2022,3,0.319,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2022,9,0.309,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2023,3,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2024,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2024,9,0.304,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2025,3,0.292,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+62,Kalimantan Tengah,provinsi,2025,9,0.284,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+62,Kalimantan Tengah,provinsi,2026,3,0.278,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2010,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2011,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2011,9,0.353,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2012,3,0.378,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2012,9,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2013,3,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2013,9,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2014,3,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2014,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2015,3,0.353,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2015,9,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2016,3,0.332,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2016,9,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2017,3,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2017,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2018,3,0.344,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2018,9,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2019,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2019,9,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2020,3,0.332,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2020,9,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2021,3,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2021,9,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2022,3,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2022,9,0.309,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2023,3,0.313,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2024,3,0.302,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2024,9,0.298,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2025,3,0.287,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+63,Kalimantan Selatan,provinsi,2025,9,0.281,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+63,Kalimantan Selatan,provinsi,2026,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2010,3,0.368,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2011,3,0.375,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2011,9,0.323,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2012,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2012,9,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2013,3,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2013,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2014,3,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2014,9,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2015,3,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2015,9,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2016,3,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2016,9,0.328,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2017,3,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2017,9,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2018,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2018,9,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2019,3,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2019,9,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2020,3,0.328,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2020,9,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2021,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2021,9,0.331,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2022,3,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2022,9,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2023,3,0.322,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2024,3,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2024,9,0.31,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2025,3,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+64,Kalimantan Timur,provinsi,2025,9,0.31,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+64,Kalimantan Timur,provinsi,2026,3,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2015,3,0.294,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2015,9,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2016,3,0.3,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2016,9,0.305,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2017,3,0.308,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2017,9,0.313,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2018,3,0.303,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2018,9,0.304,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2019,3,0.295,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2019,9,0.292,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2020,3,0.292,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2020,9,0.3,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2021,3,0.292,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2021,9,0.285,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2022,3,0.272,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2022,9,0.27,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2023,3,0.277,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2024,3,0.264,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2024,9,0.259,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2025,3,0.261,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+65,Kalimantan Utara,provinsi,2025,9,0.251,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+65,Kalimantan Utara,provinsi,2026,3,0.253,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2010,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2011,3,0.386,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2011,9,0.358,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2012,3,0.427,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2012,9,0.43,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2013,3,0.422,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2013,9,0.446,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2014,3,0.424,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2014,9,0.436,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2015,3,0.368,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2015,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2016,3,0.386,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2016,9,0.379,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2017,3,0.396,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2017,9,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2018,3,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2018,9,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2019,3,0.367,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2019,9,0.376,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2020,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2020,9,0.368,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2021,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2021,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2022,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2022,9,0.359,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2023,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2024,3,0.36,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2024,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2025,3,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+71,Sulawesi Utara,provinsi,2025,9,0.341,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+71,Sulawesi Utara,provinsi,2026,3,0.344,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2010,3,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2011,3,0.376,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2011,9,0.388,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2012,3,0.4,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2012,9,0.387,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2013,3,0.407,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2013,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2014,3,0.372,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2014,9,0.352,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2015,3,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2015,9,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2016,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2016,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2017,3,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2017,9,0.345,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2018,3,0.346,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2018,9,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2019,3,0.327,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2019,9,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2020,3,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2020,9,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2021,3,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2021,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2022,3,0.308,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2022,9,0.305,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2023,3,0.304,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2024,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2024,9,0.309,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2025,3,0.279,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+72,Sulawesi Tengah,provinsi,2025,9,0.277,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+72,Sulawesi Tengah,provinsi,2026,3,0.277,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2010,3,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2011,3,0.405,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2011,9,0.427,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2012,3,0.41,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2012,9,0.418,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2013,3,0.429,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2013,9,0.432,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2014,3,0.425,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2014,9,0.448,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2015,3,0.424,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2015,9,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2016,3,0.426,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2016,9,0.4,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2017,3,0.407,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2017,9,0.429,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2018,3,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2018,9,0.388,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2019,3,0.389,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2019,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2020,3,0.389,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2020,9,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2021,3,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2021,9,0.377,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2022,3,0.377,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2022,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2023,3,0.377,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2024,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2024,9,0.36,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2025,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+73,Sulawesi Selatan,provinsi,2025,9,0.35,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+73,Sulawesi Selatan,provinsi,2026,3,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2010,3,0.421,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2011,3,0.413,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2011,9,0.389,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2012,3,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2012,9,0.403,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2013,3,0.426,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2013,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2014,3,0.409,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2014,9,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2015,3,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2015,9,0.381,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2016,3,0.402,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2016,9,0.388,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2017,3,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2017,9,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2018,3,0.409,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2018,9,0.392,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2019,3,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2019,9,0.393,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2020,3,0.389,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2020,9,0.388,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2021,3,0.39,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2021,9,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2022,3,0.387,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2022,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2023,3,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2024,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2024,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2025,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+74,Sulawesi Tenggara,provinsi,2025,9,0.357,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+74,Sulawesi Tenggara,provinsi,2026,3,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2010,3,0.431,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2011,3,0.459,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2011,9,0.4,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2012,3,0.437,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2012,9,0.413,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2013,3,0.437,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2013,9,0.445,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2014,3,0.412,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2014,9,0.453,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2015,3,0.42,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2015,9,0.401,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2016,3,0.419,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2016,9,0.41,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2017,3,0.43,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2017,9,0.405,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2018,3,0.403,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2018,9,0.417,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2019,3,0.407,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2019,9,0.41,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2020,3,0.408,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2020,9,0.406,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2021,3,0.408,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2021,9,0.409,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2022,3,0.418,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2022,9,0.423,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2023,3,0.417,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2024,3,0.414,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2024,9,0.413,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2025,3,0.392,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+75,Gorontalo,provinsi,2025,9,0.383,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+75,Gorontalo,provinsi,2026,3,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2010,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2011,3,0.342,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2011,9,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2012,3,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2012,9,0.335,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2013,3,0.349,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2013,9,0.324,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2014,3,0.352,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2014,9,0.378,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2015,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2015,9,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2016,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2016,9,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2017,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2017,9,0.339,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2018,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2018,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2019,3,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2019,9,0.365,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2020,3,0.364,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2020,9,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2021,3,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2021,9,0.366,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2022,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2022,9,0.371,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2023,3,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2024,3,0.354,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2024,9,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2025,3,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+76,Sulawesi Barat,provinsi,2025,9,0.308,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+76,Sulawesi Barat,provinsi,2026,3,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2010,3,0.329,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2011,3,0.412,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2011,9,0.356,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2012,3,0.383,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2012,9,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2013,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2013,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2014,3,0.351,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2014,9,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2015,3,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2015,9,0.338,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2016,3,0.348,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2016,9,0.344,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2017,3,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2017,9,0.321,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2018,3,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2018,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2019,3,0.324,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2019,9,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2020,3,0.318,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2020,9,0.326,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2021,3,0.314,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2021,9,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2022,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2022,9,0.306,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2023,3,0.288,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2024,3,0.282,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2024,9,0.291,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2025,3,0.296,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+81,Maluku,provinsi,2025,9,0.273,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+81,Maluku,provinsi,2026,3,0.281,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2010,3,0.336,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2011,3,0.334,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2011,9,0.343,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2012,3,0.338,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2012,9,0.306,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2013,3,0.318,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2013,9,0.32,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2014,3,0.325,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2014,9,0.322,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2015,3,0.28,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2015,9,0.286,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2016,3,0.286,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2016,9,0.309,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2017,3,0.317,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2017,9,0.33,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2018,3,0.328,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2018,9,0.336,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2019,3,0.312,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2019,9,0.31,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2020,3,0.308,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2020,9,0.29,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2021,3,0.3,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2021,9,0.278,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2022,3,0.279,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2022,9,0.309,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2023,3,0.3,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2024,3,0.316,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2024,9,0.296,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2025,3,0.299,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+82,Maluku Utara,provinsi,2025,9,0.275,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+82,Maluku Utara,provinsi,2026,3,0.288,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2010,3,0.381,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2011,3,0.416,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2011,9,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2012,3,0.425,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2012,9,0.407,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2013,3,0.431,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2013,9,0.418,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2014,3,0.439,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2014,9,0.405,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2015,3,0.44,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2015,9,0.428,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2016,3,0.373,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2016,9,0.401,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2017,3,0.39,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2017,9,0.387,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2018,3,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2018,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2019,3,0.386,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2019,9,0.381,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2020,3,0.382,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2020,9,0.376,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2021,3,0.38,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2021,9,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2022,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2022,9,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2023,3,0.37,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2024,3,0.389,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2024,9,0.385,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2025,3,0.374,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+91,Papua Barat,provinsi,2025,9,0.383,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+91,Papua Barat,provinsi,2026,3,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+92,Papua Barat Daya,provinsi,2024,3,0.346,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+92,Papua Barat Daya,provinsi,2024,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+92,Papua Barat Daya,provinsi,2025,3,0.363,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+92,Papua Barat Daya,provinsi,2025,9,0.361,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+92,Papua Barat Daya,provinsi,2026,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2010,3,0.414,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2011,3,0.419,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2011,9,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2012,3,0.439,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2012,9,0.446,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2013,3,0.442,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2013,9,0.441,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2014,3,0.408,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2014,9,0.459,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2015,3,0.421,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2015,9,0.392,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2016,3,0.39,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2016,9,0.399,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2017,3,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2017,9,0.398,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2018,3,0.384,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2018,9,0.398,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2019,3,0.394,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2019,9,0.391,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2020,3,0.392,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2020,9,0.395,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2021,3,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2021,9,0.396,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2022,3,0.406,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2022,9,0.393,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2023,3,0.386,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2024,3,0.362,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2024,9,0.405,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2025,3,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+94,Papua,provinsi,2025,9,0.397,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+94,Papua,provinsi,2026,3,0.398,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+95,Papua Selatan,provinsi,2024,3,0.404,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+95,Papua Selatan,provinsi,2024,9,0.424,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+95,Papua Selatan,provinsi,2025,3,0.412,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+95,Papua Selatan,provinsi,2025,9,0.426,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+95,Papua Selatan,provinsi,2026,3,0.405,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+96,Papua Tengah,provinsi,2024,3,0.381,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+96,Papua Tengah,provinsi,2024,9,0.355,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+96,Papua Tengah,provinsi,2025,3,0.333,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+96,Papua Tengah,provinsi,2025,9,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+96,Papua Tengah,provinsi,2026,3,0.315,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+97,Papua Pegunungan,provinsi,2024,3,0.34,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+97,Papua Pegunungan,provinsi,2024,9,0.346,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+97,Papua Pegunungan,provinsi,2025,3,0.349,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I
+97,Papua Pegunungan,provinsi,2025,9,0.347,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester II
+97,Papua Pegunungan,provinsi,2026,3,0.301,"BPS, WebAPI BPS var 98, diambil 2026-12-19",Semester I

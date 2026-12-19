@@ -1,0 +1,20 @@
+{
+  "klaster": {
+    "1": 5,
+    "2": 13,
+    "3": 7,
+    "4": 13
+  },
+  "sigma_awal_akhir": [
+    0.0194,
+    0.1958
+  ],
+  "beta": {
+    "koefisien": 47.275,
+    "p_value": 0.003,
+    "periode": "2019-2026",
+    "n_provinsi": 34,
+    "tafsir": "divergensi",
+    "catatan": "NTP berbasis 2018=100 untuk semua provinsi; lihat catatan tafsir di analysis/spatial.py"
+  }
+}

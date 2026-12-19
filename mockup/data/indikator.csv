@@ -1,0 +1,36 @@
+kode,nama,kelompok,pilar,satuan,desimal,arah,level,frekuensi,sumber,lisensi,tersedia,catatan
+inflasi_umum_yoy,Inflasi umum y-on-y (nasional),Harga & Inflasi,B · Daya Beli,persen,2,turun,negara,bulanan,BPS,terbuka,ya,Sebelum 2024 dihitung dari IHK berantai; sejak 2024 angka resmi BPS
+inflasi_bergejolak_yoy,Inflasi komponen bergejolak y-on-y (nasional),Harga & Inflasi,B · Daya Beli,persen,2,turun,negara,bulanan,BPS,terbuka,belum,
+ihk_umum,IHK umum (nasional),Harga & Inflasi,Pendukung,"indeks (2022=100, disambung)",2,netral,negara,bulanan,BPS,terbuka,ya,"Var 1709 (2018=100, 2020-2023) disambung ke var 2261 (2022=100) dengan m-to-m resmi Jan 2024; sebelum 2020 diperpanjang mundur dengan m-to-m var 1. Var 2 (2012=100) tidak dipakai: dibulatkan ke bilangan bulat"
+ntp_provinsi,Nilai Tukar Petani gabungan menurut provinsi,Pertanian & Perdesaan,Pendukung,indeks (2018=100),2,netral,provinsi,bulanan,BPS,terbuka,ya,"NTP menurut Provinsi (2018=100), turvar 6 = Petani (gabungan); seri 2018=100 mulai Jan 2019, sebelumnya 2012=100 di var 10"
+ntp_nasional,Nilai Tukar Petani nasional,Pertanian & Perdesaan,B · Daya Beli,indeks (2018=100),2,naik,negara,bulanan,BPS,terbuka,ya,Baris INDONESIA tabel 1741 = NTP nasional resmi (sama dengan var 1717 baris 22)
+inflasi_provinsi,Inflasi y-on-y menurut provinsi,Harga & Inflasi,Pendukung,persen,2,netral,provinsi,bulanan,BPS,terbuka,ya,Inflasi y-on-y 38 Provinsi (2022=100); baru tersedia sejak Jan 2024 (sebelumnya berbasis 90 kota)
+inflasi_kabkota,Inflasi menurut kabupaten/kota (150 kab/kota IHK),Harga & Inflasi,Pendukung,persen,2,netral,kabkota,bulanan,BPS,terbuka,ya,"Inflasi y-on-y 150 Kab/Kota (2022=100); sejak Jan 2024. Sebelumnya 90 kota (2018=100), himpunan kota berbeda"
+upah_riil_buruh_tani,Upah riil buruh tani (Rp/hari),Upah & Pendapatan,B · Daya Beli,Rp/hari,0,naik,negara,bulanan,BPS,terbuka,belum,Workbook berhenti Sep 2020; cek apakah BPS masih merilis bulanan
+upah_riil_buruh_bangunan,Upah riil buruh bangunan (Rp/hari),Upah & Pendapatan,B · Daya Beli,Rp/hari,0,naik,negara,bulanan,BPS,terbuka,belum,
+pdb_konsumsi_rt_yoy,"Pertumbuhan konsumsi rumah tangga (PDB, y-on-y)",Konsumsi & Penjualan,Target triwulanan DFM,persen,2,naik,negara,triwulanan,BPS,terbuka,ya,"[Seri 2010] laju pertumbuhan PDB menurut pengeluaran; baris 100 = konsumsi rumah tangga, turvar 5 = y-on-y, triwulan 31-34"
+ntl_national,"Radiansi cahaya malam (NASA Black Marble VNP46A3), rata-rata nasional",Satelit & Lingkungan,A · Aktivitas Riil,nW/cm2/sr,2,naik,negara,bulanan,NASA LAADS DAAC,terbuka,belum,
+no2_national_dw,"Kolom troposferik NO2 Sentinel-5P, deweathered",Satelit & Lingkungan,A · Aktivitas Riil,mol/m2,2,naik,negara,bulanan,ESA Copernicus via Google Earth Engine,terbuka,belum,
+iek_bi,Indeks Ekspektasi Konsumen (Survei Konsumen BI),Ekspektasi & Sentimen,C · Ekspektasi,indeks,2,naik,negara,bulanan,Bank Indonesia,terbuka (cek ketentuan BI),belum,Isi URL/halaman rilis yang tepat; BI belum punya API publik
+ipr_penjualan_eceran,Indeks Riil Penjualan (Survei Penjualan Eceran BI),Konsumsi & Penjualan,B · Daya Beli,indeks,2,naik,negara,bulanan,Bank Indonesia,terbuka (cek ketentuan BI),belum,
+pindar_twp90,TWP90 pinjaman daring (nasional),Keuangan Rumah Tangga,B · Daya Beli,persen,2,turun,negara,bulanan,OJK,terbuka,belum,Statistik pindar sejak data Jan 2026 hanya di portal ini; data sebelum itu di arsip PDF/Excel OJK
+simpanan_kecil_lps,Simpanan nominal di bawah Rp100 juta,Keuangan Rumah Tangga,B · Daya Beli,Rp miliar,0,naik,negara,bulanan,LPS,terbuka,belum,
+continuum_sentimen,Indeks sentimen ekonomi rumah tangga (Continuum),Ekspektasi & Sentimen,C · Ekspektasi,indeks,2,naik,negara,bulanan,Continuum INDEF,internal (publikasi agregat),belum,Format ekspor perlu disepakati dengan tim Continuum
+continuum_kekhawatiran,Pangsa percakapan kekhawatiran ekonomi (Continuum),Ekspektasi & Sentimen,C · Ekspektasi,persen dari total percakapan,2,turun,negara,bulanan,Continuum INDEF,internal (publikasi agregat),belum,
+gtrends_lowongan,"Pencarian ""lowongan kerja""",Ekspektasi & Sentimen,C · Ekspektasi,indeks relatif,2,turun,negara,bulanan,Google Trends,terbuka (atribusi Google),belum,API resmi masih alpha (perlu daftar); sementara isi manual
+gtrends_pinjol,"Pencarian ""pinjaman online""",Ekspektasi & Sentimen,C · Ekspektasi,indeks relatif,2,turun,negara,bulanan,Google Trends,terbuka (atribusi Google),belum,
+gtrends_gadai,"Pencarian ""gadai""",Ekspektasi & Sentimen,C · Ekspektasi,indeks relatif,2,turun,negara,bulanan,Google Trends,terbuka (atribusi Google),belum,
+penjualan_mobil,Penjualan mobil (wholesales),Konsumsi & Penjualan,A · Aktivitas Riil,unit,0,naik,negara,bulanan,Gaikindo,cek ketentuan Gaikindo,belum,
+penjualan_motor,Penjualan sepeda motor,Konsumsi & Penjualan,A · Aktivitas Riil,unit,0,naik,negara,bulanan,AISI,cek ketentuan AISI,belum,
+penjualan_semen,Penjualan semen domestik,Konsumsi & Penjualan,A · Aktivitas Riil,ton,0,naik,negara,bulanan,Asosiasi Semen Indonesia,cek ketentuan ASI,belum,
+penjualan_listrik,Penjualan listrik PLN,Konsumsi & Penjualan,A · Aktivitas Riil,GWh,0,naik,negara,bulanan,PLN,perjanjian data,belum,
+dunia_inflasi,"Inflasi IHK (y-on-y), Indonesia vs ASEAN dan G20",Global & Komoditas,Pendukung,persen,2,netral,negara,tahunan,World Bank WDI (FP.CPI.TOTL.ZG),CC BY 4.0,belum,
+dunia_konsumsi_rt,Pertumbuhan konsumsi rumah tangga riil,Global & Komoditas,Pendukung,persen,2,netral,negara,tahunan,World Bank WDI (NE.CON.PRVT.KD.ZG),CC BY 4.0,belum,
+dunia_harga_sawit,Harga minyak sawit dunia (IMF),Global & Komoditas,Pendukung,USD per metrik ton,2,netral,negara,bulanan,IMF Primary Commodity Prices via FRED (PPOILUSDM),atribusi IMF,belum,
+dunia_harga_karet,Harga karet dunia (IMF),Global & Komoditas,Pendukung,US sen per pon,2,netral,negara,bulanan,IMF Primary Commodity Prices via FRED (PRUBBUSDM),atribusi IMF,belum,
+dunia_harga_batubara,Harga batu bara Australia (IMF),Global & Komoditas,Pendukung,USD per metrik ton,2,netral,negara,bulanan,IMF Primary Commodity Prices via FRED (PCOALAUUSDM),atribusi IMF,belum,
+dunia_harga_brent,Harga minyak Brent (rata-rata bulanan),Global & Komoditas,Pendukung,USD per barel,2,netral,negara,bulanan,EIA via FRED (DCOILBRENTEU),domain publik (EIA),belum,
+dunia_fed_funds,Suku bunga Fed Funds efektif,Global & Komoditas,Pendukung,persen,2,netral,negara,bulanan,Federal Reserve via FRED (FEDFUNDS),domain publik (Federal Reserve),belum,
+dunia_indeks_dolar,Indeks dolar AS nominal luas (rata-rata bulanan),Global & Komoditas,Pendukung,indeks Jan 2006=100,2,netral,negara,bulanan,Federal Reserve via FRED (DTWEXBGS),domain publik (Federal Reserve),belum,
+oecd_cli_indonesia,Composite Leading Indicator OECD untuk Indonesia (pembanding validasi IRED),Ekspektasi & Sentimen,Pendukung,"indeks, amplitudo disesuaikan",2,netral,negara,bulanan,OECD via FRED (IDNLOLITOAASTSAM),CC BY 4.0 (OECD),belum,
+oecd_keyakinan_konsumen,"Keyakinan konsumen Indonesia versi OECD (saldo persen, SA)",Ekspektasi & Sentimen,Pendukung,saldo persen,2,netral,negara,bulanan,OECD via FRED (IDNCSCICP02STSAM),CC BY 4.0 (OECD),belum,

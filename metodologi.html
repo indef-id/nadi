@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodologi – NADI | INDEF</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B3B8C; --navy-900:#072a66; --gold:#F5C518;
+  --page:#F4F6FA; --surface:#fff; --ink:#16202C; --ink-2:#5A6472; --hair:#E3E7EE; --grid:#ECEFF4; --axis:#C2C8D2;
+  --s-ired:#1f5fc4; --s-a:#00a88a; --s-b:#e0631f; --s-c:#b8358a; --muted-line:#B9C1CD;
+  --good-ink:#006c10;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.5}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;letter-spacing:-.01em}
+a{color:var(--navy)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.num{font-variant-numeric:tabular-nums}
+header{position:relative;background:linear-gradient(135deg,var(--navy-900),var(--navy) 60%,#1550b0);color:#fff;overflow:hidden}
+header svg.pulse{position:absolute;left:0;width:100%;bottom:8px;height:40px;pointer-events:none}
+header svg.pulse path{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linejoin:round;opacity:.75}
+.top{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 10px}
+.brand{display:flex;gap:12px;align-items:center;color:#fff;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:10px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 3px rgba(245,197,24,.55)}
+.brand .t1{font:700 19px/1 'Space Grotesk';letter-spacing:.04em}.brand .t2{font-size:11.5px;color:#CFDBF2;margin-top:3px}
+nav.main a{color:#DCE5F5;text-decoration:none;font-size:13px;font-weight:500;padding:7px 10px;border-radius:8px}
+nav.main a:hover,nav.main a[aria-current=page]{background:rgba(255,255,255,.14);color:#fff}
+.headline{position:relative;padding:8px 0 54px}
+.headline h1{font-size:28px}.headline p{margin:4px 0 0;color:#D6E0F3;max-width:760px}
+.tabs{position:relative;z-index:2;margin-top:-30px;display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{border:1px solid var(--hair);background:#fff;color:var(--ink-2);font:600 13px Inter;padding:10px 16px;border-radius:10px;cursor:pointer;display:flex;align-items:center;gap:8px;box-shadow:0 1px 2px rgba(11,59,140,.05)}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tabs button .ic{font-size:15px}
+.mock{margin:14px 0 0;background:#FFF8DB;border:1px solid #F2DC85;border-left:4px solid var(--gold);border-radius:10px;padding:9px 14px;font-size:12.5px;color:#4A3E00}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:16px;margin-top:16px;align-items:start}
+.side{background:#fff;border:1px solid var(--hair);border-radius:14px;padding:12px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+.side h3{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-2);margin:12px 6px 6px}
+.side h3:first-child{margin-top:4px}
+.ind{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;text-align:left;border:0;background:transparent;padding:7px 8px;border-radius:8px;font:500 13px Inter;color:var(--ink);cursor:pointer}
+.ind:hover{background:#F1F4F9}.ind[aria-pressed=true]{background:#E7EEFB;color:var(--navy);font-weight:600}
+.ind[disabled]{color:#9AA3AF;cursor:default;background:transparent}
+.tag{font-size:10.5px;font-weight:600;padding:1px 7px;border-radius:999px;background:#EEF1F6;color:var(--ink-2);white-space:nowrap}
+.tag.lv{background:#E7EEFB;color:var(--navy)}
+.card{background:#fff;border:1px solid var(--hair);border-radius:14px;padding:18px}
+.stack{display:flex;flex-direction:column;gap:14px;min-width:0}
+.ttl{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px}
+.ttl h2{font-size:21px}
+.muted{color:var(--ink-2);font-size:12.5px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kpis3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:8px}
+.kpi{border:1px solid var(--hair);border-radius:12px;padding:10px 12px}
+.kpi .l{font-size:11.5px;color:var(--ink-2)}.kpi .v{font:700 22px/1.2 'Space Grotesk'}
+.up{color:var(--good-ink)}.down{color:#B3261E}
+.seg{display:inline-flex;background:#EEF1F6;border-radius:9px;padding:3px}
+.seg button{border:0;background:transparent;font:500 12px Inter;color:var(--ink-2);padding:6px 10px;border-radius:7px;cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed=true]{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.seg button[disabled]{opacity:.4;cursor:default}
+select{font:500 13px Inter;border:1px solid var(--hair);border-radius:8px;padding:6px 8px;background:#fff;color:var(--ink)}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ctrl label{font-size:12px;color:var(--ink-2);display:flex;gap:6px;align-items:center}
+.chart{width:100%;height:360px}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px}
+details.tv summary{cursor:pointer;font-size:12px;color:var(--navy);font-weight:600}
+.tvwrap{max-height:260px;overflow:auto;margin-top:8px;border:1px solid var(--hair);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{padding:7px 8px;border-bottom:1px solid #EEF0F4;text-align:left;vertical-align:top}
+th{background:#F3F6FB;font-weight:600;color:#34404F;position:sticky;top:0}
+td.r,th.r{text-align:right}
+.src{font-size:11.5px;color:var(--ink-2);border-top:1px solid var(--hair);padding-top:8px;margin-top:4px}
+.src:empty{display:none}
+.empty{padding:40px 16px;text-align:center;color:var(--ink-2);border:1px dashed var(--axis);border-radius:12px;background:#FAFBFD}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:16px;height:3px;border-radius:2px;display:inline-block}
+.grp td{background:#F8FAFD;font-weight:600;color:var(--navy)}
+[hidden]{display:none!important}
+@media (max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none}.two{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.doc{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px;margin-top:18px;align-items:start}
+.toc{position:sticky;top:12px;background:#fff;border:1px solid var(--hair);border-radius:14px;padding:12px 10px}
+.toc h3{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-2);margin:2px 6px 8px}
+.toc a{display:block;padding:6px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:13px}
+.toc a:hover{background:#F1F4F9;color:var(--navy)}
+.toc a.on{background:#E7EEFB;color:var(--navy);font-weight:600}
+article{background:#fff;border:1px solid var(--hair);border-radius:14px;padding:6px 34px 30px;max-width:900px}
+article section{padding-top:22px;scroll-margin-top:10px}
+article h2{font-size:22px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+article h2 .no{font:700 12px Inter;color:#fff;background:var(--navy);border-radius:7px;padding:3px 7px}
+article h3{font-size:16px;margin:18px 0 4px;color:#1d2a3a}
+article p,article li{font-size:14.5px;line-height:1.65;color:#26313F}
+article p{margin:8px 0}
+article ul,article ol{padding-left:22px;margin:6px 0}
+article li{margin:3px 0}
+.eq{margin:12px 0;padding:12px 16px;background:#F5F8FD;border:1px solid #DDE6F4;border-left:4px solid var(--navy);border-radius:10px;font:500 15.5px/1.7 'Cambria Math','Times New Roman',serif;color:#14233a;overflow-x:auto}
+.eq .tag2{float:right;font:500 12px Inter;color:var(--ink-2)}
+.eq var{font-style:italic}
+.wbar{display:flex;height:34px;border-radius:9px;overflow:hidden;margin:10px 0 4px;font:600 12.5px Inter;color:#fff}
+.wbar div{display:flex;align-items:center;justify-content:center;border-right:2px solid #fff}
+.wbar div:last-child{border-right:0}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0}
+.flow div{position:relative;background:#F5F8FD;border:1px solid #DDE6F4;border-radius:10px;padding:10px;font-size:12.5px;line-height:1.45}
+.flow div b{display:block;font:600 13px 'Space Grotesk';color:var(--navy);margin-bottom:3px}
+.flow div:not(:last-child)::after{content:'→';position:absolute;right:-9px;top:50%;transform:translateY(-50%);color:var(--gold);font-weight:700;z-index:1}
+.note{margin:12px 0;padding:10px 14px;background:#FFF8DB;border:1px solid #F2DC85;border-left:4px solid var(--gold);border-radius:10px;font-size:13.5px;color:#4A3E00}
+.chip{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;display:inline-block}
+.chip.ok{background:#E3F4E6;color:#0b5a17}.chip.wait{background:#FFF1CC;color:#6b4e00}.chip.no{background:#EEF1F6;color:var(--ink-2)}
+.pd{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.tblwrap{overflow-x:auto;border:1px solid var(--hair);border-radius:10px;margin:10px 0}
+.tblwrap th{position:static}
+.refs li{font-size:13.5px}
+@media (max-width:960px){.doc{grid-template-columns:minmax(0,1fr)}.toc{position:static}article{padding:6px 18px 24px}.flow{grid-template-columns:minmax(0,1fr)}.flow div:not(:last-child)::after{content:'↓';right:auto;left:50%;top:auto;bottom:-14px;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <svg class="pulse" viewBox="0 0 1400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 H300 l10 -14 14 24 12 -18 9 8 H760 l10 -20 14 30 12 -22 9 10 H1400"/></svg>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="./"><div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.4" fill="#F5C518"/></svg></div>
+        <div><div class="t1">NADI</div><div class="t2">Center of Macroeconomics and Finance · INDEF</div></div></a>
+      <nav class="main" aria-label="Navigasi utama"><a href="./">Ringkasan IRED</a><a href="jelajah.html">Jelajah Data</a><a href="metodologi.html" aria-current="page">Metodologi</a></nav>
+    </div>
+    <div class="headline" style="padding-bottom:40px"><h1>Metodologi IRED</h1><p>Bagaimana Indeks Realitas Ekonomi dan Daya Beli dihitung: data, praproses, dua versi indeks, penggabungan pilar, proyeksi, analisis spasial, dan tata kelola rilis.</p></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="doc">
+    <nav class="toc" aria-label="Daftar isi">
+      <h3>Daftar isi</h3>
+      <a href="#ringkas">1. Ringkasan</a>
+      <a href="#kerangka">2. Kerangka tiga pilar</a>
+      <a href="#komponen">3. Komponen</a>
+      <a href="#alur">4. Alur perhitungan</a>
+      <a href="#praproses">5. Praproses</a>
+      <a href="#cb">6. Versi transparan</a>
+      <a href="#dfm">7. Versi DFM</a>
+      <a href="#komposit">8. Komposit IRED</a>
+      <a href="#analisis">9. Proyeksi dan spasial</a>
+      <a href="#tatakelola">10. Data dan tata kelola</a>
+      <a href="#jadwal">11. Jadwal dan revisi</a>
+      <a href="#batas">12. Keterbatasan</a>
+      <a href="#rujukan">13. Rujukan</a>
+    </nav>
+
+    <article>
+      <section id="ringkas">
+        <h2><span class="no">1</span>Ringkasan</h2>
+        <p><b>IRED (Indeks Realitas Ekonomi dan Daya Beli)</b> adalah indeks bulanan yang memantau kondisi ekonomi rumah tangga Indonesia. Indeks ini memisahkan ramainya <b>aktivitas</b> dari kemampuan <b>belanja</b> rumah tangga, lalu menambahkan <b>ekspektasi</b> ke depan. Keduanya bisa bergerak tidak searah, dan divergensi itu adalah sinyal kebijakan yang paling penting.</p>
+        <p>Semua indeks dinormalisasi sehingga <b>rata-rata 2019 = 100</b>. Nilai di atas 100 berarti kondisi lebih baik daripada rata-rata 2019; kenaikan dari bulan ke bulan berarti membaik. Metodologi mengikuti <i>Concept Note IRED Draft v0.1</i> (INDEF, Desember 2026). Bobot pilar masih usulan dan akan ditetapkan setelah validasi.</p>
+        <div class="note" id="statusNote">Memuat status data…</div>
+      </section>
+
+      <section id="kerangka">
+        <h2><span class="no">2</span>Kerangka tiga pilar</h2>
+        <ul>
+          <li><span class="pd" style="background:var(--s-a)"></span><b>Pilar A · Aktivitas Riil.</b> Volume kegiatan ekonomi: cahaya malam dan NO₂ dari satelit, penjualan kendaraan, semen, listrik.</li>
+          <li><span class="pd" style="background:var(--s-b)"></span><b>Pilar B · Daya Beli.</b> Kemampuan belanja rumah tangga: inflasi, Nilai Tukar Petani, upah riil, penjualan eceran, kredit macet pinjaman daring, simpanan kecil.</li>
+          <li><span class="pd" style="background:var(--s-c)"></span><b>Pilar C · Ekspektasi.</b> Pandangan ke depan: Indeks Ekspektasi Konsumen BI, sentimen percakapan publik (Continuum INDEF), pencarian Google untuk lowongan kerja, pinjaman daring dan gadai.</li>
+        </ul>
+        <p>Pilar A dan B membentuk sub-indeks <b>Kondisi Saat Ini</b>; Pilar C menjadi sub-indeks <b>Ekspektasi</b>:</p>
+        <div class="eq" id="eqKomposit"><span class="tag2">(1)</span><var>K</var><sub>t</sub> = <var>α</var>·<var>A</var><sub>t</sub> + (1 − <var>α</var>)·<var>B</var><sub>t</sub><br><var>IRED</var><sub>t</sub> = <var>ω</var>·<var>K</var><sub>t</sub> + (1 − <var>ω</var>)·<var>C</var><sub>t</sub></div>
+        <p id="bobotTeks">Dengan bobot usulan <var>α</var> = 0,5 dan <var>ω</var> = 0,6, bobot efektif tiap pilar dalam IRED adalah:</p>
+        <div class="wbar" id="wbar" role="img" aria-label="Bobot efektif pilar"></div>
+      </section>
+
+      <section id="komponen">
+        <h2><span class="no">3</span>Komponen</h2>
+        <p>Daftar di bawah dibaca langsung dari konfigurasi indeks (<code>config/ired_spec.yaml</code>), jadi selalu sama dengan yang dihitung pipeline. <b>Arah</b> menunjukkan apakah kenaikan komponen berarti membaik (↑) atau memburuk (↓); komponen ber-arah ↓ dikalikan −1 sebelum digabung. Komponen <b>MVP</b> adalah set minimum untuk rilis perdana.</p>
+        <div class="tblwrap"><table id="tKomp"><tbody><tr><td class="muted">Memuat…</td></tr></tbody></table></div>
+        <p class="muted">Selain komponen, NADI menerbitkan indikator <b>pendukung</b> (misalnya inflasi provinsi dan kab/kota, NTP provinsi, kemiskinan, pengangguran, harga komoditas dunia) di <a href="jelajah.html">Jelajah Data</a>. Indikator pendukung tidak masuk perhitungan IRED. Konsumsi rumah tangga dalam PDB (triwulanan) dipakai sebagai target validasi dan sebagai seri triwulanan di versi DFM.</p>
+      </section>
+
+      <section id="alur">
+        <h2><span class="no">4</span>Alur perhitungan</h2>
+        <p>Pipeline Python yang sama dijalankan otomatis setiap kali data diperbarui. Setiap tahap menulis keluarannya sendiri, sehingga tahap mana pun bisa diulang tanpa menarik ulang semua data.</p>
+        <div class="flow">
+          <div><b>1. Tarik</b>Web API resmi (BPS, IMF), unduhan terjadwal (World Bank Pink Sheet, BI, OJK), satelit (NASA, GEE). Disimpan sebagai <i>vintage</i> bertanggal.</div>
+          <div><b>2. Praproses</b>Penyesuaian musiman dan efek Lebaran, deweathering satelit, transformasi, penyelarasan arah.</div>
+          <div><b>3. Indeks pilar</b>Versi transparan ala The Conference Board; versi pembanding Dynamic Factor Model.</div>
+          <div><b>4. Komposit</b>Penggabungan pilar dengan bobot (1), normalisasi 2019 = 100, kontribusi komponen.</div>
+          <div><b>5. Periksa dan terbit</b>Pemeriksaan otomatis, lalu <i>pull request</i> yang harus disetujui analis sebelum angka tayang.</div>
+        </div>
+      </section>
+
+      <section id="praproses">
+        <h2><span class="no">5</span>Praproses</h2>
+        <h3>Penyesuaian musiman dan efek Lebaran</h3>
+        <p>Seri level bulanan (misalnya NTP, penjualan, cahaya malam) disesuaikan musiman sebelum dihitung perubahannya, karena versi transparan memakai perubahan bulan ke bulan. Metode utama adalah <b>X-13ARIMA-SEATS</b> (U.S. Census Bureau) dengan regresor hari raya bergerak untuk Idul Fitri. Regresor itu adalah porsi 20 hari menjelang Idul Fitri yang jatuh di setiap bulan, mengikuti pola <i>genhol</i>. Bila binari X-13 tidak tersedia, pipeline memakai <b>STL</b> robust (Cleveland dkk., 1990) atas log seri setelah efek Lebaran diregresikan keluar.</p>
+        <h3>Deweathering data satelit</h3>
+        <p>Kolom NO₂ troposferik Sentinel-5P sangat dipengaruhi cuaca (angin, suhu, radiasi, tinggi lapisan batas). Pengaruh itu dinormalkan dengan random forest (Grange dkk., 2018): NO₂ dimodelkan atas variabel cuaca ERA5, kalender dan tren; lalu prediksi dirata-ratakan atas sampel acak kondisi cuaca historis per wilayah. Hasilnya adalah NO₂ pada "cuaca rata-rata", yang lebih mencerminkan aktivitas.</p>
+        <h3>Transformasi dan arah</h3>
+        <ul>
+          <li><b>Seri level</b> (indeks, penjualan, radiansi): dipakai sebagai level terkoreksi musim; versi DFM memakai pertumbuhan tahunan (<i>y-on-y</i>).</li>
+          <li><b>Seri laju</b> (inflasi, rasio kredit macet): dipakai apa adanya; versi transparan memakai selisihnya.</li>
+          <li><b>Seri indeks relatif</b> (Google Trends, sentimen): dipakai sebagai level.</li>
+          <li>Setiap komponen dikalikan arahnya (+1 atau −1), sehingga kenaikan selalu berarti membaik. Untuk DFM, komponen lalu distandardisasi (rata-rata 0, simpangan baku 1).</li>
+        </ul>
+      </section>
+
+      <section id="cb">
+        <h2><span class="no">6</span>Versi transparan (ala The Conference Board)</h2>
+        <p>Versi utama untuk publik mengikuti metode indeks komposit The Conference Board (2001), karena setiap langkahnya bisa direplikasi dengan lembar kerja. Untuk komponen <var>i</var> pada bulan <var>t</var>:</p>
+        <div class="eq"><span class="tag2">(2)</span><var>r</var><sub><var>i</var>,<var>t</var></sub> = 200 · (<var>x</var><sub><var>i</var>,<var>t</var></sub> − <var>x</var><sub><var>i</var>,<var>t</var>−1</sub>) / (<var>x</var><sub><var>i</var>,<var>t</var></sub> + <var>x</var><sub><var>i</var>,<var>t</var>−1</sub>)&nbsp;&nbsp;untuk seri level<br><var>r</var><sub><var>i</var>,<var>t</var></sub> = <var>x</var><sub><var>i</var>,<var>t</var></sub> − <var>x</var><sub><var>i</var>,<var>t</var>−1</sub>&nbsp;&nbsp;untuk seri laju (persen)</div>
+        <p>Perubahan simetris (2) dibatasi antara −200 dan 200 dan memperlakukan naik-turun secara setara. Komponen yang lebih bergejolak diberi bobot lebih kecil, supaya satu seri yang berisik tidak mendominasi pilar:</p>
+        <div class="eq"><span class="tag2">(3)</span><var>w</var><sub><var>i</var></sub> = (1/<var>σ</var><sub><var>i</var></sub>) / Σ<sub><var>j</var>∈<var>p</var></sub> (1/<var>σ</var><sub><var>j</var></sub>)</div>
+        <p>dengan <var>σ</var><sub><var>i</var></sub> simpangan baku <var>r</var><sub><var>i</var></sub> sejak Januari 2018. Bila sebuah komponen belum rilis pada bulan <var>t</var>, bobotnya dibagi ulang di antara komponen pilar yang sudah tersedia. Perubahan pilar <var>p</var> dan levelnya:</p>
+        <div class="eq"><span class="tag2">(4)</span><var>c</var><sub><var>p</var>,<var>t</var></sub> = Σ<sub><var>i</var>∈<var>p</var></sub> <var>w</var><sub><var>i</var>,<var>t</var></sub> · <var>d</var><sub><var>i</var></sub> · <var>r</var><sub><var>i</var>,<var>t</var></sub><br><var>I</var><sub><var>p</var>,<var>t</var></sub> = <var>I</var><sub><var>p</var>,<var>t</var>−1</sub> · (200 + <var>c</var><sub><var>p</var>,<var>t</var></sub>) / (200 − <var>c</var><sub><var>p</var>,<var>t</var></sub>),&nbsp;&nbsp;<var>I</var><sub><var>p</var>,0</sub> = 100</div>
+        <p>dengan <var>d</var><sub><var>i</var></sub> ∈ {+1, −1} arah komponen. Level pilar lalu dibagi rata-ratanya selama 2019 dan dikali 100. Suku <var>w</var><sub><var>i</var>,<var>t</var></sub>·<var>d</var><sub><var>i</var></sub>·<var>r</var><sub><var>i</var>,<var>t</var></sub> adalah <b>kontribusi</b> komponen terhadap perubahan pilar, yang ditampilkan di Ringkasan IRED. Sebuah pilar dihitung pada bulan <var>t</var> bila minimal <span id="minKomp">1</span> komponennya tersedia.</p>
+      </section>
+
+      <section id="dfm">
+        <h2><span class="no">7</span>Versi Dynamic Factor Model (pembanding)</h2>
+        <p>Versi kedua memperlakukan setiap pilar sebagai <b>faktor laten</b> yang menggerakkan komponen-komponennya. Model faktor dinamis frekuensi campuran ini diestimasi dengan <code>DynamicFactorMQ</code> dari statsmodels (algoritma EM dan Kalman filter; Bańbura &amp; Modugno, 2014):</p>
+        <div class="eq"><span class="tag2">(5)</span><var>z</var><sub><var>i</var>,<var>t</var></sub> = <var>λ</var><sub><var>i</var></sub> · <var>f</var><sub><var>p</var>(<var>i</var>),<var>t</var></sub> + <var>e</var><sub><var>i</var>,<var>t</var></sub>,&nbsp;&nbsp;<var>f</var><sub><var>p</var>,<var>t</var></sub> = <var>φ</var><sub><var>p</var></sub> · <var>f</var><sub><var>p</var>,<var>t</var>−1</sub> + <var>η</var><sub><var>p</var>,<var>t</var></sub>,&nbsp;&nbsp;<var>e</var><sub><var>i</var>,<var>t</var></sub> ~ AR(1)</div>
+        <ul>
+          <li><b>Restriksi blok:</b> setiap komponen hanya memuat faktor pilarnya sendiri (A, B atau C).</li>
+          <li><b>Frekuensi campuran:</b> pertumbuhan konsumsi rumah tangga PDB (triwulanan) dikaitkan ke faktor Daya Beli lewat agregasi Mariano–Murasawa (2003), sehingga faktor bulanan "dijangkarkan" ke data akun nasional.</li>
+          <li><b>Data hilang dan ujung tak rata:</b> komponen yang belum rilis ditangani Kalman filter, tanpa imputasi manual.</li>
+          <li><b>Tanda dan skala:</b> tanda faktor disamakan dengan rata-rata komponen pilarnya. Untuk tampilan, faktor diskalakan menjadi 100 + 10 × (deviasi dari rata-rata 2019 dibagi simpangan baku). Skala ini sementara dan perlu disepakati tim.</li>
+        </ul>
+        <p>Versi DFM dipakai sebagai pembanding dan uji ketahanan: bila kedua versi bergerak searah, sinyalnya lebih meyakinkan.</p>
+      </section>
+
+      <section id="komposit">
+        <h2><span class="no">8</span>Komposit IRED</h2>
+        <p>Pilar digabung dengan persamaan (1). Bila sebuah pilar belum punya data pada bulan <var>t</var>, bobot pilar yang tersedia <b>dinormalisasi ulang</b> agar tetap berjumlah satu. Karena itu, selama pilar A dan C belum terisi, IRED secara matematis sama dengan Pilar B; dashboard menandai keadaan ini dengan peringatan dan menyembunyikan pilar yang kosong.</p>
+        <p>Cara membaca: IRED 105 berarti kondisi ekonomi rumah tangga sekitar 5% lebih baik daripada rata-rata 2019 menurut ukuran gabungan ini. Yang paling informatif adalah <b>arah</b> perubahan dan <b>selisih antarpilar</b>, misalnya Aktivitas Riil naik sementara Daya Beli turun.</p>
+      </section>
+
+      <section id="analisis">
+        <h2><span class="no">9</span>Proyeksi dan analisis spasial</h2>
+        <h3>Proyeksi 6 bulan</h3>
+        <p>Model <b>VAR</b> atas pertumbuhan bulanan (selisih log × 100) pilar-pilar yang punya lebih dari 36 bulan data; panjang lag dipilih dengan AIC (maksimum 4). Bila baru satu pilar yang cukup panjang, dipakai <b>AR(2)</b> atas pilar itu. Pita ketidakpastian 68% (±1 simpangan baku). Proyeksi adalah keluaran model statistik sederhana, <b>bukan prakiraan resmi INDEF</b>.</p>
+        <h3>Klaster provinsi</h3>
+        <p>Provinsi dikelompokkan dengan <b>k-means</b> (4 klaster, variabel distandardisasi) berdasarkan rata-rata 12 bulan terakhir inflasi y-on-y dan NTP.</p>
+        <h3>Konvergensi antarprovinsi</h3>
+        <ul>
+          <li><b>Sigma:</b> simpangan baku log NTP antarprovinsi setiap bulan, pada panel provinsi yang datanya lengkap. Sebaran yang melebar berarti divergensi.</li>
+          <li><b>Beta:</b> regresi OLS rata-rata pertumbuhan tahunan log NTP atas log NTP tahun awal (Barro &amp; Sala-i-Martin, 1992). Koefisien negatif berarti provinsi yang tertinggal tumbuh lebih cepat (konvergensi); positif berarti divergensi.</li>
+        </ul>
+        <p class="muted">Catatan tafsir: NTP setiap provinsi berbasis 2018 = 100, jadi sebaran NTP menunjukkan perbedaan <i>perubahan</i> sejak 2018, bukan kesenjangan level kesejahteraan petani.</p>
+      </section>
+
+      <section id="tatakelola">
+        <h2><span class="no">10</span>Data dan tata kelola</h2>
+        <ul>
+          <li><b>Urutan akses:</b> web API resmi → unduhan file terjadwal → input manual terdokumentasi. Setiap baris data mencatat sumber, jalur akses dan tanggal tarik.</li>
+          <li><b>Vintage:</b> setiap tarikan disimpan bertanggal, sehingga revisi data resmi bisa dilacak dan evaluasi <i>real-time</i> bisa dilakukan.</li>
+          <li><b>Hanya data yang boleh didistribusikan ulang</b> yang diterbitkan. Data berlisensi (misalnya CEIC) hanya untuk uji internal dan tidak dipakai dalam rilis publik.</li>
+          <li><b>Big data Continuum INDEF</b> hanya diolah dan diterbitkan sebagai agregat, sejalan dengan UU Pelindungan Data Pribadi.</li>
+          <li><b>Persetujuan analis:</b> angka baru tayang hanya lewat <i>pull request</i> yang disetujui analis INDEF, setelah pemeriksaan otomatis: perubahan IRED di atas 3 simpangan baku historis, pilar tanpa komponen, komponen MVP yang belum tersedia, komponen yang tertinggal lebih dari 3 bulan, dan pemakaian data berlisensi.</li>
+          <li><b>Format terbuka:</b> data per indikator berformat panjang (<code>kode_wilayah, nama_wilayah, level, tahun, bulan, nilai, sumber, catatan</code>) dengan kode wilayah BPS dan ISO 3166, sama dengan dashboard PANGEA. Lihat di <a href="jelajah.html">Jelajah Data</a>.</li>
+        </ul>
+      </section>
+
+      <section id="jadwal">
+        <h2><span class="no">11</span>Jadwal dan revisi</h2>
+        <ul>
+          <li>Pipeline menarik data secara otomatis setiap hari pukul 08.17 WIB, dan menghitung ulang IRED setiap kali ada seri bulanan baru.</li>
+          <li>Rilis resmi direncanakan sekali sebulan, sekitar tanggal 10, setelah sebagian besar data bulan sebelumnya terbit.</li>
+          <li>Angka bulan-bulan sebelumnya bisa berubah bila data sumber direvisi, komponen terlambat masuk, atau penyesuaian musiman diperbarui. Revisi dicatat lewat vintage dan riwayat repositori.</li>
+        </ul>
+      </section>
+
+      <section id="batas">
+        <h2><span class="no">12</span>Keterbatasan saat ini</h2>
+        <ul id="batasList">
+          <li>Bobot pilar (<var>α</var>, <var>ω</var>) masih usulan Concept Note v0.1 dan belum divalidasi.</li>
+          <li>Pilar A (satelit, penjualan) dan Pilar C (survei BI, Continuum, Google Trends) belum punya data yang tertarik otomatis; selama itu IRED sama dengan Pilar B.</li>
+          <li>Inflasi komponen bergejolak tidak tersedia di Web API BPS; upah riil buruh tani dan bangunan bulanan berhenti di 2020 dan sedang dicari penggantinya.</li>
+          <li>Sebelum 2024, inflasi nasional y-on-y dihitung dari IHK yang disambung lintas tahun dasar (2018 = 100 ke 2022 = 100) dengan inflasi bulanan resmi; sejak 2024 memakai angka resmi BPS.</li>
+          <li>Tanggal Idul Fitri dalam regresor Lebaran masih perkiraan dan perlu dicocokkan dengan SKB resmi.</li>
+          <li>Skala tampilan versi DFM bersifat sementara.</li>
+        </ul>
+      </section>
+
+      <section id="rujukan">
+        <h2><span class="no">13</span>Rujukan</h2>
+        <ol class="refs">
+          <li>INDEF (2026). <i>Concept Note Indeks Realitas Ekonomi dan Daya Beli (IRED), Draft v0.1</i>. Dokumen internal, Center of Macroeconomics and Finance.</li>
+          <li>The Conference Board (2001). <i>Business Cycle Indicators Handbook</i>. New York: The Conference Board.</li>
+          <li>Bańbura, M., &amp; Modugno, M. (2014). Maximum likelihood estimation of factor models on datasets with arbitrary pattern of missing data. <i>Journal of Applied Econometrics</i>, 29(1), 133–160.</li>
+          <li>Mariano, R. S., &amp; Murasawa, Y. (2003). A new coincident index of business cycles based on monthly and quarterly series. <i>Journal of Applied Econometrics</i>, 18(4), 427–443.</li>
+          <li>Grange, S. K., Carslaw, D. C., Lewis, A. C., Boleti, E., &amp; Hueglin, C. (2018). Random forest meteorological normalisation models for Swiss PM<sub>10</sub> trend analysis. <i>Atmospheric Chemistry and Physics</i>, 18, 6223–6239.</li>
+          <li>Cleveland, R. B., Cleveland, W. S., McRae, J. E., &amp; Terpenning, I. (1990). STL: A seasonal-trend decomposition procedure based on loess. <i>Journal of Official Statistics</i>, 6(1), 3–73.</li>
+          <li>U.S. Census Bureau. <i>X-13ARIMA-SEATS Seasonal Adjustment Program</i>.</li>
+          <li>Barro, R. J., &amp; Sala-i-Martin, X. (1992). Convergence. <i>Journal of Political Economy</i>, 100(2), 223–251.</li>
+          <li>Mendez, C., Abdulah, R., Arvianto, &amp; Leiva, F. (2026). <i>Indonesia514</i>: batas administrasi 514 kabupaten/kota. Lisensi MIT.</li>
+        </ol>
+        <p class="muted">Kode pipeline, konfigurasi bobot dan katalog sumber ada di repositori NADI. Pertanyaan metodologi: Center of Macroeconomics and Finance, INDEF.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer style="margin-top:30px;background:var(--navy-900);color:#CFDBF2;font-size:12.5px"><div class="wrap" style="padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px">
+  <div><b style="color:#fff">NADI</b> · Center of Macroeconomics and Finance, INDEF.</div>
+  <div><a href="./" style="color:#fff">Ringkasan IRED</a> · <a href="jelajah.html" style="color:#fff">Jelajah Data</a></div></div></footer>
+
+<script>
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const fmt = (v, d = 0) => Number(v).toLocaleString('id-ID', {minimumFractionDigits: d, maximumFractionDigits: d});
+const PCOL = {A: '--s-a', B: '--s-b', C: '--s-c'};
+const TRANS = {pct_yoy: 'level → y-on-y (DFM)', pct_mom: 'level → m-to-m', rate: 'laju, apa adanya', level: 'level'};
+function parseCSV(t) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < t.length; i++) { const c = t[i];
+    if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c; }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  const [h, ...r] = rows.filter(x => x.length > 1 || x[0] !== '');
+  return r.map(x => Object.fromEntries(h.map((k, i) => [k, x[i] ?? ''])));
+}
+const get = async (u, kind) => { const r = await fetch(u); if (!r.ok) throw new Error(u); return kind === 'csv' ? parseCSV(await r.text()) : r.json(); };
+
+(async () => {
+  const [spec, ind, latest] = await Promise.all([
+    get('spesifikasi_ired.json').catch(() => null), get('data/indikator.csv', 'csv').catch(() => []), get('data/ired_latest.json').catch(() => null)]);
+  const tersedia = Object.fromEntries(ind.map(i => [i.kode, i.tersedia === 'ya']));
+  // status
+  const note = document.getElementById('statusNote');
+  if (!spec) note.textContent = 'Spesifikasi indeks belum dibangkitkan (python -m pipeline.run catalog).';
+  else {
+    const per = {A: 0, B: 0, C: 0}, tot = {A: 0, B: 0, C: 0};
+    spec.komponen.forEach(c => { tot[c.pilar]++; if (tersedia[c.series]) per[c.pilar]++; });
+    const pil = Object.entries(spec.pilar).map(([k, p]) => `Pilar ${k} ${per[k]}/${tot[k]}`).join(' · ');
+    note.innerHTML = ind.length
+      ? `<b>Status komponen yang sudah tayang:</b> ${pil}. ${latest?.periode ? `IRED terbaru: ${latest.periode}. ` : ''}Pilar tanpa komponen belum dihitung dan bobotnya dibagi ulang ke pilar lain (lihat bagian 8).`
+      : `<b>Data belum diterbitkan.</b> Angka IRED tayang setelah pull request pembaruan data disetujui analis. Metodologi di halaman ini berlaku untuk semua rilis.`;
+  }
+  if (!spec) return;
+  // bobot
+  const a = spec.bobot.alpha, w = spec.bobot.omega_k, eff = {A: w * a, B: w * (1 - a), C: 1 - w};
+  document.getElementById('bobotTeks').innerHTML = `Dengan bobot usulan <var>α</var> = ${fmt(a, 1)} dan <var>ω</var> = ${fmt(w, 1)}, bobot efektif tiap pilar dalam IRED adalah:`;
+  document.getElementById('wbar').innerHTML = Object.entries(eff).map(([k, v]) =>
+    `<div style="flex:${v};background:${css(PCOL[k])}" title="Pilar ${k} ${spec.pilar[k].name}: ${fmt(v * 100)}%">${k} · ${spec.pilar[k].name} ${fmt(v * 100)}%</div>`).join('');
+  document.getElementById('wbar').setAttribute('aria-label', Object.entries(eff).map(([k, v]) => `Pilar ${k} ${fmt(v * 100)} persen`).join(', '));
+  document.getElementById('minKomp').textContent = spec.min_komponen_per_pilar;
+  // tabel komponen
+  const chip = c => tersedia[c.series] ? '<span class="chip ok">✓ tayang</span>'
+    : ({siap: '<span class="chip wait">siap, belum tertarik</span>', perlu_id: '<span class="chip wait">… perlu ID</span>', perlu_akses: '<span class="chip no">perlu akses</span>', manual: '<span class="chip no">manual</span>'})[c.status] || `<span class="chip no">${c.status}</span>`;
+  let html = '<thead><tr><th>Komponen</th><th>Arah</th><th>Perlakuan</th><th>Musiman</th><th>MVP</th><th>Sumber</th><th>Status</th></tr></thead><tbody>';
+  for (const [k, p] of Object.entries(spec.pilar)) {
+    html += `<tr class="grp"><td colspan="7"><span class="pd" style="background:${css(PCOL[k])}"></span>Pilar ${k} · ${p.name}</td></tr>`;
+    html += spec.komponen.filter(c => c.pilar === k).map(c => `<tr><td>${c.nama}</td><td title="${c.arah > 0 ? 'kenaikan = membaik' : 'kenaikan = memburuk'}">${c.arah > 0 ? '↑' : '↓'}</td><td>${TRANS[c.transformasi] || c.transformasi}</td><td>${c.penyesuaian_musiman ? 'ya' : '–'}</td><td>${c.mvp ? 'ya' : '–'}</td><td>${c.sumber}</td><td>${chip(c)}</td></tr>`).join('');
+  }
+  document.getElementById('tKomp').innerHTML = html + '</tbody>';
+})();
+
+// sorot daftar isi sesuai bagian yang sedang dibaca
+const links = [...document.querySelectorAll('.toc a')];
+const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), {rootMargin: '-20% 0px -70% 0px'});
+document.querySelectorAll('article section').forEach(s => obs.observe(s));
+</script>
+</body>
+</html>

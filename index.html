@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NADI – Nowcast Aktivitas dan Daya Beli Indonesia | INDEF</title>
+<meta name="robots" content="noindex"><!-- hapus saat peluncuran publik -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<style>
+:root{
+  /* Brand INDEF */
+  --navy:#0B3B8C; --navy-900:#072a66; --navy-700:#0e3d7e; --gold:#F5C518; --gold-soft:#FCE9A6;
+  /* Permukaan & tinta */
+  --page:#F4F6FA; --surface:#FFFFFF; --ink:#16202C; --ink-2:#5A6472; --hair:#E3E7EE; --grid:#ECEFF4; --axis:#C2C8D2;
+  /* Seri (tervalidasi: semua pasangan lolos CVD & kontras >= 3:1 di permukaan putih) */
+  --s-ired:#1f5fc4; --s-a:#00a88a; --s-b:#e0631f; --s-c:#b8358a;
+  /* Status (selalu dengan ikon + label) */
+  --good:#0aac23; --good-ink:#006c10; --warn:#fbb315; --serious:#f18a59; --crit:#dc3c3d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.5}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;letter-spacing:-.01em}
+a{color:var(--navy)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- Header dengan ornamen denyut nadi ---------- */
+header{position:relative;background:linear-gradient(135deg,var(--navy-900) 0%,var(--navy) 55%,#1550b0 100%);color:#fff;overflow:hidden}
+header .ledger{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
+header .pulse{position:absolute;left:0;width:100%;bottom:166px;height:64px;opacity:.85;pointer-events:none}
+header .pulse path{fill:none;stroke:var(--gold);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(245,197,24,.55))}
+header .pulse path.ghost{stroke:rgba(255,255,255,.18);stroke-width:1;filter:none}
+.top{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.brand{display:flex;gap:14px;align-items:center}
+.mark{width:46px;height:46px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 3px rgba(245,197,24,.55)}
+.brand .t1{font:700 22px/1 'Space Grotesk';letter-spacing:.04em}
+.brand .t2{font-size:12px;color:#CFDBF2;margin-top:4px}
+nav{display:flex;flex-wrap:wrap;gap:2px}
+nav a{color:#DCE5F5;text-decoration:none;font-size:13px;font-weight:500;padding:8px 11px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none}
+.hero{position:relative;padding:18px 0 240px;display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:end}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:34px;line-height:1.15;margin:8px 0 10px}
+.hero p{color:#D6E0F3;max-width:560px;margin:0}
+.formula{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 18px;backdrop-filter:blur(2px)}
+.formula .eq{font:600 15px 'Space Grotesk';color:#fff}
+.formula .eq b{color:var(--gold)}
+.wbar{display:flex;gap:2px;height:30px;margin:12px 0 8px;border-radius:6px;overflow:hidden}
+.wbar div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff}
+.wlegend{display:flex;justify-content:space-between;font-size:11px;color:#CFDBF2}
+
+/* ---------- Banner mockup ---------- */
+.mock{margin:-160px 0 18px;position:relative;z-index:2;display:flex;gap:10px;align-items:flex-start;background:#FFF8DB;border:1px solid #F2DC85;border-left:4px solid var(--gold);border-radius:10px;padding:10px 14px;font-size:13px;color:#4A3E00}
+
+/* ---------- Kartu ---------- */
+.card{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:20px;box-shadow:0 1px 2px rgba(11,59,140,.04)}
+.kpis{position:relative;z-index:2;display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:14px}
+.kpi-main{position:relative;overflow:hidden}
+.kpi-main::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;border:18px solid rgba(11,59,140,.05)}
+.label{font-size:12px;color:var(--ink-2);font-weight:500}
+.big{font:700 64px/1 'Space Grotesk';color:var(--navy);margin-top:6px}
+.mid{font:700 34px/1 'Space Grotesk';margin-top:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+.chip.good{background:#E3F5E6;color:var(--good-ink)}
+.chip.warn{background:#FFF3D0;color:#6B4D00}
+.chip.crit{background:#FBE3E3;color:#8E1F1F}
+.chip.idle{background:#EEF1F6;color:var(--ink-2)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.pill-tag{display:inline-flex;align-items:center;gap:6px}
+.kpis>.card{display:flex;flex-direction:column}
+.spark{height:46px;margin-top:auto;padding-top:8px;min-height:60px}
+.delta{font-size:13px;margin-top:6px}
+.delta .up{color:var(--good-ink);font-weight:600}.delta .down{color:#B3261E;font-weight:600}
+
+section{padding:30px 0 6px}
+.sec-h{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:12px}
+.sec-h h2{font-size:22px;display:flex;align-items:center;gap:10px}
+.sec-h h2::before{content:"";width:22px;height:12px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 12'%3E%3Cpath d='M0 6h6l2-5 3 10 2-5h9' fill='none' stroke='%23F5C518' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+.muted{color:var(--ink-2);font-size:13px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.two.reg{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.two>*,.kpis>*,.hero>*{min-width:0}
+.chart{width:100%;height:380px}
+.seg{display:inline-flex;background:#EEF1F6;border-radius:9px;padding:3px}
+.seg button{white-space:nowrap;border:0;background:transparent;font:500 12px Inter;color:var(--ink-2);padding:6px 11px;border-radius:7px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:16px;height:2px;border-radius:2px;display:inline-block}
+details.tv{margin-top:10px}
+details.tv summary{cursor:pointer;font-size:12px;color:var(--navy);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{padding:7px 8px;border-bottom:1px solid #EEF0F4;text-align:left}
+th{background:#F3F6FB;font-weight:600;color:#34404F}
+td.r,th.r{text-align:right}
+.tvwrap{max-height:260px;overflow:auto;margin-top:8px;border:1px solid var(--hair);border-radius:8px}
+
+/* ---------- Peta petak provinsi ---------- */
+.tilemap{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:3px;margin-top:6px;container-type:inline-size}
+.tilemap>.empty{grid-column:1/-1}
+.tile{aspect-ratio:1/1;border-radius:6px;display:flex;align-items:center;justify-content:center;font:600 clamp(6px,1.3cqi,10px) Inter;letter-spacing:-.02em;overflow:hidden;white-space:nowrap;cursor:default;position:relative;transition:transform .12s}
+.tile:hover,.tile:focus-visible{transform:scale(1.12);z-index:3;outline:2px solid var(--gold);outline-offset:1px}
+.ramp{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:11px;color:var(--ink-2);margin-top:12px}
+.ramp .bar{flex:1 0 120px;max-width:260px;height:10px;border-radius:5px}
+#tip{position:fixed;pointer-events:none;background:#fff;border:1px solid var(--hair);box-shadow:0 6px 20px rgba(16,32,60,.14);border-radius:10px;padding:9px 11px;font-size:12px;opacity:0;transition:opacity .1s;z-index:50;min-width:160px}
+#tip b{font-family:'Space Grotesk'}
+
+/* ---------- Status sumber ---------- */
+.srcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.src{border:1px solid var(--hair);border-radius:12px;padding:12px 14px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.src .n{font-weight:600}
+.src .m{font-size:12px;color:var(--ink-2)}
+
+footer{margin-top:34px;background:var(--navy-900);color:#CFDBF2;font-size:13px;position:relative;overflow:hidden}
+footer .wrap{padding-top:26px;padding-bottom:26px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer b{color:#fff}
+
+@media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr);padding-bottom:240px}.kpis{grid-template-columns:1fr 1fr}.two,.two.reg{grid-template-columns:minmax(0,1fr)}.big{font-size:52px}}
+@media (max-width:560px){.kpis{grid-template-columns:1fr}.hero h1{font-size:26px}.tilemap{gap:2px}.tile{font-size:0}}
+.empty{padding:36px 16px;text-align:center;color:var(--ink-2);border:1px dashed var(--axis);border-radius:12px;background:#FAFBFD;font-size:13px}
+.mock[data-tone=ok]{background:#EEF4FC;border-color:#C9DDF7;border-left-color:var(--navy);color:#183153}
+.mock a{color:inherit;font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="ledger" aria-hidden="true"></div>
+  <svg class="pulse" viewBox="0 0 1400 90" preserveAspectRatio="none" aria-hidden="true">
+    <path class="ghost" d="M0 60 H1400"/>
+    <path d="M0 60 H210 l14 -8 10 8 H330 l10 -34 14 62 12 -46 9 18 H520 l12 -10 10 10 H700 l10 -46 14 74 12 -52 9 24 H900 l12 -8 10 8 H1080 l10 -30 14 56 12 -42 9 16 H1400"/>
+  </svg>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.4" fill="#F5C518"/></svg>
+        </div>
+        <div><div class="t1">NADI</div><div class="t2">Nowcast Aktivitas dan Daya Beli Indonesia</div></div>
+      </div>
+      <nav aria-label="Navigasi utama"><a href="#ringkas">Ringkasan</a><a href="#indeks">Indeks</a><a href="#kontribusi">Kontribusi</a><a href="#proyeksi">Proyeksi</a><a href="#regional">Regional</a><a href="#sumber">Sumber data</a><a href="metodologi.html">Metodologi</a><a href="jelajah.html" style="background:rgba(245,197,24,.18);color:#fff">Jelajah Data →</a></nav>
+    </div>
+    <div class="hero">
+      <div>
+        <span class="eyebrow">Center of Macroeconomics and Finance · INDEF</span>
+        <h1>Denyut ekonomi riil dan daya beli, diukur setiap bulan</h1>
+        <p>IRED (Indeks Realitas Ekonomi dan Daya Beli) menggabungkan data BPS, satelit, Bank Indonesia, OJK, Google Trends dan big data INDEF menjadi satu indeks bulanan. Rata-rata 2019 = 100.</p>
+      </div>
+      <div class="formula" aria-label="Rumus IRED">
+        <div class="eq">IRED = <b>0,6</b> × Kondisi + <b>0,4</b> × Ekspektasi</div>
+        <div class="muted" style="color:#CFDBF2;font-size:12px;margin-top:2px">Kondisi = 0,5 × Aktivitas Riil + 0,5 × Daya Beli</div>
+        <div class="wbar" role="img" aria-label="Bobot efektif: Aktivitas Riil 30 persen, Daya Beli 30 persen, Ekspektasi 40 persen">
+          <div style="flex:30;background:var(--s-a)">A · 30%</div>
+          <div style="flex:30;background:var(--s-b)">B · 30%</div>
+          <div style="flex:40;background:var(--s-c)">C · 40%</div>
+        </div>
+        <div class="wlegend"><span>Aktivitas Riil</span><span>Daya Beli</span><span>Ekspektasi</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="mock" role="status" id="banner"><strong>Memuat</strong><span>Membaca data terbaru…</span></div>
+
+  <!-- ======================= Ringkasan ======================= -->
+  <section id="ringkas" style="padding-top:0">
+    <div class="kpis">
+      <div class="card kpi-main">
+        <div class="label">IRED · <span id="periode">–</span> <span id="metode" class="muted" style="font-size:11.5px"></span></div>
+        <div style="display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap">
+          <div class="big num" id="iredVal">–</div>
+          <div style="padding-bottom:6px"><div class="delta" id="iredDelta"></div><div style="margin-top:6px" id="iredStatus"></div></div>
+        </div>
+        <div id="sparkI" class="spark" style="height:56px"></div>
+      </div>
+      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-a)"></span>A · Aktivitas Riil</div><div class="mid num" id="vA">–</div><div class="delta" id="dA"></div><div id="sparkA" class="spark"></div></div>
+      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-b)"></span>B · Daya Beli</div><div class="mid num" id="vB">–</div><div class="delta" id="dB"></div><div id="sparkB" class="spark"></div></div>
+      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-c)"></span>C · Ekspektasi</div><div class="mid num" id="vC">–</div><div class="delta" id="dC"></div><div id="sparkC" class="spark"></div></div>
+    </div>
+  </section>
+
+  <!-- ======================= Indeks ======================= -->
+  <section id="indeks">
+    <div class="sec-h">
+      <div><h2>IRED dan tiga pilarnya</h2><div class="muted" id="idxNote">Versi utama ala The Conference Board · garis 100 = rata-rata 2019</div></div>
+      <div class="seg" role="group" aria-label="Rentang waktu" id="range"><button aria-pressed="false" data-m="12">1 th</button><button aria-pressed="false" data-m="36">3 th</button><button aria-pressed="true" data-m="0">Semua</button></div>
+    </div>
+    <div class="card">
+      <div class="legend" id="legMain"></div>
+      <div id="chartMain" class="chart" role="img" aria-label="Grafik garis IRED dan pilarnya"></div>
+      <details class="tv"><summary>Lihat sebagai tabel</summary><div class="tvwrap"><table id="tblMain"></table></div></details>
+    </div>
+  </section>
+
+  <!-- ======================= Kontribusi + Proyeksi ======================= -->
+  <section id="kontribusi">
+    <div class="two">
+      <div>
+        <div class="sec-h"><div><h2>Kontribusi bulan ini</h2><div class="muted">Sumbangan tiap komponen terhadap perubahan IRED (poin)</div></div></div>
+        <div class="card">
+          <div id="chartContrib" class="chart" style="height:360px" role="img" aria-label="Kontribusi komponen terhadap perubahan IRED"></div>
+          <div class="legend" style="margin-top:4px"><span><span class="dot" style="background:var(--s-a)"></span>Pilar A</span><span><span class="dot" style="background:var(--s-b)"></span>Pilar B</span><span><span class="dot" style="background:var(--s-c)"></span>Pilar C</span></div>
+        </div>
+      </div>
+      <div id="proyeksi">
+        <div class="sec-h"><div><h2>Proyeksi 6 bulan</h2><div class="muted" id="projMeta">Keluaran model statistik sederhana, bukan prakiraan resmi INDEF</div></div></div>
+        <div class="card">
+          <div id="chartProj" class="chart" style="height:360px" role="img" aria-label="Proyeksi 6 bulan dengan pita ketidakpastian"></div>
+          <div class="legend" style="margin-top:4px" id="legProj"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= Regional ======================= -->
+  <section id="regional">
+    <div class="sec-h"><div><h2>Peta denyut regional: Nilai Tukar Petani</h2><div class="muted" id="ntpMeta">Memuat…</div></div><a href="jelajah.html#regional" class="muted" style="font-weight:600;color:var(--navy)">Peta lengkap provinsi dan kab/kota →</a></div>
+    <div class="two reg">
+      <div class="card">
+        <div class="label">NTP gabungan per provinsi, <span id="ntpPeriode">–</span> (2018 = 100). Petak disusun mengikuti letak geografis, dari Aceh (kiri atas) sampai Papua (kanan).</div>
+        <div class="tilemap" id="tilemap" aria-label="Peta petak NTP per provinsi"></div>
+        <div class="ramp"><span id="rMin"></span><div class="bar" id="rBar"></div><span id="rMax"></span><span style="margin-left:8px">NTP > 100: harga yang diterima petani naik lebih cepat dari yang dibayar, dibanding 2018</span></div>
+        <details class="tv"><summary>Klaster provinsi (inflasi dan NTP 12 bulan terakhir)</summary><div class="tvwrap"><table id="tblKlaster"></table></div></details>
+      </div>
+      <div class="card">
+        <div class="label">Sebaran NTP antarprovinsi (konvergensi sigma, sd log)</div>
+        <div id="chartSigma" class="chart" style="height:300px" role="img" aria-label="Grafik garis sebaran NTP antarprovinsi"></div>
+        <p class="muted" style="margin:6px 0 0" id="betaNote">Karena semua provinsi berbasis 2018 = 100, sebaran menunjukkan perbedaan <i>perubahan</i>, bukan kesenjangan level.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= Sumber data ======================= -->
+  <section id="sumber">
+    <div class="sec-h"><div><h2>Status sumber data</h2><div class="muted">Angka baru tayang hanya lewat pull request yang disetujui analis. <a href="jelajah.html">Lihat data per indikator →</a></div></div></div>
+    <div id="srcs"></div>
+  </section>
+</main>
+
+<footer>
+  <svg aria-hidden="true" viewBox="0 0 1400 40" preserveAspectRatio="none" style="position:absolute;left:0;right:0;top:0;width:100%;height:40px;opacity:.25"><path d="M0 20 H560 l10 -14 14 28 12 -20 9 6 H1400" fill="none" stroke="#F5C518" stroke-width="1.5"/></svg>
+  <div class="wrap">
+    <div><b>NADI</b> dikembangkan oleh Center of Macroeconomics and Finance, INDEF.<br>Data terbuka berlisensi sesuai sumber masing-masing. Batas wilayah: Indonesia514 (MIT).</div>
+    <div><a href="https://www.indef.or.id" style="color:#fff">indef.or.id</a> · <a href="jelajah.html" style="color:#fff">Jelajah Data</a></div>
+  </div>
+</footer>
+
+<div id="tip" role="tooltip"></div>
+
+<script>
+const DATA = 'data/';
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C = {ired: css('--s-ired'), A: css('--s-a'), B: css('--s-b'), C: css('--s-c'), ink: css('--ink'), ink2: css('--ink-2'), grid: css('--grid'), axis: css('--axis'), navy: css('--navy')};
+const PCOL = {A: C.A, B: C.B, C: C.C};
+const PNAMA = {A: 'A · Aktivitas Riil', B: 'B · Daya Beli', C: 'C · Ekspektasi'};
+const fmt = (v, d = 1) => v == null || v === '' || isNaN(v) ? '–' : Number(v).toLocaleString('id-ID', {minimumFractionDigits: d, maximumFractionDigits: d});
+const num = v => v === '' || v == null ? null : +v;
+const BULAN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const lbl = ym => { const [y, m] = ym.split('-'); return m ? `${BULAN[+m - 1]} ${y}` : y; };
+const ECH = [];
+const mk = (id, opt) => { const c = echarts.init(document.getElementById(id), null, {renderer: 'svg'}); c.setOption(opt); ECH.push(c); return c; };
+addEventListener('resize', () => ECH.forEach(c => c.resize()));
+const AX = {axisLine: {lineStyle: {color: C.axis}}, axisTick: {show: false}, axisLabel: {color: C.ink2, fontSize: 11}, splitLine: {lineStyle: {color: C.grid}}};
+const TT = {backgroundColor: '#fff', borderColor: '#E3E7EE', textStyle: {color: C.ink, fontSize: 12}, extraCssText: 'box-shadow:0 6px 20px rgba(16,32,60,.14);border-radius:10px;'};
+const empty = (id, msg) => { const el = document.getElementById(id); el.innerHTML = `<div class="empty">${msg}</div>`; el.style.height = 'auto'; };
+function parseCSV(t) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < t.length; i++) { const c = t[i];
+    if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c; }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  const [h, ...r] = rows.filter(x => x.length > 1 || x[0] !== '');
+  return r.map(x => Object.fromEntries(h.map((k, i) => [k, x[i] ?? ''])));
+}
+const get = async (f, kind = 'csv') => { try { const r = await fetch(DATA + f, {cache: 'no-cache'}); if (!r.ok) return null; return kind === 'json' ? r.json() : parseCSV(await r.text()); } catch { return null; } };
+const banner = (title, html, tone = 'info') => { const b = document.getElementById('banner'); b.innerHTML = `<strong>${title}</strong><span>${html}</span>`; b.dataset.tone = tone; };
+
+(async () => {
+  const [L, H, P, PM, S, B, K, NTP, IND, PROV] = await Promise.all([
+    get('ired_latest.json', 'json'), get('ired_history.csv'), get('proyeksi_var.csv'), get('proyeksi_var_meta.json', 'json'),
+    get('spasial_sigma.csv'), get('spasial_beta.json', 'json'), get('spasial_klaster.csv'), get('nilai/ntp_provinsi.csv'),
+    get('indikator.csv'), get('wilayah/provinsi.csv')]);
+
+  /* ---------- Banner status ---------- */
+  if (!L) banner('Data belum diterbitkan', 'Angka IRED tayang setelah pull request pembaruan data disetujui analis. Sementara itu, lihat <a href="jelajah.html">Jelajah Data</a>.', 'warn');
+  else banner(`Data ${lbl(L.periode)}`, `diperbarui ${L.dibuat.slice(0, 10)} · ${L.metode_utama}. ${L.catatan ?? ''}` +
+    (L.peringatan?.length ? `<br>${L.peringatan.map(w => `⚠ ${w}`).join('<br>')}` : ''), L.peringatan?.length ? 'warn' : 'ok');
+
+  /* ---------- Ringkasan ---------- */
+  const hist = (H || []).filter(r => r.ired_cb !== '' || r.A || r.B || r.C).map(r => ({...r, date: r.date.slice(0, 7)}));
+  const col = k => hist.map(r => num(r[k]));
+  const has = k => hist.some(r => num(r[k]) != null);
+  const dlt = (s) => { const v = s.filter(x => x != null); if (v.length < 2) return ''; const L1 = v.length - 1; const r = (x, k) => Math.round(x * 10 ** k) / 10 ** k + 0;
+    const d = r(v[L1] - v[L1 - 1], 2), y = v.length > 12 ? r(v[L1] - v[L1 - 12], 1) : null;
+    return `<span class="${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲' : '▼'} ${fmt(Math.abs(d), 2)}</span> dari bulan lalu` + (y == null ? '' : ` · <span class="${y >= 0 ? 'up' : 'down'}">${y >= 0 ? '+' : '−'}${fmt(Math.abs(y), 1)}</span> yoy`); };
+  const spark = (id, s, colr) => { const v = s.slice(-24); if (!v.some(x => x != null)) return;
+    mk(id, {animation: false, grid: {left: 0, right: 4, top: 4, bottom: 2}, xAxis: {type: 'category', show: false, data: hist.slice(-24).map(r => r.date)}, yAxis: {type: 'value', show: false, scale: true},
+      tooltip: {...TT, trigger: 'axis', formatter: p => `${lbl(p[0].axisValue)}: <b>${fmt(p[0].value)}</b>`},
+      series: [{type: 'line', data: v, showSymbol: false, lineStyle: {width: 2, color: colr}, itemStyle: {color: colr}, areaStyle: {color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{offset: 0, color: colr + '33'}, {offset: 1, color: colr + '00'}])}}]}); };
+  if (L) {
+    document.getElementById('periode').textContent = lbl(L.periode);
+    document.getElementById('metode').textContent = L.ired_dfm != null ? `· DFM ${fmt(L.ired_dfm)}` : '';
+    document.getElementById('iredVal').textContent = fmt(L.ired);
+    document.getElementById('iredDelta').innerHTML = dlt(col('ired_cb'));
+    document.getElementById('iredStatus').innerHTML = L.ired == null ? '' : L.ired >= 100 ? '<span class="chip good">✓ Di atas rata-rata 2019</span>' : '<span class="chip crit">! Di bawah rata-rata 2019</span>';
+    for (const p of ['A', 'B', 'C']) {
+      const v = L.pilar?.[p]?.nilai;
+      document.getElementById('v' + p).innerHTML = v == null ? '<span class="muted" style="font:500 14px Inter">belum dihitung</span>' : fmt(v);
+      document.getElementById('d' + p).innerHTML = v == null ? '<span class="chip idle">menunggu data komponen</span>' : dlt(col(p));
+      spark('spark' + p, col(p), PCOL[p]);
+    }
+    spark('sparkI', col('ired_cb'), C.ired);
+  }
+
+  /* ---------- Grafik utama ---------- */
+  if (!hist.length || !has('ired_cb')) empty('chartMain', 'Riwayat IRED belum tersedia.');
+  else {
+    const months = hist.map(r => r.date), N = months.length;
+    const line = (name, data, colr, w, extra = {}) => ({name, type: 'line', data, showSymbol: false, symbolSize: 8, color: colr, lineStyle: {width: w, color: colr}, emphasis: {focus: 'series'}, connectNulls: false, ...extra});
+    const series = [], leg = [];
+    for (const p of ['A', 'B', 'C']) if (has(p)) { series.push(line(PNAMA[p], col(p), PCOL[p], 2)); leg.push(`<span><i style="background:${PCOL[p]}"></i>${PNAMA[p]}</span>`); }
+    if (has('ired_dfm')) { series.push(line('IRED (DFM)', col('ired_dfm'), C.ired, 1.5, {lineStyle: {width: 1.5, type: [5, 4], color: C.ired}})); leg.unshift(`<span><i style="height:0;border-top:2px dashed ${C.ired}"></i>IRED (DFM)</span>`); }
+    const covid = months.includes('2020-03');
+    series.push(line('IRED', col('ired_cb'), C.ired, 3, {endLabel: {show: true, formatter: p => `IRED ${fmt(p.value)}`, color: C.ink, fontSize: 11, fontWeight: 600},
+      markLine: {silent: true, symbol: 'none', label: {formatter: '2019 = 100', color: C.ink2, fontSize: 10, position: 'insideMiddleBottom'}, lineStyle: {color: C.ink2, type: 'solid', width: 1, opacity: .5}, data: [{yAxis: 100}]},
+      markArea: covid ? {silent: true, itemStyle: {color: 'rgba(11,59,140,.05)'}, label: {color: C.ink2, fontSize: 10, position: 'insideTop'}, data: [[{name: 'Pandemi', xAxis: '2020-03'}, {xAxis: months.includes('2021-09') ? '2021-09' : months.at(-1)}]]} : undefined}));
+    leg.unshift(`<span><i style="background:${C.ired};height:3px"></i>IRED</span>`);
+    document.getElementById('legMain').innerHTML = leg.join('');
+    if (!['A', 'C'].every(has)) document.getElementById('idxNote').innerHTML += ' · <b>pilar yang belum punya data tidak digambar</b>';
+    const main = mk('chartMain', {grid: {left: 44, right: 84, top: 18, bottom: 30},
+      tooltip: {...TT, trigger: 'axis', axisPointer: {type: 'line', lineStyle: {color: C.axis}}, formatter: ps => `<b>${lbl(ps[0].axisValue)}</b><br>` + ps.filter(p => p.value != null).map(p => `<span class="dot" style="background:${p.color};margin-right:6px"></span>${p.seriesName}: <b>${fmt(p.value)}</b>`).join('<br>')},
+      xAxis: {type: 'category', data: months, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => v.endsWith('-01') ? v.slice(0, 4) : '', interval: 0}},
+      yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}}, series, dataZoom: [{type: 'inside', zoomOnMouseWheel: false, moveOnMouseMove: false}]});
+    document.querySelectorAll('#range button').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#range button').forEach(x => x.setAttribute('aria-pressed', x === b));
+      const m = +b.dataset.m; main.dispatchAction({type: 'dataZoom', startValue: m ? months[Math.max(0, N - m)] : months[0], endValue: months[N - 1]}); });
+    const cols = ['ired_cb', 'ired_dfm', 'A', 'B', 'C'].filter(has), nm = {ired_cb: 'IRED', ired_dfm: 'IRED (DFM)', A: 'A', B: 'B', C: 'C'};
+    document.getElementById('tblMain').innerHTML = `<thead><tr><th>Bulan</th>${cols.map(c => `<th class="r">${nm[c]}</th>`).join('')}</tr></thead><tbody>` +
+      [...hist].reverse().map(r => `<tr><td>${lbl(r.date)}</td>${cols.map(c => `<td class="r num">${fmt(num(r[c]))}</td>`).join('')}</tr>`).join('') + '</tbody>';
+  }
+
+  /* ---------- Kontribusi ---------- */
+  const KOMP = (L?.komponen || []).filter(k => k.kontribusi_bulan_ini != null).sort((a, b) => a.kontribusi_bulan_ini - b.kontribusi_bulan_ini);
+  if (!KOMP.length) empty('chartContrib', 'Kontribusi komponen belum tersedia.');
+  else mk('chartContrib', {grid: {left: 8, right: 52, top: 8, bottom: 24, containLabel: true},
+    tooltip: {...TT, trigger: 'item', formatter: p => `${p.name}<br>Pilar ${KOMP[p.dataIndex].pilar} · <b>${p.value > 0 ? '+' : ''}${fmt(p.value, 2)}</b> poin`},
+    xAxis: {type: 'value', ...AX, axisLabel: {...AX.axisLabel, formatter: v => (v > 0 ? '+' : '') + fmt(v, 1)}},
+    yAxis: {type: 'category', data: KOMP.map(k => k.nama), ...AX, splitLine: {show: false}, axisLine: {show: false}, axisLabel: {color: C.ink, fontSize: 11, width: 200, overflow: 'truncate'}},
+    series: [{type: 'bar', barWidth: 14, data: KOMP.map(k => ({value: k.kontribusi_bulan_ini, itemStyle: {color: PCOL[k.pilar], borderRadius: k.kontribusi_bulan_ini >= 0 ? [0, 4, 4, 0] : [4, 0, 0, 4]}})),
+      label: {show: true, position: 'right', color: C.ink, fontSize: 11, formatter: p => (p.value > 0 ? '+' : '') + fmt(p.value, 2)},
+      markLine: {silent: true, symbol: 'none', label: {show: false}, lineStyle: {color: C.ink2, type: 'solid', width: 1}, data: [{xAxis: 0}]}}]});
+
+  /* ---------- Proyeksi ---------- */
+  if (!P?.length || !hist.length) empty('chartProj', 'Proyeksi belum dihitung.');
+  else {
+    if (PM) document.getElementById('projMeta').textContent = `${PM.model}; pita ${PM.pita}. ${PM.catatan}`;
+    const pil = [...new Set(P.map(r => r.pilar))], target = pil.includes('ired') ? 'ired' : pil[0];
+    const key = target === 'ired' ? 'ired_cb' : target, colr = target === 'ired' ? C.ired : PCOL[target] || C.ired;
+    const name = target === 'ired' ? 'IRED' : PNAMA[target] || target;
+    const past = hist.filter(r => num(r[key]) != null).slice(-24), f = P.filter(r => r.pilar === target);
+    const xs = [...past.map(r => r.date), ...f.map(r => r.date.slice(0, 7))], H0 = past.length, last = num(past.at(-1)[key]);
+    const pad = Array(H0 - 1).fill(null), lo = f.map(r => +r.batas_bawah), hi = f.map(r => +r.batas_atas), fc = f.map(r => +r.proyeksi);
+    document.getElementById('legProj').innerHTML = `<span><i style="background:${colr};height:3px"></i>${name}</span><span><i style="height:0;border-top:2px dashed ${colr}"></i>Proyeksi</span><span><i style="background:${colr}2e;height:10px"></i>Pita ${PM?.pita ?? ''}</span>`;
+    mk('chartProj', {grid: {left: 44, right: 64, top: 18, bottom: 30},
+      tooltip: {...TT, trigger: 'axis', formatter: ps => { const i = ps[0].dataIndex - H0; const head = `<b>${lbl(ps[0].axisValue)}</b><br>`;
+        return i < 0 ? head + `${name}: <b>${fmt(num(past[i + H0][key]))}</b>` : head + `Proyeksi: <b>${fmt(fc[i])}</b><br><span style="color:${C.ink2}">pita: ${fmt(lo[i])} – ${fmt(hi[i])}</span>`; }},
+      xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => +v.slice(5) % 6 === 1 ? lbl(v) : '', interval: 0}},
+      yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}},
+      series: [
+        {type: 'line', stack: 'pita', data: [...pad, last, ...lo], lineStyle: {opacity: 0}, showSymbol: false, silent: true, tooltip: {show: false}},
+        {type: 'line', stack: 'pita', data: [...pad, 0, ...hi.map((v, i) => +(v - lo[i]).toFixed(3))], lineStyle: {opacity: 0}, showSymbol: false, silent: true, areaStyle: {color: colr + '2e'}},
+        {name, type: 'line', data: [...past.map(r => num(r[key])), ...Array(f.length).fill(null)], showSymbol: false, lineStyle: {width: 3, color: colr}, itemStyle: {color: colr}},
+        {name: 'Proyeksi', type: 'line', data: [...pad, last, ...fc], showSymbol: false, lineStyle: {width: 2, type: [6, 4], color: colr}, itemStyle: {color: colr},
+          endLabel: {show: true, formatter: p => fmt(p.value), color: C.ink, fontSize: 11, fontWeight: 600},
+          markLine: {silent: true, symbol: 'none', label: {formatter: 'nowcast', color: C.ink2, fontSize: 10}, lineStyle: {color: C.axis, type: 'solid'}, data: [{xAxis: past.at(-1).date}]}}]});
+  }
+
+  /* ---------- Regional ---------- */
+  const POS = {11:[0,0],12:[1,0],21:[3,0],13:[1,1],14:[2,1],17:[1,2],15:[2,2],19:[3,2],16:[2,3],18:[2,4],31:[3,4],36:[3,5],32:[4,5],33:[5,5],34:[5,6],35:[6,5],
+    51:[7,5],52:[8,5],53:[9,5],61:[5,2],65:[7,1],64:[7,2],62:[6,3],63:[7,3],75:[9,1],71:[10,1],72:[9,2],76:[8,3],73:[9,3],74:[10,3],82:[11,1],81:[11,3],92:[12,1],91:[13,1],94:[14,1],96:[13,2],97:[14,2],95:[14,3]};
+  const RAMP = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e'];
+  const SING = Object.fromEntries((PROV || []).map(p => [p.kode, p.singkatan]));
+  const tip = document.getElementById('tip');
+  const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = Math.min(e.clientX + 14, innerWidth - 200) + 'px'; tip.style.top = (e.clientY + 14) + 'px'; };
+  if (!NTP?.length) { document.getElementById('ntpMeta').textContent = 'Data NTP provinsi belum diterbitkan.'; empty('tilemap', 'Belum ada data.'); }
+  else {
+    const key = r => `${r.tahun}-${String(r.bulan).padStart(2, '0')}`;
+    const per = NTP.map(key).sort().at(-1), prevY = `${+per.slice(0, 4) - 1}${per.slice(4)}`;
+    const cur = NTP.filter(r => key(r) === per), old = Object.fromEntries(NTP.filter(r => key(r) === prevY).map(r => [r.kode_wilayah, +r.nilai]));
+    document.getElementById('ntpMeta').textContent = `Sumber: ${cur[0].sumber}.`;
+    document.getElementById('ntpPeriode').textContent = lbl(per);
+    const vals = cur.map(r => +r.nilai), lo = Math.floor(Math.min(...vals) / 10) * 10, hi = Math.ceil(Math.max(...vals) / 10) * 10;
+    const step = v => Math.min(RAMP.length - 1, Math.floor((v - lo) / (hi - lo) * RAMP.length));
+    document.getElementById('rMin').textContent = lo; document.getElementById('rMax').textContent = hi;
+    document.getElementById('rBar').style.background = `linear-gradient(90deg,${RAMP.join(',')})`;
+    const tm = document.getElementById('tilemap');
+    for (const r of cur) { const pos = POS[r.kode_wilayah]; if (!pos) continue;
+      const v = +r.nilai, s = step(v), t = document.createElement('div'), yoy = old[r.kode_wilayah] ? (v / old[r.kode_wilayah] - 1) * 100 : null;
+      t.className = 'tile'; t.tabIndex = 0; t.textContent = SING[r.kode_wilayah] || r.kode_wilayah;
+      t.style.gridColumn = pos[0] + 1; t.style.gridRow = pos[1] + 1; t.style.background = RAMP[s]; t.style.color = s >= 3 ? '#fff' : '#0b2148';
+      t.setAttribute('aria-label', `${r.nama_wilayah}: NTP ${fmt(v, 2)}`);
+      const html = `<b>${r.nama_wilayah}</b><br>NTP: <b class="num">${fmt(v, 2)}</b>` + (yoy == null ? '' : `<br><span style="color:${C.ink2}">${yoy >= 0 ? '▲' : '▼'} ${fmt(Math.abs(yoy), 2)}% dibanding setahun lalu</span>`);
+      t.onmousemove = e => showTip(e, html); t.onmouseleave = () => tip.style.opacity = 0;
+      t.onfocus = () => { const b = t.getBoundingClientRect(); showTip({clientX: b.right, clientY: b.bottom}, html); }; t.onblur = () => tip.style.opacity = 0;
+      tm.appendChild(t); }
+  }
+  if (K?.length) document.getElementById('tblKlaster').innerHTML = '<thead><tr><th>Provinsi</th><th class="r">Inflasi yoy (rata-rata 12 bln)</th><th class="r">NTP (rata-rata 12 bln)</th><th class="r">Klaster</th></tr></thead><tbody>' +
+    [...K].sort((a, b) => a.klaster - b.klaster || a.provinsi.localeCompare(b.provinsi)).map(r => `<tr><td>${r.provinsi}</td><td class="r num">${fmt(r.inflasi_yoy_12b, 2)}</td><td class="r num">${fmt(r.ntp_12b, 1)}</td><td class="r">${r.klaster}</td></tr>`).join('') + '</tbody>';
+  else document.getElementById('tblKlaster').innerHTML = '<tbody><tr><td class="muted">Klaster belum dihitung.</td></tr></tbody>';
+  if (!S?.length) empty('chartSigma', 'Analisis konvergensi belum dihitung.');
+  else {
+    mk('chartSigma', {grid: {left: 44, right: 54, top: 18, bottom: 30},
+      tooltip: {...TT, trigger: 'axis', formatter: ps => `<b>${lbl(ps[0].axisValue)}</b><br>sd log NTP: <b>${fmt(ps[0].value, 3)}</b>`},
+      xAxis: {type: 'category', data: S.map(r => r.date.slice(0, 7)), ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => v.endsWith('-01') ? v.slice(0, 4) : '', interval: 0}},
+      yAxis: {type: 'value', ...AX, axisLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => fmt(v, 2)}},
+      series: [{type: 'line', data: S.map(r => +r.sd_log_ntp), showSymbol: false, lineStyle: {width: 2.5, color: C.navy}, itemStyle: {color: C.navy}, areaStyle: {color: 'rgba(11,59,140,.07)'},
+        endLabel: {show: true, formatter: p => fmt(p.value, 3), color: C.ink, fontSize: 11, fontWeight: 600}}]});
+    if (B?.beta) document.getElementById('betaNote').innerHTML = `Konvergensi beta ${B.beta.periode} (${B.beta.n_provinsi} provinsi): koefisien ${fmt(B.beta.koefisien, 2)}, p = ${fmt(B.beta.p_value, 3)}, artinya <b>${B.beta.tafsir}</b>. Karena semua provinsi berbasis 2018 = 100, ini menunjukkan perbedaan <i>perubahan</i>, bukan kesenjangan level.`;
+  }
+
+  /* ---------- Status sumber data (dari indikator.csv) ---------- */
+  if (!IND?.length) document.getElementById('srcs').innerHTML = '<div class="empty">Katalog indikator belum diterbitkan.</div>';
+  else {
+    const chip = i => i.tersedia === 'ya' ? ['good', '✓ tayang'] : ({siap: ['warn', '◐ belum tertarik'], perlu_id: ['warn', '… perlu ID'], perlu_akses: ['crit', '! perlu akses'], manual: ['idle', '✎ manual']})[i.status] || ['idle', i.status || '–'];
+    const groups = {}; IND.forEach(i => (groups[i.kelompok] ??= []).push(i));
+    const n = IND.filter(i => i.tersedia === 'ya').length;
+    document.getElementById('srcs').innerHTML = `<p class="muted" style="margin:0 0 10px">${n} dari ${IND.length} indikator sudah tayang.</p>` + Object.entries(groups).map(([g, list]) =>
+      `<h3 style="font-size:14px;margin:14px 0 8px;color:var(--navy)">${g}</h3><div class="srcs">` + list.map(i => { const [c, t] = chip(i);
+        return `<div class="src"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><span class="n">${i.nama}</span><span class="chip ${c}" style="white-space:nowrap">${t}</span></div>
+          <div class="m">${i.sumber} · ${i.frekuensi} · ${i.pilar}</div>${i.catatan ? `<div class="m">${i.catatan}</div>` : ''}</div>`; }).join('') + '</div>').join('');
+  }
+})();
+</script>
+</body>
+</html>

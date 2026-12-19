@@ -1,0 +1,39 @@
+kode_wilayah,provinsi,inflasi_yoy_12b,ntp_12b,klaster
+11,Aceh,5.53,126.28,1
+12,Sumatera Utara,3.84,155.99,3
+13,Sumatera Barat,3.92,130.0,4
+14,Riau,3.79,194.5,3
+15,Jambi,3.45,185.68,3
+16,Sumatera Selatan,2.86,144.32,2
+17,Bengkulu,3.29,203.8,3
+18,Lampung,2.37,131.7,2
+19,Kepulauan Bangka Belitung,2.98,160.96,3
+21,Kepulauan Riau,3.62,109.36,4
+31,DKI Jakarta,2.91,109.07,2
+32,Jawa Barat,3.12,118.94,2
+33,Jawa Tengah,2.99,118.25,2
+34,Daerah Istimewa Yogyakarta,3.17,110.36,2
+35,Jawa Timur,3.33,119.28,2
+36,Banten,3.04,111.93,2
+51,Bali,3.12,104.37,2
+52,Nusa Tenggara Barat,3.68,130.33,4
+53,Nusa Tenggara Timur,2.79,100.94,2
+61,Kalimantan Barat,3.32,174.81,3
+62,Kalimantan Tengah,4.45,138.48,1
+63,Kalimantan Selatan,4.57,132.42,1
+64,Kalimantan Timur,3.49,147.57,3
+65,Kalimantan Utara,2.94,117.14,2
+71,Sulawesi Utara,4.09,129.76,4
+72,Sulawesi Tengah,3.44,102.1,4
+73,Sulawesi Selatan,3.73,120.45,4
+74,Sulawesi Tenggara,4.09,106.66,4
+75,Gorontalo,3.88,129.57,4
+76,Sulawesi Barat,2.85,129.52,2
+81,Maluku,3.89,96.07,4
+82,Maluku Utara,4.25,101.73,4
+91,Papua Barat,5.2,102.32,1
+92,Papua Barat Daya,4.1,100.84,4
+94,Papua,3.23,102.68,2
+95,Papua Selatan,3.72,110.34,4
+96,Papua Tengah,3.79,100.85,4
+97,Papua Pegunungan,4.61,94.27,1

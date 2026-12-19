@@ -1,0 +1,39 @@
+kode,nama,singkatan,pulau
+11,Aceh,ACEH,Sumatera
+12,Sumatera Utara,SUMUT,Sumatera
+13,Sumatera Barat,SUMBAR,Sumatera
+14,Riau,RIAU,Sumatera
+15,Jambi,JAMBI,Sumatera
+16,Sumatera Selatan,SUMSEL,Sumatera
+17,Bengkulu,BKL,Sumatera
+18,Lampung,LPG,Sumatera
+19,Kepulauan Bangka Belitung,BABEL,Sumatera
+21,Kepulauan Riau,KEPRI,Sumatera
+31,DKI Jakarta,DKI,Jawa
+32,Jawa Barat,JABAR,Jawa
+33,Jawa Tengah,JATENG,Jawa
+34,Daerah Istimewa Yogyakarta,DIY,Jawa
+35,Jawa Timur,JATIM,Jawa
+36,Banten,BANTEN,Jawa
+51,Bali,BALI,Bali-Nusa Tenggara
+52,Nusa Tenggara Barat,NTB,Bali-Nusa Tenggara
+53,Nusa Tenggara Timur,NTT,Bali-Nusa Tenggara
+61,Kalimantan Barat,KALBAR,Kalimantan
+62,Kalimantan Tengah,KALTENG,Kalimantan
+63,Kalimantan Selatan,KALSEL,Kalimantan
+64,Kalimantan Timur,KALTIM,Kalimantan
+65,Kalimantan Utara,KALTARA,Kalimantan
+71,Sulawesi Utara,SULUT,Sulawesi
+72,Sulawesi Tengah,SULTENG,Sulawesi
+73,Sulawesi Selatan,SULSEL,Sulawesi
+74,Sulawesi Tenggara,SULTRA,Sulawesi
+75,Gorontalo,GTLO,Sulawesi
+76,Sulawesi Barat,SULBAR,Sulawesi
+81,Maluku,MALUKU,Maluku
+82,Maluku Utara,MALUT,Maluku
+91,Papua Barat,PB,Papua
+92,Papua Barat Daya,PBD,Papua
+94,Papua,PAPUA,Papua
+95,Papua Selatan,PS,Papua
+96,Papua Tengah,PT,Papua
+97,Papua Pegunungan,PP,Papua

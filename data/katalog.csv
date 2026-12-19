@@ -1,0 +1,29 @@
+kode,level,n_wilayah,n_baris,awal,akhir,pembaruan,sumber_terbaru,ukuran_kb
+inflasi_umum_yoy,negara,1,107,2018-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1709+2261 disambung dengan m-to-m var 1, y-on-y resmi var 2263, diambil 2026-12-19",15
+ihk_umum,negara,1,107,2018-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1709+2261 disambung dengan m-to-m var 1, diambil 2026-12-19",12
+ntp_provinsi,provinsi,38,3370,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1741, diambil 2026-12-19",288
+ntp_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1741, diambil 2026-12-19",8
+inflasi_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2263, diambil 2026-12-19",112
+inflasi_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2249, diambil 2026-12-19",439
+pdb_konsumsi_rt_yoy,negara,1,67,2010-01,2026-07,2026-12-19,"BPS, WebAPI BPS var 108, diambil 2026-12-19",6
+dunia_inflasi,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (PCPIPCH), IMF WEO PCPIPCH, diambil 2026-12-19",22
+dunia_pdb_riil,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (NGDP_RPCH), IMF WEO NGDP_RPCH, diambil 2026-12-19",23
+dunia_pengangguran,negara,10,185,2005,2025,2026-12-19,"IMF World Economic Outlook (LUR), IMF WEO LUR, diambil 2026-12-19",18
+inflasi_mtm_nasional,negara,1,203,2010-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1, diambil 2026-12-19",16
+inflasi_mtm_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2262, diambil 2026-12-19",112
+ntn_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1713, diambil 2026-12-19",8
+ekspor_total,negara,1,57,2022-01,2026-09,2026-12-19,"BPS, WebAPI BPS var 2409, diambil 2026-12-19",5
+tpt_nasional,negara,1,34,2010-02,2026-08,2026-12-19,"BPS, WebAPI BPS var 543, diambil 2026-12-19",3
+tpt_provinsi,provinsi,38,1170,2010-02,2026-08,2026-12-19,"BPS, WebAPI BPS var 543, diambil 2026-12-19",109
+kemiskinan_nasional,negara,1,28,2012-03,2026-03,2026-12-19,"BPS, WebAPI BPS var 192, diambil 2026-12-19",3
+kemiskinan_provinsi,provinsi,38,966,2012-03,2026-03,2026-12-19,"BPS, WebAPI BPS var 192, diambil 2026-12-19",90
+gini_nasional,negara,1,31,2010-03,2026-03,2026-12-19,"BPS, WebAPI BPS var 98, diambil 2026-12-19",3
+gini_provinsi,provinsi,38,1065,2010-03,2026-03,2026-12-19,"BPS, WebAPI BPS var 98, diambil 2026-12-19",99
+upah_per_jam_nasional,negara,1,11,2015,2025,2026-12-19,"BPS, WebAPI BPS var 1172, diambil 2026-12-19",1
+upah_per_jam_provinsi,provinsi,38,382,2015,2025,2026-12-19,"BPS, WebAPI BPS var 1172, diambil 2026-12-19",33
+pdrb_nasional_yoy,negara,1,14,2011,2025,2026-12-19,"BPS, WebAPI BPS var 291, diambil 2026-12-19",1
+pdrb_provinsi_yoy,provinsi,38,519,2011,2025,2026-12-19,"BPS, WebAPI BPS var 291, diambil 2026-12-19",42
+dunia_harga_sawit,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Palm oil', diambil 2026-12-19",25
+dunia_harga_karet,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Rubber, TSR20', diambil 2026-12-19",26
+dunia_harga_brent,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Crude oil, Brent', diambil 2026-12-19",27
+dunia_harga_beras,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Rice, Thai 5%', diambil 2026-12-19",26
