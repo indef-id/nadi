@@ -425,9 +425,11 @@ async function renderDun(kode) {
   document.getElementById('dSrc').innerHTML = `Sumber: ${rows[0].sumber}. ${m.catatan ? 'Catatan: ' + m.catatan + '. ' : ''}${csvLink(kode)}`;
 }
 function renderKomoditas(kode, m, rows, d) {
-  const L = rows.length - 1, last = rows[L], yoy = rows[L - 12] ? (last.nilai / rows[L - 12].nilai - 1) * 100 : null;
-  const sgn = v => v == null ? '–' : `<span style="color:var(--ink)">${v >= 0 ? '▲' : '▼'} ${fmt(Math.abs(v), 1)}%</span>`;  // harga komoditas: arah netral, tanpa warna baik/buruk
-  const mom = rows[L - 1] ? (last.nilai / rows[L - 1].nilai - 1) * 100 : null;
+  // seri bersatuan persen (mis. suku bunga): perubahan dalam poin; harga dan indeks: perubahan dalam persen
+  const rate = /^persen/.test(m.satuan || ''), L = rows.length - 1, last = rows[L];
+  const ch = p => !p ? null : rate ? last.nilai - p.nilai : (last.nilai / p.nilai - 1) * 100;
+  const sgn = v => v == null ? '–' : `<span style="color:var(--ink)">${v >= 0 ? '▲' : '▼'} ${rate ? fmt(Math.abs(v), 2) + ' poin' : fmt(Math.abs(v), 1) + '%'}</span>`;  // arah netral, tanpa warna baik/buruk
+  const mom = ch(rows[L - 1]), yoy = ch(rows[L - 12]);
   document.getElementById('dBody').innerHTML = `<div class="kpis3">
       <div class="kpi"><div class="l">Terakhir · ${perLbl(last.key, 'bulanan')}</div><div class="v num">${fmt(last.nilai, d)}</div><div class="muted">${m.satuan}</div></div>
       <div class="kpi"><div class="l">Dibanding bulan lalu</div><div class="v num" style="font-size:20px">${sgn(mom)}</div></div>
