@@ -6,9 +6,12 @@ ntp_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1741, d
 inflasi_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2263, diambil 2026-12-19",112
 inflasi_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2249, diambil 2026-12-19",439
 pdb_konsumsi_rt_yoy,negara,1,67,2010-01,2026-07,2026-12-19,"BPS, WebAPI BPS var 108, diambil 2026-12-19",6
+iek_bi,negara,1,179,2012-01,2026-11,2026-12-19,"Bank Indonesia, lampiran Data Series rilis BI terbaru (Data-Series-SK), Tabel 1, baris 'Indeks Ekspektasi Konsumen (IEK)', diambil 2026-12-19",31
+ipr_penjualan_eceran,negara,1,178,2012-01,2026-10,2026-12-19,"Bank Indonesia, lampiran Data Series rilis BI terbaru (Data-Series-SPE), Tabel 1, baris 'INDEKS TOTAL', diambil 2026-12-19",28
 dunia_inflasi,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (PCPIPCH), IMF WEO PCPIPCH, diambil 2026-12-19",22
 dunia_pdb_riil,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (NGDP_RPCH), IMF WEO NGDP_RPCH, diambil 2026-12-19",23
 dunia_pengangguran,negara,10,185,2005,2025,2026-12-19,"IMF World Economic Outlook (LUR), IMF WEO LUR, diambil 2026-12-19",18
+dunia_konsumsi_rt,negara,10,260,2000,2025,2026-12-19,"World Bank WDI (NE.CON.PRVT.KD.ZG), World Bank WDI NE.CON.PRVT.KD.ZG, diambil 2026-12-19",32
 inflasi_mtm_nasional,negara,1,203,2010-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1, diambil 2026-12-19",16
 inflasi_mtm_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2262, diambil 2026-12-19",112
 ntn_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1713, diambil 2026-12-19",8
@@ -27,3 +30,7 @@ dunia_harga_sawit,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity 
 dunia_harga_karet,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Rubber, TSR20', diambil 2026-12-19",26
 dunia_harga_brent,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Crude oil, Brent', diambil 2026-12-19",27
 dunia_harga_beras,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Rice, Thai 5%', diambil 2026-12-19",26
+dunia_fed_funds,negara,1,203,2010-01,2026-11,2026-12-19,"Federal Reserve Bank of New York (EFFR, rata-rata bulanan; sama dengan FRED FEDFUNDS), NY Fed EFFR harian, rata-rata bulanan hari kalender, diambil 2026-12-19",40
+dunia_indeks_dolar,negara,1,203,2010-01,2026-11,2026-12-19,"Federal Reserve H.10 (Broad Dollar Index, nominal, bulanan; sama dengan FRED DTWEXBGS), Fed H10 'Broad Dollar Index -- Nominal, Monthly', diambil 2026-12-19",40
+oecd_cli_indonesia,negara,1,203,2010-01,2026-11,2026-12-19,"OECD (Composite Leading Indicators), OECD Data Explorer IDN.M.LI.IX._Z.AA.IX._Z.H, diambil 2026-12-19",28
+oecd_keyakinan_konsumen,negara,1,202,2010-01,2026-10,2026-12-19,"OECD (Composite Leading Indicators, consumer confidence), OECD Data Explorer IDN.M.CCICP.IX._Z.AA.IX._Z.H, diambil 2026-12-19",33
