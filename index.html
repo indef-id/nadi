@@ -11,11 +11,11 @@
 <style>
 :root{
   /* Brand INDEF */
-  --navy:#0B3B8C; --navy-900:#072a66; --navy-700:#0e3d7e; --gold:#F5C518; --gold-soft:#FCE9A6;
+  --navy:#0B3B8C; --navy-900:#072a66; --navy-700:#0e3d7e; --gold:#FFFF00; --gold-soft:#FFFFB3;
   /* Permukaan & tinta */
   --page:#F4F6FA; --surface:#FFFFFF; --ink:#16202C; --ink-2:#5A6472; --hair:#E3E7EE; --grid:#ECEFF4; --axis:#C2C8D2;
-  /* Seri (tervalidasi: semua pasangan lolos CVD & kontras >= 3:1 di permukaan putih) */
-  --s-ired:#1f5fc4; --s-a:#00a88a; --s-b:#e0631f; --s-c:#b8358a;
+  /* Seri: warna murni (IRED biru INDEF seperti mockup, A merah, B kuning, C hijau) */
+  --s-ired:#194B80; --s-a:#E00000; --s-b:#FFD000; --s-c:#00A03C;
   /* Status (selalu dengan ikon + label) */
   --good:#0aac23; --good-ink:#006c10; --warn:#fbb315; --serious:#f18a59; --crit:#dc3c3d;
 }
@@ -30,11 +30,15 @@ a{color:var(--navy)}
 header{position:relative;background:linear-gradient(135deg,var(--navy-900) 0%,var(--navy) 55%,#1550b0 100%);color:#fff;overflow:hidden}
 header .ledger{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
 header .pulse{position:absolute;left:0;width:100%;bottom:166px;height:64px;opacity:.85;pointer-events:none}
-header .pulse path{fill:none;stroke:var(--gold);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(245,197,24,.55))}
+header .pulse path{fill:none;stroke:var(--gold);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(255,255,0,.6))}
 header .pulse path.ghost{stroke:rgba(255,255,255,.18);stroke-width:1;filter:none}
+header .pulse path.jejak{opacity:.28;filter:none}
+header .pulse path.denyut{stroke-width:2.6;stroke-dasharray:170 830;stroke-dashoffset:1000;animation:denyut 4.2s linear infinite}
+@keyframes denyut{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){header .pulse path.denyut{animation:none;stroke-dasharray:none}header .pulse path.jejak{opacity:0}}
 .top{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
 .brand{display:flex;gap:14px;align-items:center}
-.mark{width:46px;height:46px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 3px rgba(245,197,24,.55)}
+.mark{width:46px;height:46px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 3px rgba(255,255,0,.7)}
 .brand .t1{font:700 22px/1 'Space Grotesk';letter-spacing:.04em}
 .brand .t2{font-size:12px;color:#CFDBF2;margin-top:4px}
 nav{display:flex;flex-wrap:wrap;gap:2px}
@@ -44,7 +48,7 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outl
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
 .hero h1{font-size:34px;line-height:1.15;margin:8px 0 10px}
 .hero p{color:#D6E0F3;max-width:560px;margin:0}
-.formula{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 18px;backdrop-filter:blur(2px)}
+.formula{background:rgba(255,255,255,.1);border:0;border-radius:14px;padding:16px 18px;backdrop-filter:blur(2px)}
 .formula .eq{font:600 15px 'Space Grotesk';color:#fff}
 .formula .eq b{color:var(--gold)}
 .wbar{display:flex;gap:2px;height:30px;margin:12px 0 8px;border-radius:6px;overflow:hidden}
@@ -52,10 +56,10 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outl
 .wlegend{display:flex;justify-content:space-between;font-size:11px;color:#CFDBF2}
 
 /* ---------- Banner mockup ---------- */
-.mock{margin:-160px 0 18px;position:relative;z-index:2;display:flex;gap:10px;align-items:flex-start;background:#FFF8DB;border:1px solid #F2DC85;border-left:4px solid var(--gold);border-radius:10px;padding:10px 14px;font-size:13px;color:#4A3E00}
+.mock{margin:-160px 0 18px;position:relative;z-index:2;display:flex;gap:10px;align-items:flex-start;background:#FFFFC8;border:0;border-radius:10px;padding:12px 16px;font-size:13px;color:#3A3A00}
 
 /* ---------- Kartu ---------- */
-.card{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:20px;box-shadow:0 1px 2px rgba(11,59,140,.04)}
+.card{background:var(--surface);border:0;border-radius:14px;padding:20px}
 .kpis{position:relative;z-index:2;display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:14px}
 .kpi-main{position:relative;overflow:hidden}
 .kpi-main::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;border:18px solid rgba(11,59,140,.05)}
@@ -77,7 +81,7 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outl
 section{padding:30px 0 6px}
 .sec-h{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:12px}
 .sec-h h2{font-size:22px;display:flex;align-items:center;gap:10px}
-.sec-h h2::before{content:"";width:22px;height:12px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 12'%3E%3Cpath d='M0 6h6l2-5 3 10 2-5h9' fill='none' stroke='%23F5C518' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
+.sec-h h2::before{content:"";width:22px;height:12px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 12'%3E%3Cpath d='M0 6h6l2-5 3 10 2-5h9' fill='none' stroke='%230B3B8C' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")}
 .muted{color:var(--ink-2);font-size:13px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .two.reg{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
@@ -95,7 +99,7 @@ table{width:100%;border-collapse:collapse;font-size:12.5px}
 th,td{padding:7px 8px;border-bottom:1px solid #EEF0F4;text-align:left}
 th{background:#F3F6FB;font-weight:600;color:#34404F}
 td.r,th.r{text-align:right}
-.tvwrap{max-height:260px;overflow:auto;margin-top:8px;border:1px solid var(--hair);border-radius:8px}
+.tvwrap{max-height:260px;overflow:auto;margin-top:8px;border:0;border-radius:8px}
 
 /* ---------- Peta petak provinsi ---------- */
 .tilemap{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:3px;margin-top:6px;container-type:inline-size}
@@ -108,8 +112,12 @@ td.r,th.r{text-align:right}
 #tip b{font-family:'Space Grotesk'}
 
 /* ---------- Status sumber ---------- */
+.srcbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.srcbox p{max-width:760px}
+.srclink{background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:13px;padding:9px 16px;border-radius:10px;white-space:nowrap}
+.srclink:hover,.srclink:focus-visible{background:var(--navy-900)}
 .srcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
-.src{border:1px solid var(--hair);border-radius:12px;padding:12px 14px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.src{border:0;border-radius:12px;padding:12px 14px;background:#fff;display:flex;flex-direction:column;gap:6px}
 .src .n{font-weight:600}
 .src .m{font-size:12px;color:var(--ink-2)}
 
@@ -119,8 +127,8 @@ footer b{color:#fff}
 
 @media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr);padding-bottom:240px}.kpis{grid-template-columns:1fr 1fr}.two,.two.reg{grid-template-columns:minmax(0,1fr)}.big{font-size:52px}}
 @media (max-width:560px){.kpis{grid-template-columns:1fr}.hero h1{font-size:26px}.tilemap{gap:2px}.tile{font-size:0}}
-.empty{padding:36px 16px;text-align:center;color:var(--ink-2);border:1px dashed var(--axis);border-radius:12px;background:#FAFBFD;font-size:13px}
-.mock[data-tone=ok]{background:#EEF4FC;border-color:#C9DDF7;border-left-color:var(--navy);color:#183153}
+.empty{padding:36px 16px;text-align:center;color:var(--ink-2);border:0;border-radius:12px;background:#F1F4F9;font-size:13px}
+.mock[data-tone=ok]{background:#E6EEF9;color:#183153}
 .mock a{color:inherit;font-weight:600}
 </style>
 </head>
@@ -130,17 +138,18 @@ footer b{color:#fff}
   <div class="ledger" aria-hidden="true"></div>
   <svg class="pulse" viewBox="0 0 1400 90" preserveAspectRatio="none" aria-hidden="true">
     <path class="ghost" d="M0 60 H1400"/>
-    <path d="M0 60 H210 l14 -8 10 8 H330 l10 -34 14 62 12 -46 9 18 H520 l12 -10 10 10 H700 l10 -46 14 74 12 -52 9 24 H900 l12 -8 10 8 H1080 l10 -30 14 56 12 -42 9 16 H1400"/>
+    <path class="jejak" d="M0 60 H210 l14 -8 10 8 H330 l10 -34 14 62 12 -46 9 18 H520 l12 -10 10 10 H700 l10 -46 14 74 12 -52 9 24 H900 l12 -8 10 8 H1080 l10 -30 14 56 12 -42 9 16 H1400"/>
+    <path class="denyut" pathLength="1000" d="M0 60 H210 l14 -8 10 8 H330 l10 -34 14 62 12 -46 9 18 H520 l12 -10 10 10 H700 l10 -46 14 74 12 -52 9 24 H900 l12 -8 10 8 H1080 l10 -30 14 56 12 -42 9 16 H1400"/>
   </svg>
   <div class="wrap">
     <div class="top">
       <div class="brand">
         <div class="mark" aria-hidden="true">
-          <svg width="30" height="30" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.4" fill="#F5C518"/></svg>
+          <svg width="30" height="30" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.6" fill="#FFFF00" stroke="#0B3B8C" stroke-width="1"/></svg>
         </div>
         <div><div class="t1">NADI</div><div class="t2">Nowcast Aktivitas dan Daya Beli Indonesia</div></div>
       </div>
-      <nav aria-label="Navigasi utama"><a href="#ringkas">Ringkasan</a><a href="#indeks">Indeks</a><a href="#kontribusi">Kontribusi</a><a href="#proyeksi">Proyeksi</a><a href="#regional">Regional</a><a href="#sumber">Sumber data</a><a href="metodologi.html">Metodologi</a><a href="jelajah.html" style="background:rgba(245,197,24,.18);color:#fff">Jelajah Data →</a></nav>
+      <nav aria-label="Navigasi utama"><a href="#ringkas">Ringkasan</a><a href="#indeks">Indeks</a><a href="#kontribusi">Kontribusi</a><a href="#proyeksi">Proyeksi</a><a href="#regional">Regional</a><a href="sumber.html">Sumber data</a><a href="metodologi.html">Metodologi</a><a href="jelajah.html" style="background:rgba(255,255,0,.18);color:#fff">Jelajah Data →</a></nav>
     </div>
     <div class="hero">
       <div>
@@ -153,7 +162,7 @@ footer b{color:#fff}
         <div class="muted" style="color:#CFDBF2;font-size:12px;margin-top:2px">Kondisi = 0,5 × Aktivitas Riil + 0,5 × Daya Beli</div>
         <div class="wbar" role="img" aria-label="Bobot efektif: Aktivitas Riil 30 persen, Daya Beli 30 persen, Ekspektasi 40 persen">
           <div style="flex:30;background:var(--s-a)">A · 30%</div>
-          <div style="flex:30;background:var(--s-b)">B · 30%</div>
+          <div style="flex:30;background:var(--s-b);color:#1a1a00">B · 30%</div>
           <div style="flex:40;background:var(--s-c)">C · 40%</div>
         </div>
         <div class="wlegend"><span>Aktivitas Riil</span><span>Daya Beli</span><span>Ekspektasi</span></div>
@@ -235,16 +244,19 @@ footer b{color:#fff}
 
   <!-- ======================= Sumber data ======================= -->
   <section id="sumber">
-    <div class="sec-h"><div><h2>Status sumber data</h2><div class="muted">Angka baru tayang hanya lewat pull request yang disetujui analis. <a href="jelajah.html">Lihat data per indikator →</a></div></div></div>
-    <div id="srcs"></div>
+    <div class="sec-h"><div><h2>Sumber data</h2></div></div>
+    <div class="card srcbox">
+      <p id="srcRingkas" style="margin:0">NADI menggabungkan data BPS, Bank Indonesia, OJK, Kemenkeu, satelit, IMF, Bank Dunia dan sumber lain. Angka baru tayang hanya lewat pull request yang disetujui analis.</p>
+      <a class="srclink" href="sumber.html">Lihat status sumber data lengkap</a>
+    </div>
   </section>
 </main>
 
 <footer>
-  <svg aria-hidden="true" viewBox="0 0 1400 40" preserveAspectRatio="none" style="position:absolute;left:0;right:0;top:0;width:100%;height:40px;opacity:.25"><path d="M0 20 H560 l10 -14 14 28 12 -20 9 6 H1400" fill="none" stroke="#F5C518" stroke-width="1.5"/></svg>
+  <svg aria-hidden="true" viewBox="0 0 1400 40" preserveAspectRatio="none" style="position:absolute;left:0;right:0;top:0;width:100%;height:40px;opacity:.25"><path d="M0 20 H560 l10 -14 14 28 12 -20 9 6 H1400" fill="none" stroke="#FFFF00" stroke-width="1.5"/></svg>
   <div class="wrap">
     <div><b>NADI</b> dikembangkan oleh Center of Macroeconomics and Finance, INDEF.<br>Data terbuka berlisensi sesuai sumber masing-masing. Batas wilayah: Indonesia514 (MIT).</div>
-    <div><a href="https://www.indef.or.id" style="color:#fff">indef.or.id</a> · <a href="jelajah.html" style="color:#fff">Jelajah Data</a></div>
+    <div><a href="https://www.indef.or.id" style="color:#fff">indef.or.id</a> · <a href="jelajah.html" style="color:#fff">Jelajah Data</a> · <a href="sumber.html" style="color:#fff">Sumber Data</a></div>
   </div>
 </footer>
 
@@ -423,16 +435,10 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
     if (B?.beta) document.getElementById('betaNote').innerHTML = `Konvergensi beta ${B.beta.periode} (${B.beta.n_provinsi} provinsi): koefisien ${fmt(B.beta.koefisien, 2)}, p = ${fmt(B.beta.p_value, 3)}, artinya <b>${B.beta.tafsir}</b>. Karena semua provinsi berbasis 2018 = 100, ini menunjukkan perbedaan <i>perubahan</i>, bukan kesenjangan level.`;
   }
 
-  /* ---------- Status sumber data (dari indikator.csv) ---------- */
-  if (!IND?.length) document.getElementById('srcs').innerHTML = '<div class="empty">Katalog indikator belum diterbitkan.</div>';
-  else {
-    const chip = i => i.tersedia === 'ya' ? ['good', '✓ tayang'] : ({siap: ['warn', '◐ belum tertarik'], perlu_id: ['warn', '… perlu ID'], perlu_akses: ['crit', '! perlu akses'], manual: ['idle', '✎ manual']})[i.status] || ['idle', i.status || '–'];
-    const groups = {}; IND.forEach(i => (groups[i.kelompok] ??= []).push(i));
-    const n = IND.filter(i => i.tersedia === 'ya').length;
-    document.getElementById('srcs').innerHTML = `<p class="muted" style="margin:0 0 10px">${n} dari ${IND.length} indikator sudah tayang.</p>` + Object.entries(groups).map(([g, list]) =>
-      `<h3 style="font-size:14px;margin:14px 0 8px;color:var(--navy)">${g}</h3><div class="srcs">` + list.map(i => { const [c, t] = chip(i);
-        return `<div class="src"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><span class="n">${i.nama}</span><span class="chip ${c}" style="white-space:nowrap">${t}</span></div>
-          <div class="m">${i.sumber} · ${i.frekuensi} · ${i.pilar}</div>${i.catatan ? `<div class="m">${i.catatan}</div>` : ''}</div>`; }).join('') + '</div>').join('');
+  /* ---------- Sumber data: ringkasan saja, rincian di sumber.html ---------- */
+  if (IND?.length) {
+    const n = IND.filter(i => i.tersedia === 'ya').length, ired = IND.filter(i => /^[ABC] ·/.test(i.pilar)), ok = ired.filter(i => i.tersedia === 'ya').length;
+    document.getElementById('srcRingkas').innerHTML = `NADI menggabungkan data BPS, Bank Indonesia, OJK, Kemenkeu, satelit, IMF, Bank Dunia dan sumber lain. <b>${n} dari ${IND.length}</b> indikator sudah tayang; komponen IRED yang berisi data <b>${ok} dari ${ired.length}</b>. Angka baru tayang hanya lewat pull request yang disetujui analis.`;
   }
 })();
 </script>

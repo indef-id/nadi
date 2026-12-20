@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NADI: Ringkasan IRED (mockup desain)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Hallmark · shape: app screen · genre: data ledger · theme: struktur almanac, judul Plus Jakarta Sans, isi dan angka Inter, palet INDEF (indef.or.id: #194B80, #0D3B6A, #4D9CEF, #040922)
+ * nav: top bar · signature: buku besar IRED (tabel berjenjang IRED > Kondisi > Pilar) · states: loading, empty, error, full
+ * axes: density tinggi, warna hemat, sudut siku, garis dua bobot · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, grafik SVG tangan belum punya zoom; rentang lewat ?rentang= cukup untuk mockup */
+
+:root {
+  /* palet dari tema situs indef.or.id (Elementor/WordPress, arsip 27 Okt 2026) */
+  --indef-blue: #194B80;
+  --indef-blue-dark: #0D3B6A;
+  --indef-blue-light: #4D9CEF;
+  --indef-ink: #040922;
+
+  --paper: #FFFFFF;
+  --paper-2: #E8EEF5;
+  --paper-3: #DCE5EF;
+  --sheet: #FFFFFF;
+  --ink: var(--indef-ink);
+  --ink-2: #232323;
+  --muted: #54595F;
+  --rule: #D3DCE7;
+  --rule-sheet: #E4EAF1;
+  --rule-2: var(--indef-blue-dark);
+  --accent: var(--indef-blue);
+  --accent-a: var(--indef-blue-light);
+  --accent-b: #2F6DB0;
+  --accent-c: #6E8FB8;
+  --on-accent: #FFFFFF;
+  --on-accent-2: #D7E5F6;
+
+  --font-display: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-num: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-xs: .75rem; --text-sm: .875rem; --text-md: 1rem; --text-lg: 1.2rem;
+  --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem; --text-hero: 3.583rem;
+
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px;
+  --space-lg: 24px; --space-xl: 32px; --space-2xl: 48px; --space-3xl: 64px;
+
+  --radius-card: 0; --radius-pill: 2px;
+  --rule-hair: 1px; --rule-bar: 2px;
+  --dur-micro: 120ms; --dur-short: 220ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --container: 1440px; --gutter: 64px;
+  --control: 32px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 .9375rem/1.55 var(--font-body);
+}
+a { color: var(--accent); text-underline-offset: 2px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button { font: inherit; color: inherit; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+@media (max-width: 900px) { :root { --gutter: 20px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; scroll-behavior: auto !important; }
+}
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; color: var(--ink); margin: 0; overflow-wrap: anywhere; letter-spacing: 0; word-spacing: .04em; }
+h1 { font-size: var(--text-2xl); line-height: 1.15; }
+h2 { font-size: var(--text-lg); line-height: 1.25; }
+h3 { font-size: var(--text-md); line-height: 1.3; }
+p { margin: 0; }
+.num { font-family: var(--font-num); font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; text-align: right; white-space: nowrap; }
+.muted { color: var(--muted); }
+
+/* ---------- top bar ---------- */
+.topbar { background: var(--accent); color: var(--on-accent); border-bottom: 3px solid var(--indef-blue-light); }
+.topbar .container { display: flex; align-items: center; gap: var(--space-lg); min-height: 52px; flex-wrap: wrap; }
+.mark { display: flex; align-items: baseline; gap: var(--space-sm); color: inherit; text-decoration: none; }
+.mark b { font: 600 var(--text-lg)/1 var(--font-display); letter-spacing: .02em; }
+.mark span { font-size: var(--text-sm); color: var(--on-accent-2); }
+.topbar nav { display: flex; gap: var(--space-md); margin-left: auto; }
+.topbar nav a { color: var(--on-accent-2); text-decoration: none; font-size: var(--text-sm); padding-block: var(--space-2xs); border-bottom: 2px solid transparent; }
+.topbar nav a:hover { color: var(--on-accent); border-bottom-color: var(--indef-blue-light); }
+.topbar nav a[aria-current="page"] { color: var(--on-accent); border-bottom-color: var(--on-accent); }
+.topbar :focus-visible { outline-color: var(--on-accent); }
+
+.mocknote { background: var(--paper-3); border-bottom: var(--rule-hair) solid var(--rule); font-size: var(--text-sm); }
+.mocknote .container { padding-block: var(--space-xs); }
+
+/* ---------- kepala halaman ---------- */
+.head { padding-block: var(--space-xl) var(--space-lg); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-lg); align-items: end; }
+.head .lead { margin-top: var(--space-xs); max-width: 70ch; color: var(--ink-2); }
+.hero { text-align: right; }
+.hero .label { font-size: var(--text-sm); color: var(--muted); }
+.hero .fig { font: 600 var(--text-hero)/1 var(--font-num); font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+.hero .chg { font: 400 var(--text-sm)/1.4 var(--font-num); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+@media (max-width: 700px) { .head { grid-template-columns: minmax(0, 1fr); } .hero { text-align: left; } }
+
+.notice { border-top: var(--rule-bar) solid var(--accent); border-bottom: var(--rule-hair) solid var(--rule); padding-block: var(--space-sm); display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: var(--space-md); font-size: var(--text-sm); }
+.notice h2 { font-size: var(--text-sm); }
+.notice ul { margin: 0; padding-left: 1.1em; }
+@media (max-width: 700px) { .notice { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); } }
+
+/* ---------- tata letak ---------- */
+main { padding-bottom: var(--space-3xl); }
+.section { margin-top: var(--space-2xl); }
+.section > header { display: flex; align-items: baseline; gap: var(--space-md); flex-wrap: wrap; margin-bottom: var(--space-sm); }
+.section > header p { font-size: var(--text-sm); color: var(--muted); }
+.section > header .tools { margin-left: auto; }
+.cols { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); }
+@media (max-width: 1100px) { .cols { grid-template-columns: minmax(0, 1fr); } }
+
+.sheet { background: var(--sheet); border-top: var(--rule-bar) solid var(--accent); }
+.sheet .foot { padding: var(--space-xs) var(--space-sm); font-size: var(--text-sm); color: var(--muted); border-top: var(--rule-hair) solid var(--rule-sheet); }
+
+/* ---------- tabel ---------- */
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+caption { text-align: left; }
+thead th { font: 500 var(--text-sm)/1.3 var(--font-body); color: var(--ink-2); text-align: left; padding: var(--space-xs) var(--space-sm); border-bottom: var(--rule-bar) solid var(--rule-2); vertical-align: bottom; }
+thead th.num { font-family: var(--font-body); }
+tbody td, tbody th { padding: 6px var(--space-sm); border-top: var(--rule-hair) solid var(--rule-sheet); vertical-align: middle; text-align: left; font-weight: 400; }
+tbody tr:first-child td, tbody tr:first-child th { border-top: 0; }
+tbody tr:hover { background: var(--paper-2); }
+.scroll { max-height: 34rem; overflow: auto; }
+.scroll thead th { position: sticky; top: 0; background: var(--sheet); z-index: 1; }
+
+/* buku besar IRED */
+.ledger tbody th { font-weight: 400; }
+.ledger .lvl0 th { font: 600 var(--text-md)/1.3 var(--font-display); }
+.ledger .lvl0 td.v { font-size: var(--text-lg); font-weight: 500; }
+.ledger .lvl1 th { padding-left: calc(var(--space-sm) + 1.25rem); }
+.ledger .lvl2 th { padding-left: calc(var(--space-sm) + 2.5rem); }
+.ledger .lvl0 td, .ledger .lvl0 th { border-bottom: var(--rule-hair) solid var(--rule-2); }
+.ledger .w { color: var(--muted); }
+.ledger td.pos, .ledger td.neg { color: var(--ink); }
+.cov { display: inline-grid; grid-template-columns: auto 4rem; align-items: center; gap: var(--space-xs); justify-content: end; }
+.cov i { display: block; height: 6px; background: var(--paper-3); position: relative; }
+.cov i b { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
+svg.spark { display: block; width: 104px; height: 24px; margin-left: auto; overflow: visible; }
+svg.spark path { fill: none; stroke: var(--ink-2); stroke-width: 1.5; }
+svg.spark circle { fill: var(--accent); }
+
+/* sel batang */
+.barcell { position: relative; height: 10px; min-width: 7rem; }
+.barcell span { position: absolute; top: 0; bottom: 0; background: var(--accent); }
+@media (max-width: 600px) { .barcell { min-width: 3rem; } }
+.barcell.div::before { content: ""; position: absolute; left: 50%; top: -4px; bottom: -4px; border-left: var(--rule-hair) solid var(--rule-2); }
+
+/* ---------- grafik ---------- */
+.seg { display: inline-flex; border: var(--rule-hair) solid var(--rule-2); border-radius: var(--radius-pill); }
+.seg button { height: var(--control); padding: 0 var(--space-sm); border: 0; background: transparent; cursor: pointer; font-size: var(--text-sm); border-left: var(--rule-hair) solid var(--rule-2); transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out); }
+.seg button:first-child { border-left: 0; }
+.seg button:hover { background: var(--paper-2); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.chartbox { position: relative; padding: var(--space-sm) var(--space-sm) 0; }
+#chart { display: block; width: 100%; height: 420px; }
+#chart text { font: 400 12px var(--font-num); font-variant-numeric: tabular-nums; fill: var(--muted); }
+#chart .lab { font-family: var(--font-body); font-size: 13px; fill: var(--ink); }
+#chart .lab.b { font-weight: 500; }
+#chart .grid { stroke: var(--rule-sheet); stroke-width: 1; }
+#chart .base { stroke: var(--rule-2); stroke-width: 1; }
+#chart .band { fill: var(--paper-2); opacity: .8; }
+#chart .s { fill: none; stroke-width: 1.5; stroke-linejoin: round; }
+#chart .s.ired { stroke: var(--accent); stroke-width: 2.5; }
+#chart .s.A { stroke: var(--accent-a); }
+#chart .s.B { stroke: var(--accent-b); stroke-dasharray: 6 3; }
+#chart .s.C { stroke: var(--accent-c); stroke-dasharray: 2 3; }
+#chart .xh { stroke: var(--rule-2); stroke-width: 1; }
+#chart .dot { fill: var(--sheet); stroke-width: 2; }
+.legend { display: flex; gap: var(--space-lg); flex-wrap: wrap; font-size: var(--text-sm); padding: var(--space-xs) var(--space-sm); }
+.legend span { display: inline-flex; align-items: center; gap: var(--space-xs); }
+.legend svg { width: 28px; height: 8px; }
+.tip { position: absolute; pointer-events: none; background: var(--sheet); border: var(--rule-hair) solid var(--rule-2); padding: var(--space-xs) var(--space-sm); font-size: var(--text-sm); min-width: 12rem; opacity: 0; transition: opacity var(--dur-micro) var(--ease-out); }
+.tip[data-on="1"] { opacity: 1; }
+.tip table td { padding: 1px 0; border: 0; }
+.tip table td.num { padding-left: var(--space-md); }
+details.tbl summary { cursor: pointer; font-size: var(--text-sm); padding: var(--space-xs) var(--space-sm); border-top: var(--rule-hair) solid var(--rule-sheet); }
+
+/* ---------- empat keadaan ---------- */
+[data-state] > .st { display: none; padding: var(--space-lg) var(--space-sm); font-size: var(--text-sm); color: var(--muted); }
+[data-state="loading"] > .st-loading, [data-state="empty"] > .st-empty, [data-state="error"] > .st-error { display: block; }
+[data-state="error"] > .st-error { color: var(--ink); border-left: var(--rule-bar) solid var(--ink); }
+[data-state]:not([data-state="full"]) > .full { display: none; }
+
+footer { border-top: var(--rule-bar) solid var(--accent); padding-block: var(--space-lg) var(--space-2xl); font-size: var(--text-sm); color: var(--ink-2); }
+footer .container { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-lg); }
+footer nav { display: flex; gap: var(--space-md); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container">
+    <a class="mark" href="./"><b>NADI</b><span>INDEF, Center of Macroeconomics and Finance</span></a>
+    <nav aria-label="Navigasi utama">
+      <a href="./" aria-current="page">Ringkasan</a>
+      <a href="../../jelajah.html">Jelajah data</a>
+      <a href="../../metodologi.html">Metodologi</a>
+    </nav>
+  </div>
+</header>
+<div class="mocknote"><div class="container">Mockup desain berdasarkan aturan Hallmark, belum menggantikan halaman utama. <a href="../../index.html">Buka desain yang berjalan sekarang</a> untuk membandingkan.</div></div>
+
+<main class="container">
+
+  <section class="head" aria-labelledby="judul">
+    <div>
+      <h1 id="judul">Indeks Realitas Ekonomi dan Daya Beli<span id="periode"></span></h1>
+      <p class="lead" id="lead">IRED merangkum aktivitas riil, daya beli dan ekspektasi rumah tangga Indonesia dalam satu angka bulanan. Rata-rata 2019 sama dengan 100.</p>
+    </div>
+    <div class="hero" id="hero" data-state="loading">
+      <p class="st st-loading">Memuat angka terbaru.</p>
+      <p class="st st-empty">Angka IRED belum diterbitkan.</p>
+      <p class="st st-error">Angka IRED gagal dimuat.</p>
+      <div class="full">
+        <p class="label">IRED, metode komposit</p>
+        <p class="fig" id="heroFig"></p>
+        <p class="chg" id="heroChg"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="notice" id="notice" aria-labelledby="noticeH" hidden>
+    <h2 id="noticeH">Status angka</h2>
+    <div id="noticeBody"></div>
+  </section>
+
+  <noscript><p class="notice">Halaman ini membaca angka dari folder data dengan JavaScript. Tanpa JavaScript, buka berkas CSV di folder data secara langsung.</p></noscript>
+
+  <!-- Tanda tangan: buku besar IRED -->
+  <section class="section" aria-labelledby="h-ledger">
+    <header><h2 id="h-ledger">Buku besar IRED</h2><p>IRED = 0,6 Kondisi saat ini + 0,4 Ekspektasi; Kondisi = 0,5 Pilar A + 0,5 Pilar B.</p></header>
+    <div class="sheet" id="ledgerBox" data-state="loading">
+      <p class="st st-loading">Memuat buku besar.</p>
+      <p class="st st-empty">Riwayat IRED belum diterbitkan. Angka tampil setelah pull request pembaruan data disetujui analis.</p>
+      <p class="st st-error">Buku besar gagal dimuat. Muat ulang halaman.</p>
+      <div class="full" style="overflow-x:auto">
+        <table class="ledger">
+          <caption class="visually-hidden">Nilai IRED, subindeks dan pilar pada bulan terakhir</caption>
+          <thead><tr>
+            <th scope="col">Ukuran</th><th scope="col" class="num">Bobot</th><th scope="col" class="num">Nilai</th>
+            <th scope="col" class="num">Perubahan bulanan</th><th scope="col" class="num">Selisih dari tahun lalu</th>
+            <th scope="col" class="num">12 bulan terakhir</th><th scope="col" class="num">Komponen berisi data</th>
+          </tr></thead>
+          <tbody id="ledger"></tbody>
+        </table>
+      </div>
+      <p class="foot full" id="ledgerFoot"></p>
+    </div>
+  </section>
+
+  <!-- Satu grafik besar -->
+  <section class="section" aria-labelledby="h-chart">
+    <header>
+      <h2 id="h-chart">Riwayat IRED dan pilar</h2>
+      <p>Indeks, rata-rata 2019 = 100.</p>
+      <div class="tools seg" role="group" aria-label="Rentang waktu" id="rentang">
+        <button type="button" data-r="12" aria-pressed="false">1 tahun</button>
+        <button type="button" data-r="36" aria-pressed="false">3 tahun</button>
+        <button type="button" data-r="semua" aria-pressed="true">Semua</button>
+      </div>
+    </header>
+    <div class="sheet" id="chartBox" data-state="loading">
+      <p class="st st-loading">Memuat riwayat.</p>
+      <p class="st st-empty">Riwayat IRED belum diterbitkan.</p>
+      <p class="st st-error">Riwayat gagal dimuat.</p>
+      <div class="full">
+        <div class="legend" id="legend"></div>
+        <div class="chartbox">
+          <svg id="chart" role="img" aria-labelledby="h-chart" tabindex="0"></svg>
+          <div class="tip" id="tip" aria-hidden="true"></div>
+        </div>
+        <details class="tbl"><summary>Lihat sebagai tabel</summary><div class="scroll"><table><thead id="histHead"></thead><tbody id="histBody"></tbody></table></div></details>
+      </div>
+    </div>
+  </section>
+
+  <div class="cols">
+    <section class="section" aria-labelledby="h-kontrib">
+      <header><h2 id="h-kontrib">Kontribusi komponen bulan ini</h2><p>Poin indeks, setelah bobot.</p></header>
+      <div class="sheet" id="kontribBox" data-state="loading">
+        <p class="st st-loading">Memuat kontribusi.</p>
+        <p class="st st-empty">Belum ada komponen dengan data bulan ini.</p>
+        <p class="st st-error">Kontribusi gagal dimuat.</p>
+        <div class="full">
+          <table><thead><tr><th scope="col">Komponen</th><th scope="col">Pilar</th><th scope="col" class="num">Poin</th><th scope="col"><span class="visually-hidden">Batang</span></th></tr></thead><tbody id="kontrib"></tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-proj">
+      <header><h2 id="h-proj">Proyeksi enam bulan</h2><p id="projMeta">Pita ketidakpastian dalam kurung.</p></header>
+      <div class="sheet" id="projBox" data-state="loading">
+        <p class="st st-loading">Memuat proyeksi.</p>
+        <p class="st st-empty">Proyeksi belum dihitung.</p>
+        <p class="st st-error">Proyeksi gagal dimuat.</p>
+        <div class="full" style="overflow-x:auto">
+          <table><thead id="projHead"></thead><tbody id="proj"></tbody></table>
+          <p class="foot" id="projFoot"></p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="cols">
+    <section class="section" aria-labelledby="h-ntp">
+      <header><h2 id="h-ntp">Nilai tukar petani menurut provinsi</h2><p id="ntpMeta">Diurutkan dari tertinggi.</p></header>
+      <div class="sheet" id="ntpBox" data-state="loading">
+        <p class="st st-loading">Memuat NTP provinsi.</p>
+        <p class="st st-empty">NTP provinsi belum diterbitkan.</p>
+        <p class="st st-error">NTP provinsi gagal dimuat.</p>
+        <div class="full">
+          <div class="scroll"><table><thead><tr><th scope="col">Provinsi</th><th scope="col" class="num">NTP</th><th scope="col" class="num">Perubahan setahun</th><th scope="col" class="num">Klaster</th><th scope="col"><span class="visually-hidden">Batang</span></th></tr></thead><tbody id="ntp"></tbody></table></div>
+          <p class="foot" id="ntpFoot"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-src">
+      <header><h2 id="h-src">Komponen dan sumber data</h2><p id="srcMeta">Status tiap komponen IRED.</p></header>
+      <div class="sheet" id="srcBox" data-state="loading">
+        <p class="st st-loading">Memuat status sumber.</p>
+        <p class="st st-empty">Daftar komponen belum diterbitkan.</p>
+        <p class="st st-error">Status sumber gagal dimuat.</p>
+        <div class="full">
+          <div class="scroll"><table><thead><tr><th scope="col">Komponen</th><th scope="col">Sumber</th><th scope="col">Status</th><th scope="col" class="num">Data terakhir</th></tr></thead><tbody id="src"></tbody></table></div>
+          <p class="foot" id="srcFoot"></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>NADI, Nowcast Aktivitas dan Daya Beli Indonesia. Disusun INDEF Center of Macroeconomics and Finance. Angka IRED masih dalam pengujian dan bukan rilis resmi.</p>
+    <nav aria-label="Tautan bawah"><a href="../../metodologi.html">Metodologi</a><a href="../../jelajah.html">Jelajah data</a></nav>
+  </div>
+</footer>
+
+<script>
+const DATA = '../../data/';
+const BULAN = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+const BLN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agt','Sep','Okt','Nov','Des'];
+const PNAMA = {A: 'Aktivitas riil', B: 'Daya beli', C: 'Ekspektasi'};
+const $ = id => document.getElementById(id);
+const num = v => v === '' || v == null || isNaN(+v) ? null : +v;
+const fmt = (v, d = 2) => v == null ? '–' : v.toLocaleString('id-ID', {minimumFractionDigits: d, maximumFractionDigits: d});
+const sgn = (v, d = 2) => v == null ? '–' : (v > 0 ? '+' : v < 0 ? '−' : '') + fmt(Math.abs(v), d);
+const lbl = ym => { const [y, m] = ym.slice(0, 7).split('-'); return `${BULAN[+m - 1]} ${y}`; };
+const pendek = ym => { const [y, m] = ym.slice(0, 7).split('-'); return `${BLN[+m - 1]} ${y}`; };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const state = (id, s) => { $(id).dataset.state = s; };
+
+function parseCSV(t) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < t.length; i++) { const c = t[i];
+    if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c; }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  const [h, ...r] = rows.filter(x => x.length > 1 || x[0] !== '');
+  return r.map(x => Object.fromEntries(h.map((k, i) => [k, x[i] ?? ''])));
+}
+/* null = berkas belum terbit (404, keadaan kosong); lempar galat = gagal jaringan/server (keadaan galat) */
+async function get(f, kind = 'csv') {
+  const r = await fetch(DATA + f, {cache: 'no-cache'});
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`);
+  return kind === 'json' ? r.json() : parseCSV(await r.text());
+}
+const muat = (f, kind) => get(f, kind).then(v => ({v}), e => ({e}));
+
+/* ---------- grafik garis SVG ---------- */
+const SERI = [
+  {k: 'ired_cb', nama: 'IRED', cls: 'ired'},
+  {k: 'A', nama: 'Pilar A, aktivitas riil', cls: 'A'},
+  {k: 'B', nama: 'Pilar B, daya beli', cls: 'B'},
+  {k: 'C', nama: 'Pilar C, ekspektasi', cls: 'C'},
+];
+let HIST = [], rentang = new URLSearchParams(location.search).get('rentang') || 'semua';
+
+function gambar() {
+  const svg = $('chart'), W = svg.clientWidth || 900, Hh = svg.clientHeight || 420;
+  const m = {l: 40, r: W < 600 ? 112 : 168, t: 14, b: 28};
+  const n = rentang === 'semua' ? HIST.length : Math.min(HIST.length, +rentang);
+  const d = HIST.slice(-n), seri = SERI.filter(s => d.some(r => r[s.k] != null));
+  const vals = d.flatMap(r => seri.map(s => r[s.k])).filter(v => v != null).concat(100);
+  let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * .06 || 2; lo -= pad; hi += pad;
+  const step = [1, 2, 5, 10, 20, 25, 50].find(s => (hi - lo) / s <= 5) || 100;
+  const X = i => m.l + (d.length < 2 ? 0 : i / (d.length - 1)) * (W - m.l - m.r);
+  const Y = v => m.t + (hi - v) / (hi - lo) * (Hh - m.t - m.b);
+  let o = '';
+  /* pita pandemi Mar 2020 - Sep 2021 */
+  const i0 = d.findIndex(r => r.date >= '2020-03'), i1 = d.findIndex(r => r.date >= '2021-09');
+  if (i0 >= 0 && d[i0].date <= '2021-09') { const x0 = X(i0), x1 = X(i1 < 0 ? d.length - 1 : i1);
+    o += `<rect class="band" x="${x0}" y="${m.t}" width="${x1 - x0}" height="${Hh - m.t - m.b}"/><text x="${x0 + 6}" y="${m.t + 14}">Pandemi</text>`; }
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step)
+    o += `<line class="grid" x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${fmt(v, 0)}</text>`;
+  o += `<line class="base" x1="${m.l}" x2="${W - m.r}" y1="${Y(100)}" y2="${Y(100)}"/>`;
+  const lebar = (W - m.l - m.r) / Math.max(1, d.length - 1);
+  const tiap = [1, 3, 6, 12, 24, 36].find(t => lebar * t >= (t >= 12 ? 44 : 72)) || 36;
+  d.forEach((r, i) => { const mm = +r.date.slice(5, 7);
+    if (tiap >= 12 ? mm === 1 && (+r.date.slice(0, 4)) % (tiap / 12) === 0 : (mm - 1) % tiap === 0) o += `<text x="${X(i)}" y="${Hh - 8}" text-anchor="middle">${tiap >= 12 ? r.date.slice(0, 4) : pendek(r.date)}</text>`; });
+  const ujung = [];
+  for (const s of [...seri].reverse()) {
+    let p = '', pena = false;
+    d.forEach((r, i) => { const v = r[s.k]; if (v == null) { pena = false; return; } p += `${pena ? 'L' : 'M'}${X(i).toFixed(1)},${Y(v).toFixed(1)}`; pena = true; });
+    o += `<path class="s ${s.cls}" d="${p}"/>`;
+    const li = d.map(r => r[s.k]).findLastIndex(v => v != null);
+    if (li >= 0) ujung.push({y: Y(d[li][s.k]), x: X(li), t: `${s.nama.split(',')[0]} ${fmt(d[li][s.k], 1)}`, b: s.k === 'ired_cb'});
+  }
+  /* label ujung: geser supaya tidak bertumpuk */
+  ujung.sort((a, b) => a.y - b.y); for (let i = 1; i < ujung.length; i++) if (ujung[i].y - ujung[i - 1].y < 16) ujung[i].y = ujung[i - 1].y + 16;
+  for (const u of ujung) o += `<text class="lab${u.b ? ' b' : ''}" x="${u.x + 10}" y="${u.y + 4}">${u.t}</text>`;
+  o += `<text x="${W - m.r + 10}" y="${Y(100) + 4}" style="display:${ujung.some(u => Math.abs(u.y - Y(100)) < 14) ? 'none' : 'inline'}">2019 = 100</text>`;
+  o += `<g id="xh" style="display:none"><line class="xh" y1="${m.t}" y2="${Hh - m.b}"/>${seri.map(s => `<circle class="dot ${s.cls}" r="4" style="stroke:var(--${s.cls === 'ired' ? 'accent' : 'accent-' + s.cls.toLowerCase()})"/>`).join('')}</g>`;
+  o += `<rect x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${Hh - m.t - m.b}" fill="transparent" id="hit"/>`;
+  svg.setAttribute('viewBox', `0 0 ${W} ${Hh}`); svg.innerHTML = o;
+  svg.setAttribute('aria-label', `Grafik garis IRED dan pilar, ${pendek(d[0].date)} sampai ${pendek(d.at(-1).date)}. Nilai lengkap ada di tabel di bawah grafik.`);
+
+  const tip = $('tip'), xh = $('xh');
+  const tunjuk = i => {
+    if (i == null) { xh.style.display = 'none'; tip.dataset.on = 0; return; }
+    const r = d[i], x = X(i); xh.style.display = '';
+    xh.querySelector('line').setAttribute('x1', x); xh.querySelector('line').setAttribute('x2', x);
+    xh.querySelectorAll('circle').forEach((c, j) => { const v = r[seri[j].k]; c.style.display = v == null ? 'none' : ''; if (v != null) { c.setAttribute('cx', x); c.setAttribute('cy', Y(v)); } });
+    tip.innerHTML = `<strong>${lbl(r.date)}</strong><table>${seri.map(s => `<tr><td>${s.nama}</td><td class="num">${fmt(r[s.k])}</td></tr>`).join('')}</table>`;
+    const bw = svg.getBoundingClientRect().width / W;
+    tip.style.left = Math.min(x * bw + 18, svg.clientWidth - 230) + 'px'; tip.style.top = '20px'; tip.dataset.on = 1;
+  };
+  let aktif = null;
+  const dariMouse = e => { const b = svg.getBoundingClientRect(), x = (e.clientX - b.left) * W / b.width;
+    return Math.max(0, Math.min(d.length - 1, Math.round((x - m.l) / (W - m.l - m.r) * (d.length - 1)))); };
+  $('hit').onmousemove = e => { aktif = dariMouse(e); tunjuk(aktif); };
+  $('hit').onmouseleave = () => { aktif = null; tunjuk(null); };
+  svg.onkeydown = e => { if (!['ArrowLeft', 'ArrowRight', 'Home', 'End', 'Escape'].includes(e.key)) return; e.preventDefault();
+    if (e.key === 'Escape') { aktif = null; return tunjuk(null); }
+    aktif = e.key === 'Home' ? 0 : e.key === 'End' ? d.length - 1 : Math.max(0, Math.min(d.length - 1, (aktif ?? d.length - 1) + (e.key === 'ArrowLeft' ? -1 : 1)));
+    tunjuk(aktif); };
+  svg.onblur = () => tunjuk(null);
+}
+
+function pasangRentang() {
+  document.querySelectorAll('#rentang button').forEach(b => {
+    b.setAttribute('aria-pressed', b.dataset.r === rentang);
+    b.onclick = () => { rentang = b.dataset.r; const u = new URL(location); u.searchParams.set('rentang', rentang); history.replaceState(null, '', u);
+      document.querySelectorAll('#rentang button').forEach(x => x.setAttribute('aria-pressed', x === b)); if (HIST.length) gambar(); };
+  });
+}
+
+const spark = s => { const v = s.slice(-12); const ada = v.filter(x => x != null); if (ada.length < 2) return '<span class="muted">–</span>';
+  const lo = Math.min(...ada), hi = Math.max(...ada), X = i => i / (v.length - 1) * 100, Y = x => 21 - (hi === lo ? .5 : (x - lo) / (hi - lo)) * 18;
+  let p = '', pena = false; v.forEach((x, i) => { if (x == null) { pena = false; return; } p += `${pena ? 'L' : 'M'}${X(i).toFixed(1)},${Y(x).toFixed(1)}`; pena = true; });
+  const li = v.findLastIndex(x => x != null);
+  return `<svg class="spark" viewBox="0 0 104 24" aria-hidden="true"><path d="${p}"/><circle cx="${X(li)}" cy="${Y(v[li])}" r="2.5"/></svg>`; };
+
+(async () => {
+  pasangRentang();
+  const [L, H, P, PM, NTP, K, IND, SIG] = await Promise.all([
+    muat('ired_latest.json', 'json'), muat('ired_history.csv'), muat('proyeksi_var.csv'), muat('proyeksi_var_meta.json', 'json'),
+    muat('nilai/ntp_provinsi.csv'), muat('spasial_klaster.csv'), muat('indikator.csv'), muat('spasial_sigma.csv')]);
+
+  /* ---------- kepala, angka utama, status ---------- */
+  const lt = L.v;
+  if (L.e) { state('hero', 'error'); }
+  else if (!lt) { state('hero', 'empty'); }
+  else {
+    $('periode').textContent = ', ' + lbl(lt.periode);
+    $('heroFig').textContent = fmt(lt.ired);
+    state('hero', 'full');
+  }
+  const komp = lt?.komponen || [];
+  const hitung = p => { const k = komp.filter(x => !p || x.pilar === p); return [k.filter(x => x.status === 'ok').length, k.length]; };
+  {
+    const isi = [];
+    if (!lt && !L.e) isi.push('Angka IRED belum diterbitkan. Angka tampil setelah pull request pembaruan data disetujui analis. Indikator pendukung tetap bisa dilihat di <a href="../../jelajah.html">Jelajah data</a>.');
+    if (lt) {
+      const [a, an] = hitung('A'), [c, cn] = hitung('C'), [b, bn] = hitung('B');
+      isi.push(`Dihitung ${new Date(lt.dibuat).toLocaleDateString('id-ID', {day: 'numeric', month: 'long', year: 'numeric'})}. ${esc(lt.catatan || '')}`);
+      isi.push(`Komponen berisi data: Pilar A ${a} dari ${an}, Pilar B ${b} dari ${bn}, Pilar C ${c} dari ${cn}. Selama Pilar A dan C belum lengkap, angka ini hanya untuk uji internal.`);
+    }
+    if (isi.length) { $('noticeBody').innerHTML = `<ul>${isi.map(x => `<li>${x}</li>`).join('')}</ul>`; $('notice').hidden = false; }
+  }
+
+  /* ---------- riwayat ---------- */
+  HIST = (H.v || []).map(r => ({date: r.date.slice(0, 7), ired_cb: num(r.ired_cb), kondisi: num(r.kondisi), ekspektasi: num(r.ekspektasi), A: num(r.A), B: num(r.B), C: num(r.C)}))
+    .filter(r => r.ired_cb != null || r.A != null || r.B != null || r.C != null);
+  const kol = k => HIST.map(r => r[k]);
+  const dlt = k => { const v = kol(k); const n = v.length - 1; if (n < 1 || v[n] == null) return [null, null];
+    return [v[n - 1] == null ? null : v[n] - v[n - 1], n >= 12 && v[n - 12] != null ? v[n] - v[n - 12] : null]; };
+
+  if (H.e || L.e) { state('ledgerBox', 'error'); state('chartBox', 'error'); }
+  else if (!HIST.length || !lt) { state('ledgerBox', 'empty'); state('chartBox', 'empty'); }
+  else {
+    const [dI, yI] = dlt('ired_cb');
+    $('heroChg').textContent = `${sgn(dI)} poin dari bulan lalu, ${sgn(yI, 1)} dari setahun lalu`;
+    /* buku besar */
+    const [kA, kAn] = hitung('A'), [kB, kBn] = hitung('B'), [kC, kCn] = hitung('C'), [kT, kTn] = hitung();
+    const baris = [
+      {lvl: 0, nama: 'IRED', w: '', v: lt.ired, k: 'ired_cb', cov: [kT, kTn]},
+      {lvl: 1, nama: 'Kondisi saat ini', w: '0,6', v: lt.kondisi_saat_ini, k: 'kondisi', cov: [kA + kB, kAn + kBn]},
+      {lvl: 2, nama: 'Pilar A, aktivitas riil', w: '0,5', v: lt.pilar?.A?.nilai, k: 'A', cov: [kA, kAn]},
+      {lvl: 2, nama: 'Pilar B, daya beli', w: '0,5', v: lt.pilar?.B?.nilai, k: 'B', cov: [kB, kBn]},
+      {lvl: 1, nama: 'Ekspektasi (Pilar C)', w: '0,4', v: lt.pilar?.C?.nilai ?? lt.ekspektasi, k: 'C', cov: [kC, kCn]},
+    ];
+    $('ledger').innerHTML = baris.map(b => { const [d, y] = dlt(b.k);
+      return `<tr class="lvl${b.lvl}"><th scope="row">${b.nama}</th><td class="num w">${b.w}</td><td class="num v">${fmt(b.v)}</td>
+        <td class="num">${sgn(d)}</td><td class="num">${sgn(y, 1)}</td><td>${spark(kol(b.k))}</td>
+        <td class="num"><span class="cov">${b.cov[0]} dari ${b.cov[1]}<i><b style="width:${b.cov[1] ? b.cov[0] / b.cov[1] * 100 : 0}%"></b></i></span></td></tr>`; }).join('');
+    $('ledgerFoot').textContent = `Periode ${lbl(lt.periode)}. Perubahan dan selisih dalam poin indeks. Bobot pilar masih usulan Concept Note IRED v0.1.`;
+    state('ledgerBox', 'full');
+
+    /* grafik */
+    const seri = SERI.filter(s => HIST.some(r => r[s.k] != null));
+    const garis = {ired: '', A: '', B: '6 3', C: '2 3'}, warna = {ired: 'var(--accent)', A: 'var(--accent-a)', B: 'var(--accent-b)', C: 'var(--accent-c)'};
+    $('legend').innerHTML = seri.map(s => `<span><svg viewBox="0 0 28 8" aria-hidden="true"><line x1="0" x2="28" y1="4" y2="4" stroke="${warna[s.cls]}" stroke-width="${s.cls === 'ired' ? 2.5 : 1.5}" stroke-dasharray="${garis[s.cls]}"/></svg>${s.nama}</span>`).join('');
+    $('histHead').innerHTML = `<tr><th scope="col">Bulan</th>${seri.map(s => `<th scope="col" class="num">${s.nama}</th>`).join('')}</tr>`;
+    $('histBody').innerHTML = [...HIST].reverse().map(r => `<tr><th scope="row">${lbl(r.date)}</th>${seri.map(s => `<td class="num">${fmt(r[s.k])}</td>`).join('')}</tr>`).join('');
+    state('chartBox', 'full');
+    gambar();
+    let t; new ResizeObserver(() => { clearTimeout(t); t = setTimeout(gambar, 80); }).observe($('chart'));
+  }
+
+  /* ---------- kontribusi ---------- */
+  if (L.e) state('kontribBox', 'error');
+  else {
+    const kk = komp.filter(k => k.kontribusi_bulan_ini != null).sort((a, b) => b.kontribusi_bulan_ini - a.kontribusi_bulan_ini);
+    if (!kk.length) state('kontribBox', 'empty');
+    else {
+      const mx = Math.max(...kk.map(k => Math.abs(k.kontribusi_bulan_ini)));
+      $('kontrib').innerHTML = kk.map(k => { const v = k.kontribusi_bulan_ini, w = Math.abs(v) / mx * 50;
+        return `<tr><th scope="row">${esc(k.nama)}</th><td>${k.pilar}</td><td class="num">${sgn(v)}</td>
+          <td><div class="barcell div"><span style="${v >= 0 ? `left:50%;width:${w}%` : `right:50%;width:${w}%`}"></span></div></td></tr>`; }).join('');
+      state('kontribBox', 'full');
+    }
+  }
+
+  /* ---------- proyeksi ---------- */
+  if (P.e) state('projBox', 'error');
+  else if (!P.v?.length) state('projBox', 'empty');
+  else {
+    const pil = [...new Set(P.v.map(r => r.pilar))].filter(p => p !== 'pilar');
+    const bln = [...new Set(P.v.map(r => r.date.slice(0, 7)))].sort();
+    const cari = (d, p) => P.v.find(r => r.date.startsWith(d) && r.pilar === p);
+    $('projHead').innerHTML = `<tr><th scope="col">Bulan</th>${pil.map(p => `<th scope="col" class="num">${p === 'ired' ? 'IRED' : `Pilar ${p}`}</th>`).join('')}</tr>`;
+    $('proj').innerHTML = bln.map(d => `<tr><th scope="row">${pendek(d)}</th>${pil.map(p => { const r = cari(d, p);
+      return r ? `<td class="num">${fmt(+r.proyeksi, 1)} <span class="muted">(${fmt(+r.batas_bawah, 0)}–${fmt(+r.batas_atas, 0)})</span></td>` : '<td class="num">–</td>'; }).join('')}</tr>`).join('');
+    const pm = PM.v;
+    $('projFoot').textContent = pm ? `${pm.model}; pita ${pm.pita}. ${pm.catatan}` : 'Keluaran model statistik sederhana, bukan prakiraan resmi INDEF.';
+    state('projBox', 'full');
+  }
+
+  /* ---------- NTP provinsi ---------- */
+  if (NTP.e) state('ntpBox', 'error');
+  else if (!NTP.v?.length) state('ntpBox', 'empty');
+  else {
+    const key = r => `${r.tahun}-${String(r.bulan).padStart(2, '0')}`;
+    const per = NTP.v.map(key).sort().at(-1), lalu = `${+per.slice(0, 4) - 1}${per.slice(4)}`;
+    const old = Object.fromEntries(NTP.v.filter(r => key(r) === lalu).map(r => [r.kode_wilayah, +r.nilai]));
+    const kl = Object.fromEntries((K.v || []).map(r => [r.kode_wilayah, r.klaster]));
+    const cur = NTP.v.filter(r => key(r) === per).sort((a, b) => b.nilai - a.nilai), mx = Math.max(...cur.map(r => +r.nilai));
+    $('ntpMeta').textContent = `${lbl(per)}, 2018 = 100. Diurutkan dari tertinggi.`;
+    $('ntp').innerHTML = cur.map(r => { const v = +r.nilai, o = old[r.kode_wilayah], y = o ? (v / o - 1) * 100 : null;
+      return `<tr><th scope="row">${esc(r.nama_wilayah)}</th><td class="num">${fmt(v)}</td><td class="num">${y == null ? '–' : sgn(y, 1) + '%'}</td><td class="num">${kl[r.kode_wilayah] ?? '–'}</td>
+        <td><div class="barcell"><span style="left:0;width:${v / mx * 100}%"></span></div></td></tr>`; }).join('');
+    const sg = SIG.v || [];
+    $('ntpFoot').innerHTML = (sg.length ? `Sebaran antarprovinsi (simpangan baku log NTP) naik dari ${fmt(+sg[0].sd_log_ntp, 3)} pada ${pendek(sg[0].date)} menjadi ${fmt(+sg.at(-1).sd_log_ntp, 3)} pada ${pendek(sg.at(-1).date)}. ` : '') +
+      `Karena semua provinsi berbasis 2018 = 100, selisih menunjukkan perbedaan perubahan, bukan kesenjangan level. Sumber: BPS.`;
+    state('ntpBox', 'full');
+  }
+
+  /* ---------- komponen dan sumber ---------- */
+  if (L.e) state('srcBox', 'error');
+  else if (!komp.length) {
+    /* tanpa angka IRED: tetap tunjukkan berapa indikator pendukung yang tayang */
+    if (IND.v?.length) { const n = IND.v.filter(i => i.tersedia === 'ya').length; $('srcBox').querySelector('.st-empty').textContent = `Daftar komponen IRED belum diterbitkan. ${n} dari ${IND.v.length} indikator pendukung sudah tayang di Jelajah data.`; }
+    state('srcBox', 'empty');
+  } else {
+    const urut = [...komp].sort((a, b) => a.pilar.localeCompare(b.pilar) || (a.status === 'ok' ? -1 : 1) - (b.status === 'ok' ? -1 : 1));
+    let pil = '';
+    $('src').innerHTML = urut.map(k => { let kepala = '';
+      if (k.pilar !== pil) { pil = k.pilar; const [a, n] = hitung(pil); kepala = `<tr><th scope="rowgroup" colspan="4" style="font-weight:600;font-family:var(--font-display);padding-top:12px">Pilar ${pil}, ${PNAMA[pil].toLowerCase()} <span class="muted" style="font-weight:400;font-family:var(--font-body)">${a} dari ${n} berisi data</span></th></tr>`; }
+      return kepala + `<tr><th scope="row">${esc(k.nama)}</th><td>${esc(k.sumber)}</td><td style="white-space:nowrap"${k.status === 'ok' ? '' : ' class="muted"'}>${k.status === 'ok' ? 'Berisi data' : 'Belum ada data'}</td><td class="num">${k.data_terakhir ? pendek(k.data_terakhir) : '–'}</td></tr>`; }).join('');
+    const n = IND.v ? IND.v.filter(i => i.tersedia === 'ya').length : null;
+    $('srcFoot').innerHTML = n == null ? '' : `Di luar komponen IRED, ${n} dari ${IND.v.length} indikator pendukung sudah tayang di <a href="../../jelajah.html">Jelajah data</a>.`;
+    state('srcBox', 'full');
+  }
+})().catch(e => { console.error(e); document.querySelectorAll('[data-state="loading"]').forEach(el => el.dataset.state = 'error'); });
+</script>
+</body>
+</html>
