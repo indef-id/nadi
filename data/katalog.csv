@@ -9,6 +9,10 @@ inflasi_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var
 pdb_konsumsi_rt_yoy,negara,1,67,2010-01,2026-07,2026-12-19,"BPS, WebAPI BPS var 108, diambil 2026-12-19",6
 iek_bi,negara,1,179,2012-01,2026-11,2026-12-19,"Bank Indonesia, lampiran Data Series rilis BI terbaru (Data-Series-SK), Tabel 1, baris 'Indeks Ekspektasi Konsumen (IEK)', diambil 2026-12-19",31
 ipr_penjualan_eceran,negara,1,178,2012-01,2026-10,2026-12-19,"Bank Indonesia, lampiran Data Series rilis BI terbaru (Data-Series-SPE), Tabel 1, baris 'INDEKS TOTAL', diambil 2026-12-19",28
+pindar_twp90,negara,1,95,2018-12,2026-10,2026-12-20,"OJK (Statistik LPBBTI), portal data.ojk.go.id (kubus LPBBTI, ukuran twp90) sejak Jul 2024; sebelumnya Statistik LPBBTI rilis Desember di ojk.go.id (config/arsip/ojk_lpbbti_arsip.csv), diambil 2026-12-20",23
+pindar_twp90_provinsi,provinsi,38,2492,2021-01,2026-10,2026-12-20,"OJK (Statistik LPBBTI), portal data.ojk.go.id (kubus LPBBTI, ukuran twp90) sejak Jul 2024; sebelumnya Statistik LPBBTI rilis Desember di ojk.go.id (config/arsip/ojk_lpbbti_arsip.csv), diambil 2026-12-20",602
+pindar_outstanding,negara,1,83,2019-12,2026-10,2026-12-20,"OJK (Statistik LPBBTI), portal data.ojk.go.id (kubus LPBBTI, ukuran outstanding) sejak Jul 2024; sebelumnya Statistik LPBBTI rilis Desember di ojk.go.id (config/arsip/ojk_lpbbti_arsip.csv), diambil 2026-12-20",20
+pindar_outstanding_provinsi,provinsi,38,2492,2021-01,2026-10,2026-12-20,"OJK (Statistik LPBBTI), portal data.ojk.go.id (kubus LPBBTI, ukuran outstanding) sejak Jul 2024; sebelumnya Statistik LPBBTI rilis Desember di ojk.go.id (config/arsip/ojk_lpbbti_arsip.csv), diambil 2026-12-20",619
 seki_kredit_total,negara,1,125,2016-06,2026-10,2026-12-19,"Bank Indonesia, Statistik Ekonomi dan Keuangan Indonesia (SEKI), SEKI Tabel I.4, total (bi.go.id/SEKI/tabel/TABEL1_4.xls), diambil 2026-12-19",23
 seki_kredit_modal_kerja,negara,1,125,2016-06,2026-10,2026-12-19,"Bank Indonesia, Statistik Ekonomi dan Keuangan Indonesia (SEKI), SEKI Tabel I.8, total (bi.go.id/SEKI/tabel/TABEL1_8.xls), diambil 2026-12-19",23
 seki_kredit_investasi,negara,1,125,2016-06,2026-10,2026-12-19,"Bank Indonesia, Statistik Ekonomi dan Keuangan Indonesia (SEKI), SEKI Tabel I.6, total (bi.go.id/SEKI/tabel/TABEL1_6.xls), diambil 2026-12-19",23
@@ -87,6 +91,7 @@ apbd_belanja_modal_kumulatif,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK K
 apbd_serapan_belanja_bulanan,kabkota,508,23703,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
 apbd_serapan_belanja_bulanan,negara,1,47,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
 apbd_serapan_belanja_bulanan,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
+penjualan_motor,negara,1,119,2017-01,2026-11,2026-12-20,"AISI (data Kemenperin, diolah AISI), aisi.or.id/statistic kolom Domestic (2021-); 2017-2020 dari arsip Wayback halaman yang sama (config/arsip/aisi_motor_arsip.csv), diambil 2026-12-20",26
 dunia_inflasi,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (PCPIPCH), IMF WEO PCPIPCH, diambil 2026-12-19",22
 dunia_pdb_riil,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (NGDP_RPCH), IMF WEO NGDP_RPCH, diambil 2026-12-19",23
 dunia_pengangguran,negara,10,185,2005,2025,2026-12-19,"IMF World Economic Outlook (LUR), IMF WEO LUR, diambil 2026-12-19",18

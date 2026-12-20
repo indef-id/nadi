@@ -59,14 +59,14 @@
   },
   {
    "series": "penjualan_motor",
-   "nama": "Penjualan sepeda motor",
+   "nama": "Penjualan sepeda motor domestik (distribusi AISI)",
    "pilar": "A",
    "arah": 1,
    "transformasi": "pct_yoy",
    "penyesuaian_musiman": true,
    "mvp": false,
-   "sumber": "AISI",
-   "status": "manual"
+   "sumber": "AISI (data Kemenperin, diolah AISI)",
+   "status": "siap"
   },
   {
    "series": "penjualan_semen",
@@ -164,8 +164,8 @@
    "transformasi": "rate",
    "penyesuaian_musiman": false,
    "mvp": true,
-   "sumber": "OJK",
-   "status": "perlu_id"
+   "sumber": "OJK (Statistik LPBBTI)",
+   "status": "siap"
   },
   {
    "series": "simpanan_kecil_lps",
