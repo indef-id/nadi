@@ -220,7 +220,7 @@
    "penyesuaian_musiman": true,
    "mvp": true,
    "sumber": "Google Trends",
-   "status": "perlu_akses"
+   "status": "siap"
   },
   {
    "series": "gtrends_pinjol",
@@ -231,7 +231,7 @@
    "penyesuaian_musiman": true,
    "mvp": true,
    "sumber": "Google Trends",
-   "status": "perlu_akses"
+   "status": "siap"
   },
   {
    "series": "gtrends_gadai",
@@ -242,7 +242,7 @@
    "penyesuaian_musiman": true,
    "mvp": true,
    "sumber": "Google Trends",
-   "status": "perlu_akses"
+   "status": "siap"
   }
  ],
  "target_triwulanan": "pdb_konsumsi_rt_yoy",

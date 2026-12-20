@@ -111,6 +111,9 @@ apbd_belanja_modal_kumulatif,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK K
 apbd_serapan_belanja_bulanan,kabkota,508,23703,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
 apbd_serapan_belanja_bulanan,negara,1,47,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
 apbd_serapan_belanja_bulanan,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
+gtrends_lowongan,negara,1,143,2015-01,2026-11,2026-12-20,"Google Trends, kata kunci 'lowongan kerja', ID, sejak 2015 (indeks 0-100 relatif terhadap bulan tertinggi dalam rentang; bisa berskala ulang), diambil 2026-12-20",28
+gtrends_pinjol,negara,1,143,2015-01,2026-11,2026-12-20,"Google Trends, kata kunci 'pinjaman online', ID, sejak 2015 (indeks 0-100 relatif terhadap bulan tertinggi dalam rentang; bisa berskala ulang), diambil 2026-12-20",28
+gtrends_gadai,negara,1,143,2015-01,2026-11,2026-12-20,"Google Trends, kata kunci 'gadai', ID, sejak 2015 (indeks 0-100 relatif terhadap bulan tertinggi dalam rentang; bisa berskala ulang), diambil 2026-12-20",26
 penjualan_motor,negara,1,119,2017-01,2026-11,2026-12-20,"AISI (data Kemenperin, diolah AISI), aisi.or.id/statistic kolom Domestic (2021-); 2017-2020 dari arsip Wayback halaman yang sama (config/arsip/aisi_motor_arsip.csv), diambil 2026-12-20",26
 dunia_inflasi,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (PCPIPCH), IMF WEO PCPIPCH, diambil 2026-12-19",22
 dunia_pdb_riil,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (NGDP_RPCH), IMF WEO NGDP_RPCH, diambil 2026-12-19",23
