@@ -46,6 +46,24 @@ dunia_inflasi,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (PC
 dunia_pdb_riil,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (NGDP_RPCH), IMF WEO NGDP_RPCH, diambil 2026-12-19",23
 dunia_pengangguran,negara,10,185,2005,2025,2026-12-19,"IMF World Economic Outlook (LUR), IMF WEO LUR, diambil 2026-12-19",18
 dunia_konsumsi_rt,negara,10,260,2000,2025,2026-12-19,"World Bank WDI (NE.CON.PRVT.KD.ZG), World Bank WDI NE.CON.PRVT.KD.ZG, diambil 2026-12-19",32
+dunia_suku_bunga_kebijakan,negara,6,1186,2010-01,2026-09,2026-12-19,"IMF (data.imf.org, SDMX), MFS_IR, IMF SDMX MFS_IR MFS166_RT_PT_A_PT.M, diambil 2026-12-19",144
+dunia_suku_bunga_kredit,negara,6,1129,2010-01,2026-10,2026-12-19,"IMF (data.imf.org, SDMX), MFS_IR, IMF SDMX MFS_IR MFS162_RT_PT_A_PT.M, diambil 2026-12-19",139
+dunia_inflasi_bulanan,negara,10,1995,2010-01,2026-11,2026-12-19,"IMF (data.imf.org, SDMX), CPI, IMF SDMX CPI CPI._T.YOY_PCH_PA_PT.M, diambil 2026-12-19",245
+dunia_kredit_swasta_yoy,negara,7,1312,2010-01,2026-10,2026-12-19,"IMF (data.imf.org, SDMX), MFS_DC (klaim korporasi penyimpan pada sektor swasta, dihitung NADI), IMF SDMX MFS_DC DCORP_A_ACO_PS.XDC.M, diambil 2026-12-19",246
+dunia_cadangan_devisa,negara,10,2018,2010-01,2026-11,2026-12-19,"IMF (data.imf.org, SDMX), IL, IMF SDMX IL TRGMV_REVS.USD.M, diambil 2026-12-19",236
+dunia_npl_bank,negara,8,481,2010-01,2026-07,2026-12-19,"IMF (data.imf.org, SDMX), FSIBSIS (NPL / total kredit, dihitung NADI), IMF SDMX FSIBSIS S12CFSI.NPF4_XDC+GF4_A_XDC.Q, diambil 2026-12-19",88
+dunia_kredit_swasta_pdb,negara,10,235,2000,2025,2026-12-19,"World Bank WDI (FS.AST.PRVT.GD.ZS), World Bank WDI FS.AST.PRVT.GD.ZS, diambil 2026-12-19",29
+dunia_bunga_riil,negara,10,242,2000,2025,2026-12-19,"World Bank WDI (FR.INR.RINR), World Bank WDI FR.INR.RINR, diambil 2026-12-19",27
+dunia_utang_rt,negara,8,183,2000,2024,2026-12-19,"IMF DataMapper, Global Debt Database (HH_LS), IMF WEO HH_LS, diambil 2026-12-19",21
+dunia_kepemilikan_rekening,negara,10,50,2011,2024,2026-12-19,"World Bank WDI (FX.OWN.TOTL.ZS, Global Findex), World Bank WDI FX.OWN.TOTL.ZS, diambil 2026-12-19",7
+dunia_utang_pemerintah,negara,10,260,2000,2025,2026-12-19,"IMF DataMapper, WEO (GGXWDG_NGDP), IMF WEO GGXWDG_NGDP, diambil 2026-12-19",28
+dunia_saldo_fiskal,negara,10,259,2000,2025,2026-12-19,"IMF DataMapper, WEO (GGXCNL_NGDP), IMF WEO GGXCNL_NGDP, diambil 2026-12-19",27
+dunia_transaksi_berjalan,negara,10,260,2000,2025,2026-12-19,"IMF DataMapper, WEO (BCA_NGDPD), IMF WEO BCA_NGDPD, diambil 2026-12-19",26
+dunia_remitansi,negara,9,213,2000,2025,2026-12-19,"World Bank WDI (BX.TRF.PWKR.DT.GD.ZS), World Bank WDI BX.TRF.PWKR.DT.GD.ZS, diambil 2026-12-19",28
+dunia_konsumsi_rt_perkapita,negara,10,259,2000,2025,2026-12-19,"World Bank WDI (NE.CON.PRVT.PC.KD.ZG), World Bank WDI NE.CON.PRVT.PC.KD.ZG, diambil 2026-12-19",34
+dunia_gni_ppp,negara,10,260,2000,2025,2026-12-19,"World Bank WDI (NY.GNP.PCAP.PP.CD), World Bank WDI NY.GNP.PCAP.PP.CD, diambil 2026-12-19",32
+dunia_kemiskinan_300,negara,9,134,2000,2025,2026-12-19,"World Bank WDI (SI.POV.DDAY), World Bank WDI SI.POV.DDAY, diambil 2026-12-19",14
+dunia_gini,negara,9,134,2000,2025,2026-12-19,"World Bank WDI (SI.POV.GINI), World Bank WDI SI.POV.GINI, diambil 2026-12-19",15
 inflasi_mtm_nasional,negara,1,203,2010-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1, diambil 2026-12-19",16
 inflasi_mtm_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2262, diambil 2026-12-19",112
 ntn_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1713, diambil 2026-12-19",8

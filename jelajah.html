@@ -406,9 +406,12 @@ async function renderDun(kode) {
   const countries = [...new Set(rows.map(r => r.kode_wilayah))], d = dec(kode);
   if (countries.length === 1) return renderKomoditas(kode, m, rows.sort((a, b) => a.key.localeCompare(b.key)), d);
   const xs = [...new Set(rows.map(r => r.key))].sort(), last = xs.at(-1);
+  // nilai terakhir tiap negara: rilis antarnegara tidak serempak (data IMF bulanan pembanding bisa tertinggal beberapa bulan)
+  const lastRows = countries.map(c => rows.filter(r => r.kode_wilayah === c).sort((a, b) => a.key.localeCompare(b.key)).at(-1)).sort((a, b) => b.nilai - a.nilai);
+  const sama = lastRows.every(r => r.key === lastRows[0].key), lblP = r => perLbl(r.key, m.frekuensi);
   document.getElementById('dBody').innerHTML = `<div class="legend"><span><i style="background:${C.navy};height:3px"></i><b>Indonesia</b></span><span><i style="background:${C.muted}"></i>negara pembanding (arahkan tetikus untuk nama)</span><span><i style="background:${css('--s-b')};height:0;border-top:2px dashed ${css('--s-b')}"></i>median pembanding</span></div>
-    <div class="two"><div id="dLine" class="chart" style="height:340px"></div><div><div class="muted" style="font-weight:600;color:var(--ink)">Posisi ${last}</div><div id="dBar" class="chart" style="height:320px"></div></div></div>
-    <details class="tv"><summary>Lihat data ${last} sebagai tabel</summary><div class="tvwrap"><table id="dTable"></table></div></details>`;
+    <div class="two"><div id="dLine" class="chart" style="height:340px"></div><div><div class="muted" style="font-weight:600;color:var(--ink)">${sama ? 'Posisi ' + lblP(lastRows[0]) : 'Posisi terakhir tiap negara'}</div><div id="dBar" class="chart" style="height:320px"></div></div></div>
+    <details class="tv"><summary>Lihat posisi terakhir sebagai tabel</summary><div class="tvwrap"><table id="dTable"></table></div></details>`;
   const by = c => xs.map(k => rows.find(r => r.kode_wilayah === c && r.key === k)?.nilai ?? null);
   const med = xs.map(k => { const v = rows.filter(r => r.key === k && r.kode_wilayah !== 'IDN').map(r => r.nilai).sort((a, b) => a - b); return v.length ? +(v[Math.floor((v.length - 1) / 2)] + v[Math.ceil((v.length - 1) / 2)]) / 2 : null; });
   const nm = c => PEER[c] || rows.find(r => r.kode_wilayah === c)?.nama_wilayah || c;
@@ -418,12 +421,11 @@ async function renderDun(kode) {
     series: [...countries.filter(c => c !== 'IDN').map(c => ({name: nm(c), type: 'line', data: by(c), showSymbol: false, symbolSize: 8, lineStyle: {width: 1.2, color: C.muted}, itemStyle: {color: C.muted}, emphasis: {focus: 'series', lineStyle: {width: 2.5, color: C.ink2}}, z: 1})),
       {name: 'Median pembanding', type: 'line', data: med, showSymbol: false, lineStyle: {width: 2, type: [6, 4], color: css('--s-b')}, itemStyle: {color: css('--s-b')}, z: 2},
       {name: 'Indonesia', type: 'line', data: by('IDN'), showSymbol: false, symbolSize: 8, lineStyle: {width: 3.2, color: C.navy}, itemStyle: {color: C.navy}, z: 3, endLabel: {show: true, formatter: p => `Indonesia ${fmt(p.value, 1)}`, color: C.ink, fontSize: 11, fontWeight: 600}}]});
-  const lastRows = rows.filter(r => r.key === last).sort((a, b) => b.nilai - a.nilai);
   chart('dBar').setOption({animation: false, grid: {left: 6, right: 40, top: 4, bottom: 18, containLabel: true},
-    tooltip: {...TT, trigger: 'item', formatter: p => `${p.name}: <b>${fmt(p.value, d)}</b>`},
-    xAxis: {type: 'value', ...AX}, yAxis: {type: 'category', inverse: true, data: lastRows.map(r => nm(r.kode_wilayah)), ...AX, splitLine: {show: false}, axisLabel: {color: C.ink, fontSize: 11}},
+    tooltip: {...TT, trigger: 'item', formatter: p => `${p.name}: <b>${fmt(p.value, d)}</b> (${lblP(lastRows[p.dataIndex])})`},
+    xAxis: {type: 'value', ...AX}, yAxis: {type: 'category', inverse: true, data: lastRows.map(r => nm(r.kode_wilayah) + (sama ? '' : ` (${lblP(r)})`)), ...AX, splitLine: {show: false}, axisLabel: {color: C.ink, fontSize: 11}},
     series: [{type: 'bar', barWidth: '60%', data: lastRows.map(r => ({value: r.nilai, itemStyle: {color: r.kode_wilayah === 'IDN' ? C.navy : C.muted, borderRadius: r.nilai >= 0 ? [0, 3, 3, 0] : [3, 0, 0, 3]}})), label: {show: true, position: 'right', fontSize: 10, color: C.ink, formatter: p => fmt(p.value, 1)}}]});
-  document.getElementById('dTable').innerHTML = `<thead><tr><th>Negara</th><th class="r">${m.satuan}</th></tr></thead><tbody>` + lastRows.map(r => `<tr><td>${nm(r.kode_wilayah)}</td><td class="r num">${fmt(r.nilai, d)}</td></tr>`).join('') + '</tbody>';
+  document.getElementById('dTable').innerHTML = `<thead><tr><th>Negara</th><th>Periode</th><th class="r">${m.satuan}</th></tr></thead><tbody>` + lastRows.map(r => `<tr><td>${nm(r.kode_wilayah)}</td><td>${lblP(r)}</td><td class="r num">${fmt(r.nilai, d)}</td></tr>`).join('') + '</tbody>';
   document.getElementById('dSrc').innerHTML = `Sumber: ${rows[0].sumber}. ${m.catatan ? 'Catatan: ' + m.catatan + '. ' : ''}${csvLink(kode)}`;
 }
 function renderKomoditas(kode, m, rows, d) {
