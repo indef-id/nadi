@@ -42,6 +42,51 @@ seki_bunga_kredit_investasi,negara,1,202,2010-01,2026-10,2026-12-19,"Bank Indone
 seki_bunga_deposito_1bln,negara,1,202,2010-01,2026-10,2026-12-19,"Bank Indonesia, Statistik Ekonomi dan Keuangan Indonesia (SEKI), SEKI Tabel I.28 (bi.go.id/SEKI/tabel/TABEL1_28.xls), diambil 2026-12-19",34
 seki_m2,negara,1,202,2010-01,2026-10,2026-12-19,"Bank Indonesia, Statistik Ekonomi dan Keuangan Indonesia (SEKI), SEKI Tabel I.1 (bi.go.id/SEKI/tabel/TABEL1_1.xls), diambil 2026-12-19",35
 seki_m1,negara,1,202,2010-01,2026-10,2026-12-19,"Bank Indonesia, Statistik Ekonomi dan Keuangan Indonesia (SEKI), SEKI Tabel I.1 (bi.go.id/SEKI/tabel/TABEL1_1.xls), diambil 2026-12-19",35
+apbd_pendapatan,kabkota,508,7254,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pendapatan, diambil 2026-12-20",1390
+apbd_pendapatan,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pendapatan, diambil 2026-12-20",1390
+apbd_pendapatan,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pendapatan, diambil 2026-12-20",1390
+apbd_pad,kabkota,508,7254,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pad, diambil 2026-12-20",1329
+apbd_pad,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pad, diambil 2026-12-20",1329
+apbd_pad,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pad, diambil 2026-12-20",1329
+apbd_pajak,kabkota,508,7249,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pajak, diambil 2026-12-20",1339
+apbd_pajak,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pajak, diambil 2026-12-20",1339
+apbd_pajak,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pajak, diambil 2026-12-20",1339
+apbd_transfer,kabkota,508,4898,2016,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun transfer, diambil 2026-12-20",928
+apbd_transfer,negara,1,10,2016,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun transfer, diambil 2026-12-20",928
+apbd_transfer,provinsi,38,352,2016,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun transfer, diambil 2026-12-20",928
+apbd_belanja,kabkota,508,7254,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja, diambil 2026-12-20",1367
+apbd_belanja,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja, diambil 2026-12-20",1367
+apbd_belanja,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja, diambil 2026-12-20",1367
+apbd_belanja_pegawai,kabkota,508,7249,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_pegawai, diambil 2026-12-20",1424
+apbd_belanja_pegawai,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_pegawai, diambil 2026-12-20",1424
+apbd_belanja_pegawai,provinsi,38,521,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_pegawai, diambil 2026-12-20",1424
+apbd_belanja_barang_jasa,kabkota,508,7254,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_barang_jasa, diambil 2026-12-20",1454
+apbd_belanja_barang_jasa,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_barang_jasa, diambil 2026-12-20",1454
+apbd_belanja_barang_jasa,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_barang_jasa, diambil 2026-12-20",1454
+apbd_belanja_modal,kabkota,508,7254,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_modal, diambil 2026-12-20",1408
+apbd_belanja_modal,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_modal, diambil 2026-12-20",1408
+apbd_belanja_modal,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_modal, diambil 2026-12-20",1408
+apbd_belanja_bansos,kabkota,508,6860,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_bansos, diambil 2026-12-20",1325
+apbd_belanja_bansos,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_bansos, diambil 2026-12-20",1325
+apbd_belanja_bansos,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_bansos, diambil 2026-12-20",1325
+apbd_rasio_pad,kabkota,508,7254,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi pad/pendapatan, diambil 2026-12-20",1366
+apbd_rasio_pad,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi pad/pendapatan, diambil 2026-12-20",1366
+apbd_rasio_pad,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi pad/pendapatan, diambil 2026-12-20",1366
+apbd_serapan_belanja,kabkota,508,7254,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",1425
+apbd_serapan_belanja,negara,1,15,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",1425
+apbd_serapan_belanja,provinsi,38,522,2011,2025,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",1425
+apbd_pendapatan_kumulatif,kabkota,508,23715,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pendapatan, diambil 2026-12-20",4573
+apbd_pendapatan_kumulatif,negara,1,47,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pendapatan, diambil 2026-12-20",4573
+apbd_pendapatan_kumulatif,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun pendapatan, diambil 2026-12-20",4573
+apbd_belanja_kumulatif,kabkota,508,23715,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja, diambil 2026-12-20",4494
+apbd_belanja_kumulatif,negara,1,47,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja, diambil 2026-12-20",4494
+apbd_belanja_kumulatif,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja, diambil 2026-12-20",4494
+apbd_belanja_modal_kumulatif,kabkota,508,23715,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_modal, diambil 2026-12-20",4602
+apbd_belanja_modal_kumulatif,negara,1,47,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_modal, diambil 2026-12-20",4602
+apbd_belanja_modal_kumulatif,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi akun belanja_modal, diambil 2026-12-20",4602
+apbd_serapan_belanja_bulanan,kabkota,508,23703,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
+apbd_serapan_belanja_bulanan,negara,1,47,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
+apbd_serapan_belanja_bulanan,provinsi,38,1786,2023-01,2026-11,2026-12-20,"DJPK Kementerian Keuangan (SIKD), portal SIKD DJPK (djpk.kemenkeu.go.id/portal/data/apbd), realisasi/anggaran akun belanja, diambil 2026-12-20",4683
 dunia_inflasi,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (PCPIPCH), IMF WEO PCPIPCH, diambil 2026-12-19",22
 dunia_pdb_riil,negara,10,210,2005,2025,2026-12-19,"IMF World Economic Outlook (NGDP_RPCH), IMF WEO NGDP_RPCH, diambil 2026-12-19",23
 dunia_pengangguran,negara,10,185,2005,2025,2026-12-19,"IMF World Economic Outlook (LUR), IMF WEO LUR, diambil 2026-12-19",18
@@ -78,6 +123,19 @@ upah_per_jam_nasional,negara,1,11,2015,2025,2026-12-19,"BPS, WebAPI BPS var 1172
 upah_per_jam_provinsi,provinsi,38,382,2015,2025,2026-12-19,"BPS, WebAPI BPS var 1172, diambil 2026-12-19",33
 pdrb_nasional_yoy,negara,1,14,2011,2025,2026-12-19,"BPS, WebAPI BPS var 291, diambil 2026-12-19",1
 pdrb_provinsi_yoy,provinsi,38,519,2011,2025,2026-12-19,"BPS, WebAPI BPS var 291, diambil 2026-12-19",42
+ibs_indeks_produksi,negara,1,201,2010-01,2026-09,2026-12-20,"BPS, WebAPI BPS var 88, diambil 2026-12-20",16
+ikbm,negara,1,5,2025-07,2026-07,2026-12-20,"BPS, WebAPI BPS var 2772, diambil 2026-12-20",1
+impor_total,negara,1,142,2015-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 1754, diambil 2026-12-20",12
+ihpb_umum,negara,1,23,2025-01,2026-11,2026-12-20,"BPS, WebAPI BPS var 2498, diambil 2026-12-20",2
+ihp_yoy,negara,1,15,2023-01,2026-07,2026-12-20,"BPS, WebAPI BPS var 2276, diambil 2026-12-20",1
+penumpang_udara_domestik,negara,1,118,2017-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 2349, diambil 2026-12-20",10
+penumpang_udara_internasional,negara,1,118,2017-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 2350, diambil 2026-12-20",10
+penumpang_kereta,negara,1,118,2017-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 2353, diambil 2026-12-20",10
+wisman_kunjungan,negara,1,202,2010-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 1150, diambil 2026-12-20",17
+tpk_hotel_provinsi,provinsi,38,6087,2010-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 122, diambil 2026-12-20",511
+tpk_hotel_nasional,negara,1,202,2010-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 122, diambil 2026-12-20",16
+wisnus_provinsi,provinsi,38,3428,2019-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 2201, diambil 2026-12-20",302
+wisnus_nasional,negara,1,94,2019-01,2026-10,2026-12-20,"BPS, WebAPI BPS var 2201, diambil 2026-12-20",8
 dunia_harga_sawit,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Palm oil', diambil 2026-12-19",25
 dunia_harga_karet,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Rubber, TSR20', diambil 2026-12-19",26
 dunia_harga_brent,negara,1,203,2010-01,2026-11,2026-12-19,"World Bank Commodity Price Data (Pink Sheet), Pink Sheet kolom 'Crude oil, Brent', diambil 2026-12-19",27

@@ -272,7 +272,7 @@ async function renderNas() {
   const xs = view.map(r => r.key);
   const ref = /yoy|y-on-y|persen/.test(m.satuan + m.kode) && Math.min(...vals) < 0 ? 0 : null;
   const opt = (data, name, color, kodeD, refLine) => ({
-    animation: false, grid: {left: 52, right: 72, top: 16, bottom: 28},
+    animation: false, grid: {left: 8, right: 72, top: 16, bottom: 28, containLabel: true},
     tooltip: {...TT, trigger: 'axis', formatter: p => `<b>${perLbl(p[0].axisValue, meta(kodeD).frekuensi)}</b><br>${name}: <b>${fmt(p[0].value, dec(kodeD))}</b> ${meta(kodeD).satuan}`},
     xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(xs)}},
     yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
@@ -348,11 +348,14 @@ async function renderReg() {
       itemStyle: {areaColor: '#E9EDF3', borderColor: '#fff', borderWidth: REG.level === 'provinsi' ? .8 : .3},
       emphasis: {label: {show: false}, itemStyle: {areaColor: css('--gold')}}, select: {label: {show: false}, itemStyle: {areaColor: css('--gold')}}}]});
   mp.off('click'); mp.on('click', p => { const r = cur.find(x => x.kode_wilayah === p.name) || (p.name.startsWith('31') && REG.level === 'kabkota' ? cur.find(x => x.kode_wilayah === '31JKT') : null); if (r) pickRegion(r.kode_wilayah); });
-  document.getElementById('rMapNote').textContent = REG.level === 'kabkota' ? `Abu-abu: kab/kota yang tidak termasuk ${cur.length} kota IHK. Kota Jakarta mewakili seluruh DKI Jakarta. Geser dan perbesar peta dengan tetikus.` : 'Geser dan perbesar peta dengan tetikus.';
+  const ihk = cur.some(r => r.kode_wilayah === '31JKT' || r.kode_wilayah.startsWith('IHK'));
+  document.getElementById('rMapNote').textContent = REG.level !== 'kabkota' ? 'Geser dan perbesar peta dengan tetikus.'
+    : ihk ? `Abu-abu: kab/kota yang tidak termasuk ${cur.length} kota IHK. Kota Jakarta mewakili seluruh DKI Jakarta. Geser dan perbesar peta dengan tetikus.`
+    : `Abu-abu: tidak ada data untuk periode ini${m.kelompok.startsWith('Fiskal Daerah') ? ' (kab/kota di DKI Jakarta tidak punya APBD sendiri)' : ''}. Geser dan perbesar peta dengan tetikus.`;
   // peringkat
   const sorted = [...cur].sort((a, b) => (m.arah === 'turun' ? a.nilai - b.nilai : b.nilai - a.nilai));
   const show = REG.level === 'kabkota' ? [...sorted.slice(0, 10), ...sorted.slice(-10)] : sorted;
-  document.getElementById('rRankTitle').textContent = REG.level === 'kabkota' ? `10 teratas dan 10 terbawah dari ${cur.length} kota` : `Peringkat ${cur.length} provinsi`;
+  document.getElementById('rRankTitle').textContent = REG.level === 'kabkota' ? `10 teratas dan 10 terbawah dari ${cur.length} ${ihk ? 'kota' : 'kab/kota'}` : `Peringkat ${cur.length} provinsi`;
   document.getElementById('rRank').style.height = Math.max(420, show.length * 17 + 40) + 'px';
   const rk = chart('rRank');
   rk.setOption({animation: false, grid: {left: 6, right: 46, top: 4, bottom: 18, containLabel: true},
@@ -377,7 +380,7 @@ async function renderRegTs() {
   const xs = all.map(r => r.key);
   document.getElementById('rTsTitle').textContent = `${all[0].nama_wilayah}: ${m.nama}`;
   document.getElementById('rTsName').textContent = all[0].nama_wilayah;
-  chart('rTs').setOption({animation: false, grid: {left: 52, right: 80, top: 14, bottom: 28},
+  chart('rTs').setOption({animation: false, grid: {left: 8, right: 80, top: 14, bottom: 28, containLabel: true},
     tooltip: {...TT, trigger: 'axis', formatter: ps => `<b>${perLbl(ps[0].axisValue, m.frekuensi)}</b><br>` + ps.filter(p => p.value != null).map(p => `${p.seriesName}: <b>${fmt(p.value, d)}</b>`).join('<br>')},
     xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(xs)}},
     yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
@@ -415,7 +418,7 @@ async function renderDun(kode) {
   const by = c => xs.map(k => rows.find(r => r.kode_wilayah === c && r.key === k)?.nilai ?? null);
   const med = xs.map(k => { const v = rows.filter(r => r.key === k && r.kode_wilayah !== 'IDN').map(r => r.nilai).sort((a, b) => a - b); return v.length ? +(v[Math.floor((v.length - 1) / 2)] + v[Math.ceil((v.length - 1) / 2)]) / 2 : null; });
   const nm = c => PEER[c] || rows.find(r => r.kode_wilayah === c)?.nama_wilayah || c;
-  chart('dLine').setOption({animation: false, grid: {left: 44, right: 96, top: 14, bottom: 28},
+  chart('dLine').setOption({animation: false, grid: {left: 8, right: 96, top: 14, bottom: 28, containLabel: true},
     tooltip: {...TT, trigger: 'item', formatter: p => `<b>${p.seriesName}</b> · ${p.name}<br>${fmt(p.value, d)} ${m.satuan}`},
     xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(xs)}}, yAxis: {type: 'value', ...AX, axisLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
     series: [...countries.filter(c => c !== 'IDN').map(c => ({name: nm(c), type: 'line', data: by(c), showSymbol: false, symbolSize: 8, lineStyle: {width: 1.2, color: C.muted}, itemStyle: {color: C.muted}, emphasis: {focus: 'series', lineStyle: {width: 2.5, color: C.ink2}}, z: 1})),
@@ -439,7 +442,7 @@ function renderKomoditas(kode, m, rows, d) {
       <div class="kpi"><div class="l">Dibanding bulan lalu</div><div class="v num" style="font-size:20px">${sgn(mom)}</div></div>
       <div class="kpi"><div class="l">Dibanding setahun lalu</div><div class="v num" style="font-size:20px">${sgn(yoy)}</div></div></div>
     <div id="dLine" class="chart" style="height:320px"></div>`;
-  chart('dLine').setOption({animation: false, grid: {left: 54, right: 70, top: 14, bottom: 28},
+  chart('dLine').setOption({animation: false, grid: {left: 8, right: 70, top: 14, bottom: 28, containLabel: true},
     tooltip: {...TT, trigger: 'axis', formatter: p => `<b>${perLbl(p[0].axisValue, 'bulanan')}</b><br>${fmt(p[0].value, d)} ${m.satuan}`},
     xAxis: {type: 'category', data: rows.map(r => r.key), ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(rows.map(r => r.key))}},
     yAxis: {type: 'value', ...AX, axisLine: {show: false}, scale: true, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
@@ -468,7 +471,7 @@ async function renderKom(prov) {
     <div id="kChart" class="chart" style="height:340px"></div>
     <div class="src">Indeks rata-rata 2019 = 100. Harga: World Bank Pink Sheet (USD; karet mutu TSR20/SIR 20). NTP: BPS, WebAPI var 1741 (2018=100), dibagi rata-rata 2019. NTP Indonesia memakai baris INDONESIA tabel yang sama. Korelasi bukan sebab-akibat: NTP juga dipengaruhi harga yang dibayar petani dan subsektor lain.</div>`;
   document.getElementById('kProv').onchange = e => renderKom(e.target.value);
-  chart('kChart').setOption({animation: false, grid: {left: 44, right: 110, top: 14, bottom: 28},
+  chart('kChart').setOption({animation: false, grid: {left: 8, right: 110, top: 14, bottom: 28, containLabel: true},
     tooltip: {...TT, trigger: 'axis', formatter: ps => `<b>${perLbl(ps[0].axisValue, 'bulanan')}</b><br>` + ps.filter(p => p.value != null).map(p => `${p.marker}${p.seriesName}: <b>${fmt(p.value, 1)}</b>`).join('<br>')},
     xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(xs)}},
     yAxis: {type: 'value', ...AX, axisLine: {show: false}, scale: true, axisLabel: {...AX.axisLabel, formatter: fmtAx}},

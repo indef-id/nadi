@@ -1,0 +1,6 @@
+kode_wilayah,nama_wilayah,level,tahun,bulan,nilai,sumber,catatan
+IDN,Indonesia,negara,2025,7,50.48,"BPS, WebAPI BPS var 2772, diambil 2026-12-20",Triwulan III
+IDN,Indonesia,negara,2025,10,52.21,"BPS, WebAPI BPS var 2772, diambil 2026-12-20",Triwulan IV
+IDN,Indonesia,negara,2026,1,51.37,"BPS, WebAPI BPS var 2772, diambil 2026-12-20",Triwulan I
+IDN,Indonesia,negara,2026,4,52.67,"BPS, WebAPI BPS var 2772, diambil 2026-12-20",Triwulan II
+IDN,Indonesia,negara,2026,7,52.75,"BPS, WebAPI BPS var 2772, diambil 2026-12-20",Triwulan III
