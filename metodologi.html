@@ -310,7 +310,7 @@ article li{margin:3px 0}
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const fmt = (v, d = 0) => Number(v).toLocaleString('id-ID', {minimumFractionDigits: d, maximumFractionDigits: d});
 const PCOL = {A: '--s-a', B: '--s-b', C: '--s-c'};
-const TRANS = {pct_yoy: 'level → y-on-y (DFM)', pct_mom: 'level → m-to-m', rate: 'laju, apa adanya', level: 'level'};
+const TRANS = {pct_yoy: 'level → y-on-y (DFM)', pct_mom: 'level → m-to-m', rate: 'laju, apa adanya', level: 'level', gap_ma: 'selisih dari rata-rata bergerak'};
 function parseCSV(t) {
   const rows = []; let row = [], f = '', q = false;
   for (let i = 0; i < t.length; i++) { const c = t[i];
@@ -353,7 +353,7 @@ const get = async (u, kind) => { const r = await fetch(u); if (!r.ok) throw new 
   let html = '<thead><tr><th>Komponen</th><th>Arah</th><th>Perlakuan</th><th>Musiman</th><th>MVP</th><th>Sumber</th><th>Status</th></tr></thead><tbody>';
   for (const [k, p] of Object.entries(spec.pilar)) {
     html += `<tr class="grp"><td colspan="7"><span class="pd" style="background:${css(PCOL[k])}"></span>Pilar ${k} · ${p.name}</td></tr>`;
-    html += spec.komponen.filter(c => c.pilar === k).map(c => `<tr><td>${c.nama}</td><td title="${c.arah > 0 ? 'kenaikan = membaik' : 'kenaikan = memburuk'}">${c.arah > 0 ? '↑' : '↓'}</td><td>${TRANS[c.transformasi] || c.transformasi}</td><td>${c.penyesuaian_musiman ? 'ya' : '–'}</td><td>${c.mvp ? 'ya' : '–'}</td><td>${c.sumber}</td><td>${chip(c)}</td></tr>`).join('');
+    html += spec.komponen.filter(c => c.pilar === k).map(c => `<tr><td>${c.nama}</td><td title="${c.arah > 0 ? 'kenaikan = membaik' : 'kenaikan = memburuk'}">${c.arah > 0 ? '↑' : '↓'}</td><td>${TRANS[c.transformasi] || c.transformasi}${c.jendela_bulan ? ` ${c.jendela_bulan} bulan` : ''}</td><td>${c.penyesuaian_musiman ? 'ya' : '–'}</td><td>${c.mvp ? 'ya' : '–'}</td><td>${c.sumber}</td><td>${chip(c)}</td></tr>`).join('');
   }
   document.getElementById('tKomp').innerHTML = html + '</tbody>';
 })();

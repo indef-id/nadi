@@ -216,33 +216,36 @@
    "nama": "Pencarian \"lowongan kerja\"",
    "pilar": "C",
    "arah": -1,
-   "transformasi": "level",
+   "transformasi": "gap_ma",
    "penyesuaian_musiman": true,
    "mvp": true,
    "sumber": "Google Trends",
-   "status": "siap"
+   "status": "siap",
+   "jendela_bulan": 24
   },
   {
    "series": "gtrends_pinjol",
    "nama": "Pencarian \"pinjaman online\"",
    "pilar": "C",
    "arah": -1,
-   "transformasi": "level",
+   "transformasi": "gap_ma",
    "penyesuaian_musiman": true,
    "mvp": true,
    "sumber": "Google Trends",
-   "status": "siap"
+   "status": "siap",
+   "jendela_bulan": 24
   },
   {
    "series": "gtrends_gadai",
    "nama": "Pencarian \"gadai\"",
    "pilar": "C",
    "arah": -1,
-   "transformasi": "level",
+   "transformasi": "gap_ma",
    "penyesuaian_musiman": true,
    "mvp": true,
    "sumber": "Google Trends",
-   "status": "siap"
+   "status": "siap",
+   "jendela_bulan": 24
   }
  ],
  "target_triwulanan": "pdb_konsumsi_rt_yoy",
