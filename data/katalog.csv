@@ -1,5 +1,6 @@
 kode,level,n_wilayah,n_baris,awal,akhir,pembaruan,sumber_terbaru,ukuran_kb
 inflasi_umum_yoy,negara,1,107,2018-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1709+2261 disambung dengan m-to-m var 1, y-on-y resmi var 2263, diambil 2026-12-19",15
+inflasi_bergejolak_yoy,negara,1,203,2009-12,2026-11,2026-12-19,"BPS, tabel statis BPS 908 kolom Bergejolak (m-to-m dirantai 12 bulan), mulai 2024-01 dari indeks BRS IHK (2022=100) via PANGEA, diambil 2026-12-19",36
 ihk_umum,negara,1,107,2018-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1709+2261 disambung dengan m-to-m var 1, diambil 2026-12-19",12
 ntp_provinsi,provinsi,38,3370,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1741, diambil 2026-12-19",288
 ntp_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1741, diambil 2026-12-19",8

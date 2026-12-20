@@ -1,6 +1,6 @@
 kode,nama,kelompok,pilar,satuan,desimal,arah,level,frekuensi,sumber,lisensi,status,tersedia,catatan,padanan,pangea
 inflasi_umum_yoy,Inflasi umum y-on-y (nasional),Harga & Inflasi,B · Daya Beli,persen,2,turun,negara,bulanan,BPS,terbuka,siap,ya,Sebelum 2024 dihitung dari IHK berantai; sejak 2024 angka resmi BPS,,
-inflasi_bergejolak_yoy,Inflasi komponen bergejolak y-on-y (nasional),Harga & Inflasi,B · Daya Beli,persen,2,turun,negara,bulanan,BPS,terbuka,perlu_id,belum,,,
+inflasi_bergejolak_yoy,Inflasi komponen bergejolak y-on-y (nasional),Harga & Inflasi,B · Daya Beli,persen,2,turun,negara,bulanan,BPS,terbuka,siap,ya,,,
 ihk_umum,IHK umum (nasional),Harga & Inflasi,Pendukung,"indeks (2022=100, disambung)",2,netral,negara,bulanan,BPS,terbuka,siap,ya,"Var 1709 (2018=100, 2020-2023) disambung ke var 2261 (2022=100) dengan m-to-m resmi Jan 2024; sebelum 2020 diperpanjang mundur dengan m-to-m var 1. Var 2 (2012=100) tidak dipakai: dibulatkan ke bilangan bulat",,
 ntp_provinsi,Nilai Tukar Petani gabungan menurut provinsi,Pertanian & Perdesaan,Pendukung,indeks (2018=100),2,netral,provinsi,bulanan,BPS,terbuka,siap,ya,"NTP menurut Provinsi (2018=100), turvar 6 = Petani (gabungan); seri 2018=100 mulai Jan 2019, sebelumnya 2012=100 di var 10",ntp_nasional,
 ntp_nasional,Nilai Tukar Petani nasional,Pertanian & Perdesaan,B · Daya Beli,indeks (2018=100),2,naik,negara,bulanan,BPS,terbuka,siap,ya,Baris INDONESIA tabel 1741 = NTP nasional resmi (sama dengan var 1717 baris 22),,
