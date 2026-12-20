@@ -260,10 +260,12 @@ async function renderNas() {
   const vals = rows.map(r => r.nilai), mn = Math.min(...vals), mx = Math.max(...vals);
   const sgn = v => v == null ? '–' : `<span class="${(m.arah === 'turun' ? -v : v) >= 0 ? 'up' : 'down'}">${v >= 0 ? '▲' : '▼'} ${fmt(Math.abs(v), d)}</span>`;
   const unitTail = /persen/.test(m.satuan) ? ' poin' : '';
+  // seri nilai rupiah (kredit, simpanan, uang beredar): tambahkan pertumbuhan dalam persen
+  const pct = b => !/^rp/i.test(m.satuan) || b == null || !b ? '' : ` <span style="font-size:13px;color:var(--ink-2)">(${fmt((last.nilai / b - 1) * 100, 1)}%)</span>`;
   document.getElementById('nKpis').innerHTML = `
     <div class="kpi"><div class="l">Terakhir · ${perLbl(last.key, m.frekuensi)}</div><div class="v num">${fmt(last.nilai, d)}</div></div>
-    <div class="kpi"><div class="l">Dibanding periode sebelumnya</div><div class="v num" style="font-size:18px">${sgn(dPrev)}${dPrev == null ? '' : unitTail}</div></div>
-    <div class="kpi"><div class="l">Dibanding setahun lalu</div><div class="v num" style="font-size:18px">${sgn(dYoy)}${dYoy == null ? '' : unitTail}</div></div>
+    <div class="kpi"><div class="l">Dibanding periode sebelumnya</div><div class="v num" style="font-size:18px">${sgn(dPrev)}${dPrev == null ? '' : unitTail + pct(rows[L - 1]?.nilai)}</div></div>
+    <div class="kpi"><div class="l">Dibanding setahun lalu</div><div class="v num" style="font-size:18px">${sgn(dYoy)}${dYoy == null ? '' : unitTail + pct(rows[L - step]?.nilai)}</div></div>
     <div class="kpi"><div class="l">Rentang ${perLbl(rows[0].key, m.frekuensi).slice(-4)}–${perLbl(last.key, m.frekuensi).slice(-4)}</div><div class="v num" style="font-size:18px">${fmt(mn, d)} – ${fmt(mx, d)}</div></div>`;
   const minYear = NAS.years ? +last.tahun - NAS.years + 1 : 0;
   const view = rows.filter(r => +r.tahun >= minYear);
