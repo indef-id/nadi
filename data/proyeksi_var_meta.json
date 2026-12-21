@@ -1,0 +1,12 @@
+{
+  "dibuat_dari": "ired_history.csv s.d. 2026-11",
+  "model": "VAR(3) atas pertumbuhan bulanan pilar A, B, C; IRED dirangkai dari proyeksi pilar dengan bobot IRED",
+  "langkah": 6,
+  "pita": "68%",
+  "metode_pita": "simulasi 5.000 jalur dengan residual bootstrap",
+  "catatan": "Keluaran model statistik sederhana, bukan prakiraan resmi INDEF.",
+  "status_rilis": {
+    "label": "Simulasi",
+    "teks": "Angka IRED ini placeholder/simulasi untuk uji tampilan: komponen belum lengkap (sebagian Pilar A dan C belum ada datanya) dan bobot masih usulan. Tidak untuk dikutip."
+  }
+}

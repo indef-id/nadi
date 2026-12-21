@@ -378,7 +378,8 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
   /* ---------- Proyeksi ---------- */
   if (!P?.length || !hist.length) empty('chartProj', 'Proyeksi belum dihitung.');
   else {
-    if (PM) document.getElementById('projMeta').textContent = `${PM.model}; pita ${PM.pita}. ${PM.catatan}`;
+    const SIMP = PM?.status_rilis || SIM;
+    if (PM) document.getElementById('projMeta').innerHTML = (SIMP ? `<b>${SIMP.label}, tidak untuk dikutip.</b> ` : '') + `${PM.model}; pita ${PM.pita}${PM.metode_pita ? ` (${PM.metode_pita})` : ''}. ${PM.catatan}`;
     const pil = [...new Set(P.map(r => r.pilar))], target = pil.includes('ired') ? 'ired' : pil[0];
     const key = target === 'ired' ? 'ired_cb' : target, colr = target === 'ired' ? C.ired : PCOL[target] || C.ired;
     const name = target === 'ired' ? 'IRED' : PNAMA[target] || target;
@@ -397,7 +398,7 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
         {name, type: 'line', data: [...past.map(r => num(r[key])), ...Array(f.length).fill(null)], showSymbol: false, lineStyle: {width: 3, color: colr}, itemStyle: {color: colr}},
         {name: 'Proyeksi', type: 'line', data: [...pad, last, ...fc], showSymbol: false, lineStyle: {width: 2, type: [6, 4], color: colr}, itemStyle: {color: colr},
           endLabel: {show: true, formatter: p => fmt(p.value), color: C.ink, fontSize: 11, fontWeight: 600},
-          markLine: {silent: true, symbol: 'none', label: {formatter: 'nowcast', color: C.ink2, fontSize: 10}, lineStyle: {color: C.axis, type: 'solid'}, data: [{xAxis: past.at(-1).date}]}}]});
+          markLine: {silent: true, symbol: 'none', label: {formatter: 'nowcast', color: C.ink2, fontSize: 10}, lineStyle: {color: C.axis, type: 'solid'}, data: [{xAxis: past.at(-1).date}]}}], ...WM({left: 56, top: 26}, 15)});
   }
 
   /* ---------- Regional ---------- */
