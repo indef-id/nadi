@@ -249,5 +249,9 @@
   }
  ],
  "target_triwulanan": "pdb_konsumsi_rt_yoy",
- "min_komponen_per_pilar": 1
+ "min_komponen_per_pilar": 1,
+ "status_rilis": {
+  "label": "Simulasi",
+  "teks": "Angka IRED ini placeholder/simulasi untuk uji tampilan: komponen belum lengkap (sebagian Pilar A dan C belum ada datanya) dan bobot masih usulan. Tidak untuk dikutip."
+ }
 }

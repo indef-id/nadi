@@ -71,6 +71,7 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outl
 .chip.warn{background:#FFF3D0;color:#6B4D00}
 .chip.crit{background:#FBE3E3;color:#8E1F1F}
 .chip.idle{background:#EEF1F6;color:var(--ink-2)}
+.chip.sim{font-size:10.5px;padding:2px 7px;margin-left:6px;vertical-align:1px;letter-spacing:.02em}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 .pill-tag{display:inline-flex;align-items:center;gap:6px}
 .kpis>.card{display:flex;flex-direction:column}
@@ -299,7 +300,12 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
     get('indikator.csv'), get('wilayah/provinsi.csv')]);
 
   /* ---------- Banner status ---------- */
+  const SIM = L?.status_rilis || null;   // selama ada: IRED = simulasi/placeholder, tidak untuk dikutip
+  const WM = (pos = {left: 'center', top: '14%'}, px = 26) => SIM ? {graphic: [{type: 'text', ...pos, silent: true, z: 0,
+    style: {text: `${SIM.label.toUpperCase()} · TIDAK UNTUK DIKUTIP`, fill: 'rgba(25,75,128,.16)', font: `700 ${px}px Inter, sans-serif`}}]} : {};
   if (!L) banner('Data belum diterbitkan', 'Angka IRED tayang setelah pull request pembaruan data disetujui analis. Sementara itu, lihat <a href="jelajah.html">Jelajah Data</a>.', 'warn');
+  else if (SIM) banner(`IRED ${SIM.label.toLowerCase()} · tidak untuk dikutip`, `${SIM.teks} Data ${lbl(L.periode)}, diperbarui ${L.dibuat.slice(0, 10)}. ${L.catatan ?? ''}` +
+    (L.peringatan?.length ? `<br>${L.peringatan.map(w => `⚠ ${w}`).join('<br>')}` : ''), 'warn');
   else banner(`Data ${lbl(L.periode)}`, `diperbarui ${L.dibuat.slice(0, 10)} · ${L.metode_utama}. ${L.catatan ?? ''}` +
     (L.peringatan?.length ? `<br>${L.peringatan.map(w => `⚠ ${w}`).join('<br>')}` : ''), L.peringatan?.length ? 'warn' : 'ok');
 
@@ -319,7 +325,8 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
     document.getElementById('metode').textContent = L.ired_dfm != null ? `· DFM ${fmt(L.ired_dfm)}` : '';
     document.getElementById('iredVal').textContent = fmt(L.ired);
     document.getElementById('iredDelta').innerHTML = dlt(col('ired_cb'));
-    document.getElementById('iredStatus').innerHTML = L.ired == null ? '' : L.ired >= 100 ? '<span class="chip good">✓ Di atas rata-rata 2019</span>' : '<span class="chip crit">! Di bawah rata-rata 2019</span>';
+    if (SIM) document.querySelectorAll('#ringkas .card .label').forEach(el => el.insertAdjacentHTML('beforeend', `<span class="chip warn sim" title="${SIM.teks}">${SIM.label}</span>`));
+    document.getElementById('iredStatus').innerHTML = L.ired == null ? '' : SIM ? '<span class="chip warn">! Simulasi, tidak untuk dikutip</span>' : L.ired >= 100 ? '<span class="chip good">✓ Di atas rata-rata 2019</span>' : '<span class="chip crit">! Di bawah rata-rata 2019</span>';
     for (const p of ['A', 'B', 'C']) {
       const v = L.pilar?.[p]?.nilai;
       document.getElementById('v' + p).innerHTML = v == null ? '<span class="muted" style="font:500 14px Inter">belum dihitung</span>' : fmt(v);
@@ -347,12 +354,13 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
     const main = mk('chartMain', {grid: {left: 44, right: 84, top: 18, bottom: 30},
       tooltip: {...TT, trigger: 'axis', axisPointer: {type: 'line', lineStyle: {color: C.axis}}, formatter: ps => `<b>${lbl(ps[0].axisValue)}</b><br>` + ps.filter(p => p.value != null).map(p => `<span class="dot" style="background:${p.color};margin-right:6px"></span>${p.seriesName}: <b>${fmt(p.value)}</b>`).join('<br>')},
       xAxis: {type: 'category', data: months, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => v.endsWith('-01') ? v.slice(0, 4) : '', interval: 0}},
-      yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}}, series, dataZoom: [{type: 'inside', zoomOnMouseWheel: false, moveOnMouseMove: false}]});
+      yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}}, series, dataZoom: [{type: 'inside', zoomOnMouseWheel: false, moveOnMouseMove: false}], ...WM()});
+    if (SIM) { document.getElementById('idxNote').innerHTML += ` · <b>${SIM.label.toLowerCase()}, tidak untuk dikutip</b>`; document.getElementById('chartMain').setAttribute('aria-label', `Grafik garis IRED dan pilarnya (${SIM.label.toLowerCase()}, tidak untuk dikutip)`); }
     document.querySelectorAll('#range button').forEach(b => b.onclick = () => {
       document.querySelectorAll('#range button').forEach(x => x.setAttribute('aria-pressed', x === b));
       const m = +b.dataset.m; main.dispatchAction({type: 'dataZoom', startValue: m ? months[Math.max(0, N - m)] : months[0], endValue: months[N - 1]}); });
     const cols = ['ired_cb', 'ired_dfm', 'A', 'B', 'C'].filter(has), nm = {ired_cb: 'IRED', ired_dfm: 'IRED (DFM)', A: 'A', B: 'B', C: 'C'};
-    document.getElementById('tblMain').innerHTML = `<thead><tr><th>Bulan</th>${cols.map(c => `<th class="r">${nm[c]}</th>`).join('')}</tr></thead><tbody>` +
+    document.getElementById('tblMain').innerHTML = (SIM ? `<caption style="text-align:left;padding:6px 0;font-weight:600">${SIM.label}: tidak untuk dikutip</caption>` : '') + `<thead><tr><th>Bulan</th>${cols.map(c => `<th class="r">${nm[c]}</th>`).join('')}</tr></thead><tbody>` +
       [...hist].reverse().map(r => `<tr><td>${lbl(r.date)}</td>${cols.map(c => `<td class="r num">${fmt(num(r[c]))}</td>`).join('')}</tr>`).join('') + '</tbody>';
   }
 
@@ -365,7 +373,7 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
     yAxis: {type: 'category', data: KOMP.map(k => k.nama), ...AX, splitLine: {show: false}, axisLine: {show: false}, axisLabel: {color: C.ink, fontSize: 11, width: 200, overflow: 'truncate'}},
     series: [{type: 'bar', barWidth: 14, data: KOMP.map(k => ({value: k.kontribusi_bulan_ini, itemStyle: {color: PCOL[k.pilar], borderRadius: k.kontribusi_bulan_ini >= 0 ? [0, 4, 4, 0] : [4, 0, 0, 4]}})),
       label: {show: true, position: 'right', color: C.ink, fontSize: 11, formatter: p => (p.value > 0 ? '+' : '') + fmt(p.value, 2)},
-      markLine: {silent: true, symbol: 'none', label: {show: false}, lineStyle: {color: C.ink2, type: 'solid', width: 1}, data: [{xAxis: 0}]}}]});
+      markLine: {silent: true, symbol: 'none', label: {show: false}, lineStyle: {color: C.ink2, type: 'solid', width: 1}, data: [{xAxis: 0}]}}], ...WM({right: 12, bottom: 40}, 15)});
 
   /* ---------- Proyeksi ---------- */
   if (!P?.length || !hist.length) empty('chartProj', 'Proyeksi belum dihitung.');

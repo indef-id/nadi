@@ -490,6 +490,7 @@ const spark = s => { const v = s.slice(-12); const ada = v.filter(x => x != null
       const [a, an] = hitung('A'), [c, cn] = hitung('C'), [b, bn] = hitung('B');
       isi.push(`Dihitung ${new Date(lt.dibuat).toLocaleDateString('id-ID', {day: 'numeric', month: 'long', year: 'numeric'})}. ${esc(lt.catatan || '')}`);
       isi.push(`Komponen berisi data: Pilar A ${a} dari ${an}, Pilar B ${b} dari ${bn}, Pilar C ${c} dari ${cn}. Selama Pilar A dan C belum lengkap, angka ini hanya untuk uji internal.`);
+      if (lt.status_rilis) isi.unshift(`<b>${esc(lt.status_rilis.label)}, tidak untuk dikutip.</b> ${esc(lt.status_rilis.teks)}`);
     }
     if (isi.length) { $('noticeBody').innerHTML = `<ul>${isi.map(x => `<li>${x}</li>`).join('')}</ul>`; $('notice').hidden = false; }
   }

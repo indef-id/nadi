@@ -336,7 +336,7 @@ const get = async (u, kind) => { const r = await fetch(u); if (!r.ok) throw new 
     spec.komponen.forEach(c => { tot[c.pilar]++; if (tersedia[c.series]) per[c.pilar]++; });
     const pil = Object.entries(spec.pilar).map(([k, p]) => `Pilar ${k} ${per[k]}/${tot[k]}`).join(' · ');
     note.innerHTML = ind.length
-      ? `<b>Status komponen yang sudah tayang:</b> ${pil}. ${latest?.periode ? `IRED terbaru: ${latest.periode}. ` : ''}Pilar tanpa komponen belum dihitung dan bobotnya dibagi ulang ke pilar lain (lihat bagian 8).`
+      ? `<b>Status komponen yang sudah tayang:</b> ${pil}. ${latest?.periode ? `IRED terbaru: ${latest.periode}${latest.status_rilis ? ` (<b>${latest.status_rilis.label.toLowerCase()}, tidak untuk dikutip</b>)` : ''}. ` : ''}Pilar tanpa komponen belum dihitung dan bobotnya dibagi ulang ke pilar lain (lihat bagian 8).`
       : `<b>Data belum diterbitkan.</b> Angka IRED tayang setelah pull request pembaruan data disetujui analis. Metodologi di halaman ini berlaku untuk semua rilis.`;
   }
   if (!spec) return;

@@ -1,0 +1,254 @@
+{
+  "dibuat": "2026-12-21T03:05:55+00:00",
+  "periode": "2026-11",
+  "metode_utama": "transparan (Conference Board)",
+  "ired": 109.97,
+  "perubahan_bulanan": 1.81,
+  "kondisi_saat_ini": 108.1,
+  "ekspektasi": 112.76,
+  "pilar": {
+    "A": {
+      "nama": "Aktivitas Riil",
+      "nilai": 110.38
+    },
+    "B": {
+      "nama": "Daya Beli",
+      "nilai": 105.82
+    },
+    "C": {
+      "nama": "Ekspektasi",
+      "nilai": 112.76
+    }
+  },
+  "ired_dfm": null,
+  "komponen": [
+    {
+      "id": "ntl_national",
+      "nama": "Radiansi cahaya malam (NASA Black Marble VNP46A3), rata-rata nasional",
+      "pilar": "A",
+      "arah": 1,
+      "sumber": "NASA LAADS DAAC",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "no2_national_dw",
+      "nama": "Kolom troposferik NO2 Sentinel-5P, deweathered",
+      "pilar": "A",
+      "arah": 1,
+      "sumber": "ESA Copernicus via Google Earth Engine",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "penjualan_mobil",
+      "nama": "Penjualan mobil (wholesales)",
+      "pilar": "A",
+      "arah": 1,
+      "sumber": "Gaikindo",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "penjualan_motor",
+      "nama": "Penjualan sepeda motor domestik (distribusi AISI)",
+      "pilar": "A",
+      "arah": 1,
+      "sumber": "AISI (data Kemenperin, diolah AISI)",
+      "status": "ok",
+      "jalur": "aisi",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": 5.12
+    },
+    {
+      "id": "penjualan_semen",
+      "nama": "Penjualan semen domestik",
+      "pilar": "A",
+      "arah": 1,
+      "sumber": "Asosiasi Semen Indonesia",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "penjualan_listrik",
+      "nama": "Penjualan listrik PLN",
+      "pilar": "A",
+      "arah": 1,
+      "sumber": "PLN",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "inflasi_umum_yoy",
+      "nama": "Inflasi umum y-on-y (nasional)",
+      "pilar": "B",
+      "arah": -1,
+      "sumber": "BPS",
+      "status": "ok",
+      "jalur": "bps_chain",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": 0.12
+    },
+    {
+      "id": "inflasi_bergejolak_yoy",
+      "nama": "Inflasi komponen bergejolak y-on-y (nasional)",
+      "pilar": "B",
+      "arah": -1,
+      "sumber": "BPS",
+      "status": "ok",
+      "jalur": "bps_komponen",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": 0.08
+    },
+    {
+      "id": "ntp_nasional",
+      "nama": "Nilai Tukar Petani nasional",
+      "pilar": "B",
+      "arah": 1,
+      "sumber": "BPS",
+      "status": "ok",
+      "jalur": "bps_api",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": 0.18
+    },
+    {
+      "id": "upah_riil_buruh_tani",
+      "nama": "Upah riil buruh tani (Rp/hari)",
+      "pilar": "B",
+      "arah": 1,
+      "sumber": "BPS",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "upah_riil_buruh_bangunan",
+      "nama": "Upah riil buruh bangunan (Rp/hari)",
+      "pilar": "B",
+      "arah": 1,
+      "sumber": "BPS",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "ipr_penjualan_eceran",
+      "nama": "Indeks Riil Penjualan (Survei Penjualan Eceran BI)",
+      "pilar": "B",
+      "arah": 1,
+      "sumber": "Bank Indonesia",
+      "status": "ok",
+      "jalur": "bi_survey",
+      "data_terakhir": "2026-10-01",
+      "kontribusi_bulan_ini": 0.0
+    },
+    {
+      "id": "pindar_twp90",
+      "nama": "TWP90 pinjaman daring (nasional)",
+      "pilar": "B",
+      "arah": -1,
+      "sumber": "OJK (Statistik LPBBTI)",
+      "status": "ok",
+      "jalur": "ojk_lpbbti",
+      "data_terakhir": "2026-10-01",
+      "kontribusi_bulan_ini": 0.0
+    },
+    {
+      "id": "simpanan_kecil_lps",
+      "nama": "Simpanan nominal di bawah Rp100 juta",
+      "pilar": "B",
+      "arah": 1,
+      "sumber": "LPS",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "iek_bi",
+      "nama": "Indeks Ekspektasi Konsumen (Survei Konsumen BI)",
+      "pilar": "C",
+      "arah": 1,
+      "sumber": "Bank Indonesia",
+      "status": "ok",
+      "jalur": "bi_survey",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": -0.18
+    },
+    {
+      "id": "continuum_sentimen",
+      "nama": "Indeks sentimen ekonomi rumah tangga (Continuum)",
+      "pilar": "C",
+      "arah": 1,
+      "sumber": "Continuum INDEF",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "continuum_kekhawatiran",
+      "nama": "Pangsa percakapan kekhawatiran ekonomi (Continuum)",
+      "pilar": "C",
+      "arah": -1,
+      "sumber": "Continuum INDEF",
+      "status": "belum",
+      "jalur": null,
+      "data_terakhir": null,
+      "kontribusi_bulan_ini": null
+    },
+    {
+      "id": "gtrends_lowongan",
+      "nama": "Pencarian \"lowongan kerja\"",
+      "pilar": "C",
+      "arah": -1,
+      "sumber": "Google Trends",
+      "status": "ok",
+      "jalur": "gtrends",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": -0.19
+    },
+    {
+      "id": "gtrends_pinjol",
+      "nama": "Pencarian \"pinjaman online\"",
+      "pilar": "C",
+      "arah": -1,
+      "sumber": "Google Trends",
+      "status": "ok",
+      "jalur": "gtrends",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": -0.38
+    },
+    {
+      "id": "gtrends_gadai",
+      "nama": "Pencarian \"gadai\"",
+      "pilar": "C",
+      "arah": -1,
+      "sumber": "Google Trends",
+      "status": "ok",
+      "jalur": "gtrends",
+      "data_terakhir": "2026-11-01",
+      "kontribusi_bulan_ini": 0.82
+    }
+  ],
+  "peringatan": [
+    "Komponen MVP belum tersedia: upah_riil_buruh_tani, upah_riil_buruh_bangunan, ntl_national, no2_national_dw, continuum_sentimen, continuum_kekhawatiran, penjualan_mobil"
+  ],
+  "catatan": "Basis rata-rata 2019 = 100. Bobot pilar masih usulan (Concept Note IRED v0.1).",
+  "status_rilis": {
+    "label": "Simulasi",
+    "teks": "Angka IRED ini placeholder/simulasi untuk uji tampilan: komponen belum lengkap (sebagian Pilar A dan C belum ada datanya) dan bobot masih usulan. Tidak untuk dikutip."
+  }
+}
