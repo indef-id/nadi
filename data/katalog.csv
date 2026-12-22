@@ -142,7 +142,7 @@ dunia_gini,negara,9,134,2000,2025,2026-12-19,"World Bank WDI (SI.POV.GINI), Worl
 inflasi_mtm_nasional,negara,1,203,2010-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1, diambil 2026-12-19",16
 inflasi_mtm_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2262, diambil 2026-12-19",112
 ntn_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1713, diambil 2026-12-19",8
-ekspor_total,negara,1,57,2022-01,2026-09,2026-12-19,"BPS, WebAPI BPS var 2409, diambil 2026-12-19",5
+ekspor_total,negara,1,58,2022-01,2026-10,2026-12-22,"BPS, WebAPI BPS var 2409, diambil 2026-12-22",5
 tpt_nasional,negara,1,34,2010-02,2026-08,2026-12-19,"BPS, WebAPI BPS var 543, diambil 2026-12-19",3
 tpt_provinsi,provinsi,38,1170,2010-02,2026-08,2026-12-19,"BPS, WebAPI BPS var 543, diambil 2026-12-19",109
 kemiskinan_nasional,negara,1,28,2012-03,2026-03,2026-12-19,"BPS, WebAPI BPS var 192, diambil 2026-12-19",3
@@ -157,6 +157,12 @@ upah_buruh_konstruksi,negara,1,23,2015-02,2026-02,2026-12-21,"BPS, WebAPI BPS va
 upah_buruh_konstruksi_provinsi,provinsi,38,188,2024-02,2026-02,2026-12-21,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",25
 upah_buruh,negara,1,23,2015-02,2026-02,2026-12-21,"BPS, WebAPI BPS var 1521 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",3
 upah_buruh_provinsi,provinsi,38,189,2024-02,2026-02,2026-12-21,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",25
+pdrb_daerah_q_yoy,kabkota,514,7710,2023-01,2026-07,2026-12-22,"BPS, WebAPI BPS var 108 + 2267 + 2534 + 2775, disambung NADI; diolah NADI: y-on-y dari level harga konstan, diambil 2026-12-22",1561
+pdrb_daerah_q_yoy,negara,1,35,2018-01,2026-07,2026-12-22,"BPS, WebAPI BPS var 108 + 2267 + 2534 + 2775, disambung NADI; diolah NADI: y-on-y dari level harga konstan, diambil 2026-12-22",1561
+pdrb_daerah_q_yoy,provinsi,38,1210,2018-01,2026-07,2026-12-22,"BPS, WebAPI BPS var 108 + 2267 + 2534 + 2775, disambung NADI; diolah NADI: y-on-y dari level harga konstan, diambil 2026-12-22",1561
+konsumsi_rt_daerah_q_yoy,kabkota,514,7710,2023-01,2026-07,2026-12-22,"BPS, WebAPI BPS var 108 + 2537 + 2773, disambung NADI; diolah NADI: y-on-y dari level harga konstan, diambil 2026-12-22",1449
+konsumsi_rt_daerah_q_yoy,negara,1,15,2023-01,2026-07,2026-12-22,"BPS, WebAPI BPS var 108 + 2537 + 2773, disambung NADI; diolah NADI: y-on-y dari level harga konstan, diambil 2026-12-22",1449
+konsumsi_rt_daerah_q_yoy,provinsi,38,570,2023-01,2026-07,2026-12-22,"BPS, WebAPI BPS var 108 + 2537 + 2773, disambung NADI; diolah NADI: y-on-y dari level harga konstan, diambil 2026-12-22",1449
 pdrb_nasional_yoy,negara,1,14,2011,2025,2026-12-19,"BPS, WebAPI BPS var 291, diambil 2026-12-19",1
 pdrb_provinsi_yoy,provinsi,38,519,2011,2025,2026-12-19,"BPS, WebAPI BPS var 291, diambil 2026-12-19",42
 ibs_indeks_produksi,negara,1,201,2010-01,2026-09,2026-12-20,"BPS, WebAPI BPS var 88, diambil 2026-12-20",16
