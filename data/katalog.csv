@@ -163,8 +163,15 @@ dunia_gini,negara,9,134,2000,2025,2026-12-19,"World Bank WDI (SI.POV.GINI), Worl
 inflasi_mtm_nasional,negara,1,203,2010-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1, diambil 2026-12-19",16
 inflasi_mtm_provinsi,provinsi,38,1330,2024-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 2262, diambil 2026-12-19",112
 ntn_nasional,negara,1,95,2019-01,2026-11,2026-12-19,"BPS, WebAPI BPS var 1713, diambil 2026-12-19",8
+ekspor_nonmigas_daerah,negara,1,58,2022-01,2026-10,2026-12-22,"BPS, WebAPI BPS var 2346, disambung NADI, diambil 2026-12-22",222
+ekspor_nonmigas_daerah,provinsi,38,2074,2022-01,2026-10,2026-12-22,"BPS, WebAPI BPS var 2346, disambung NADI, diambil 2026-12-22",222
+ekspor_nonmigas_daerah_yoy,negara,1,46,2023-01,2026-10,2026-12-22,"BPS, WebAPI BPS var 2346, disambung NADI; diolah NADI: y-on-y dari nilai US$, diambil 2026-12-22",225
+ekspor_nonmigas_daerah_yoy,provinsi,37,1613,2023-01,2026-10,2026-12-22,"BPS, WebAPI BPS var 2346, disambung NADI; diolah NADI: y-on-y dari nilai US$, diambil 2026-12-22",225
 ekspor_total,negara,1,58,2022-01,2026-10,2026-12-22,"BPS, WebAPI BPS var 2409, diambil 2026-12-22",5
 tpt_nasional,negara,1,34,2010-02,2026-08,2026-12-19,"BPS, WebAPI BPS var 543, diambil 2026-12-19",3
+tpt_kabkota,kabkota,514,4625,2017,2025,2026-12-22,"BPS, WebAPI BPS var 2824 (Sakernas Agustus), disambung NADI, diambil 2026-12-22",575
+tpt_kabkota,negara,1,9,2017,2025,2026-12-22,"BPS, WebAPI BPS var 2824 (Sakernas Agustus), disambung NADI, diambil 2026-12-22",575
+tpt_kabkota,provinsi,38,314,2017,2025,2026-12-22,"BPS, WebAPI BPS var 2824 (Sakernas Agustus), disambung NADI, diambil 2026-12-22",575
 tpt_provinsi,provinsi,38,1170,2010-02,2026-08,2026-12-19,"BPS, WebAPI BPS var 543, diambil 2026-12-19",109
 kemiskinan_nasional,negara,1,28,2012-03,2026-03,2026-12-19,"BPS, WebAPI BPS var 192, diambil 2026-12-19",3
 kemiskinan_provinsi,provinsi,38,966,2012-03,2026-03,2026-12-19,"BPS, WebAPI BPS var 192, diambil 2026-12-19",90
