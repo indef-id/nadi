@@ -1,0 +1,183 @@
+kode_wilayah,nama_wilayah,level,tahun,bulan,nilai,sumber,catatan
+11,Aceh,provinsi,2024,2,2164137.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+11,Aceh,provinsi,2024,8,2319438.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+11,Aceh,provinsi,2025,2,2228373.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+11,Aceh,provinsi,2025,8,2485852.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+11,Aceh,provinsi,2026,2,2375398.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+12,Sumatera Utara,provinsi,2024,2,2206020.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+12,Sumatera Utara,provinsi,2024,8,2656325.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+12,Sumatera Utara,provinsi,2025,2,1950963.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+12,Sumatera Utara,provinsi,2025,8,2461841.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+12,Sumatera Utara,provinsi,2026,2,1920043.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+13,Sumatera Barat,provinsi,2024,2,2153860.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+13,Sumatera Barat,provinsi,2024,8,2298252.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+13,Sumatera Barat,provinsi,2025,2,2119389.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+13,Sumatera Barat,provinsi,2025,8,2233507.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+13,Sumatera Barat,provinsi,2026,2,2500342.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+14,Riau,provinsi,2024,2,2837189.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+14,Riau,provinsi,2024,8,2861162.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+14,Riau,provinsi,2025,2,2597909.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+14,Riau,provinsi,2025,8,2913134.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+14,Riau,provinsi,2026,2,2997091.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+15,Jambi,provinsi,2024,2,2445382.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+15,Jambi,provinsi,2024,8,2350651.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+15,Jambi,provinsi,2025,2,2124354.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+15,Jambi,provinsi,2025,8,2374063.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+15,Jambi,provinsi,2026,2,2619334.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+16,Sumatera Selatan,provinsi,2024,2,1956161.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+16,Sumatera Selatan,provinsi,2024,8,2134589.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+16,Sumatera Selatan,provinsi,2025,2,2036244.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+16,Sumatera Selatan,provinsi,2025,8,2340552.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+16,Sumatera Selatan,provinsi,2026,2,2396373.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+17,Bengkulu,provinsi,2024,2,1500024.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+17,Bengkulu,provinsi,2024,8,2043886.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+17,Bengkulu,provinsi,2025,2,2135850.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+17,Bengkulu,provinsi,2025,8,2285360.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+17,Bengkulu,provinsi,2026,2,2122335.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+18,Lampung,provinsi,2024,2,1975005.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+18,Lampung,provinsi,2024,8,2294471.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+18,Lampung,provinsi,2025,2,1876072.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+18,Lampung,provinsi,2025,8,2120609.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+18,Lampung,provinsi,2026,2,2093259.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2024,2,2686600.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2024,8,2782093.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2025,2,3026590.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+19,Kepulauan Bangka Belitung,provinsi,2025,8,2930892.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+19,Kepulauan Bangka Belitung,provinsi,2026,2,2947782.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+21,Kepulauan Riau,provinsi,2024,2,2650782.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+21,Kepulauan Riau,provinsi,2024,8,3147608.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+21,Kepulauan Riau,provinsi,2025,2,3232740.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+21,Kepulauan Riau,provinsi,2025,8,2827558.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+21,Kepulauan Riau,provinsi,2026,2,2936019.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+31,DKI Jakarta,provinsi,2024,2,3767687.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+31,DKI Jakarta,provinsi,2024,8,2657476.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+31,DKI Jakarta,provinsi,2025,8,3176242.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+32,Jawa Barat,provinsi,2024,2,1728001.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+32,Jawa Barat,provinsi,2024,8,2500762.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+32,Jawa Barat,provinsi,2025,2,1682564.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+32,Jawa Barat,provinsi,2025,8,2311490.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+32,Jawa Barat,provinsi,2026,2,1844073.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+33,Jawa Tengah,provinsi,2024,2,1761419.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+33,Jawa Tengah,provinsi,2024,8,1960594.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+33,Jawa Tengah,provinsi,2025,2,2382574.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+33,Jawa Tengah,provinsi,2025,8,2499739.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+33,Jawa Tengah,provinsi,2026,2,2191151.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2024,2,1805975.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2024,8,2649610.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+34,Daerah Istimewa Yogyakarta,provinsi,2025,2,1629083.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+34,Daerah Istimewa Yogyakarta,provinsi,2025,8,1990087.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+35,Jawa Timur,provinsi,2024,2,1558025.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+35,Jawa Timur,provinsi,2024,8,1812340.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+35,Jawa Timur,provinsi,2025,2,1649242.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+35,Jawa Timur,provinsi,2025,8,2323209.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+35,Jawa Timur,provinsi,2026,2,2079889.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+36,Banten,provinsi,2024,2,4028645.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+36,Banten,provinsi,2024,8,2805897.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+36,Banten,provinsi,2025,2,3278752.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+36,Banten,provinsi,2025,8,2310248.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+36,Banten,provinsi,2026,2,1948615.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+51,Bali,provinsi,2024,2,2943612.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+51,Bali,provinsi,2024,8,2299319.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+51,Bali,provinsi,2025,2,1474012.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+51,Bali,provinsi,2025,8,2306945.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+51,Bali,provinsi,2026,2,1446973.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+52,Nusa Tenggara Barat,provinsi,2024,2,1405728.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+52,Nusa Tenggara Barat,provinsi,2024,8,1731894.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+52,Nusa Tenggara Barat,provinsi,2025,2,1374466.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+52,Nusa Tenggara Barat,provinsi,2025,8,2535105.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+52,Nusa Tenggara Barat,provinsi,2026,2,1252058.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+53,Nusa Tenggara Timur,provinsi,2024,2,931591.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+53,Nusa Tenggara Timur,provinsi,2024,8,1421476.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+53,Nusa Tenggara Timur,provinsi,2025,2,1496487.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+53,Nusa Tenggara Timur,provinsi,2025,8,2223012.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+61,Kalimantan Barat,provinsi,2024,2,2692958.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+61,Kalimantan Barat,provinsi,2024,8,2674816.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+61,Kalimantan Barat,provinsi,2025,8,2873379.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+61,Kalimantan Barat,provinsi,2026,2,2829092.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+62,Kalimantan Tengah,provinsi,2024,2,3277175.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+62,Kalimantan Tengah,provinsi,2024,8,3489689.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+62,Kalimantan Tengah,provinsi,2025,2,3258777.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+62,Kalimantan Tengah,provinsi,2025,8,3251951.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+62,Kalimantan Tengah,provinsi,2026,2,3574177.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+63,Kalimantan Selatan,provinsi,2024,2,2731995.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+63,Kalimantan Selatan,provinsi,2024,8,2803128.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+63,Kalimantan Selatan,provinsi,2025,2,3035775.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+63,Kalimantan Selatan,provinsi,2025,8,2937079.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+63,Kalimantan Selatan,provinsi,2026,2,2624925.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+64,Kalimantan Timur,provinsi,2024,2,3491041.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+64,Kalimantan Timur,provinsi,2024,8,3577014.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+64,Kalimantan Timur,provinsi,2025,2,3887382.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+64,Kalimantan Timur,provinsi,2025,8,4437670.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+64,Kalimantan Timur,provinsi,2026,2,3597477.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+65,Kalimantan Utara,provinsi,2024,2,2605375.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+65,Kalimantan Utara,provinsi,2024,8,2647772.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+65,Kalimantan Utara,provinsi,2025,2,4553107.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+65,Kalimantan Utara,provinsi,2025,8,2987674.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+65,Kalimantan Utara,provinsi,2026,2,3291157.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+71,Sulawesi Utara,provinsi,2024,2,2255773.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+71,Sulawesi Utara,provinsi,2024,8,2735982.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+71,Sulawesi Utara,provinsi,2025,2,2305697.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+71,Sulawesi Utara,provinsi,2025,8,2707401.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+71,Sulawesi Utara,provinsi,2026,2,2269881.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+72,Sulawesi Tengah,provinsi,2024,2,1666856.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+72,Sulawesi Tengah,provinsi,2024,8,2033858.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+72,Sulawesi Tengah,provinsi,2025,2,2143868.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+72,Sulawesi Tengah,provinsi,2025,8,2326855.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+72,Sulawesi Tengah,provinsi,2026,2,1877566.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+73,Sulawesi Selatan,provinsi,2024,2,1860996.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+73,Sulawesi Selatan,provinsi,2024,8,2015269.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+73,Sulawesi Selatan,provinsi,2025,2,1919696.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+73,Sulawesi Selatan,provinsi,2025,8,2287084.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+73,Sulawesi Selatan,provinsi,2026,2,2017729.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+74,Sulawesi Tenggara,provinsi,2024,2,2763105.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+74,Sulawesi Tenggara,provinsi,2024,8,2157503.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+74,Sulawesi Tenggara,provinsi,2025,2,2613808.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+74,Sulawesi Tenggara,provinsi,2025,8,2811095.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+74,Sulawesi Tenggara,provinsi,2026,2,2817846.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+75,Gorontalo,provinsi,2024,2,2293062.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+75,Gorontalo,provinsi,2024,8,1755019.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+75,Gorontalo,provinsi,2025,2,1815333.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+75,Gorontalo,provinsi,2025,8,2895969.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+75,Gorontalo,provinsi,2026,2,1718128.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+76,Sulawesi Barat,provinsi,2024,2,2125238.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+76,Sulawesi Barat,provinsi,2024,8,2359210.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+76,Sulawesi Barat,provinsi,2025,2,1357972.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+76,Sulawesi Barat,provinsi,2025,8,2499572.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+76,Sulawesi Barat,provinsi,2026,2,1498041.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+81,Maluku,provinsi,2024,2,2845206.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+81,Maluku,provinsi,2024,8,2284995.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+81,Maluku,provinsi,2025,2,2209253.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+81,Maluku,provinsi,2025,8,2287230.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+81,Maluku,provinsi,2026,2,1688432.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+82,Maluku Utara,provinsi,2024,2,1643592.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+82,Maluku Utara,provinsi,2024,8,2593045.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+82,Maluku Utara,provinsi,2025,2,2077638.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+82,Maluku Utara,provinsi,2025,8,2469241.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+91,Papua Barat,provinsi,2024,2,2824877.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+91,Papua Barat,provinsi,2024,8,2600439.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+91,Papua Barat,provinsi,2025,2,2241272.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+91,Papua Barat,provinsi,2025,8,3085260.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+91,Papua Barat,provinsi,2026,2,3000544.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+92,Papua Barat Daya,provinsi,2024,2,3116930.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+92,Papua Barat Daya,provinsi,2024,8,3572830.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+92,Papua Barat Daya,provinsi,2025,2,2633855.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+92,Papua Barat Daya,provinsi,2025,8,3438178.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+92,Papua Barat Daya,provinsi,2026,2,3066855.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+94,Papua,provinsi,2024,2,4021077.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+94,Papua,provinsi,2024,8,3797000.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+94,Papua,provinsi,2025,2,3194849.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+94,Papua,provinsi,2025,8,3702570.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+94,Papua,provinsi,2026,2,2849434.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+95,Papua Selatan,provinsi,2024,2,3487912.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+95,Papua Selatan,provinsi,2024,8,4034624.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+95,Papua Selatan,provinsi,2025,2,4332132.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+95,Papua Selatan,provinsi,2025,8,4685930.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+95,Papua Selatan,provinsi,2026,2,2957886.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+96,Papua Tengah,provinsi,2024,2,3503793.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+96,Papua Tengah,provinsi,2024,8,3633874.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+96,Papua Tengah,provinsi,2025,2,3796940.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+96,Papua Tengah,provinsi,2025,8,2902392.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+97,Papua Pegunungan,provinsi,2024,8,2641349.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+97,Papua Pegunungan,provinsi,2025,2,1004088.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
+97,Papua Pegunungan,provinsi,2025,8,1769571.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester II
+97,Papua Pegunungan,provinsi,2026,2,1804000.0,"BPS, WebAPI BPS var 2475 + 2819 (Sakernas), disambung NADI, diambil 2026-12-21",Semester I
