@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-title-en="Explore Data – NADI | INDEF">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jelajah Data – NADI | INDEF</title>
 <meta name="robots" content="noindex">
+<script src="i18n.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
@@ -96,33 +97,33 @@ td.r,th.r{text-align:right}
     <div class="top">
       <a class="brand" href="./"><div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.6" fill="#FFFF00" stroke="#0B3B8C" stroke-width="1"/></svg></div>
         <div><div class="t1">NADI</div><div class="t2">Center of Macroeconomics and Finance · INDEF</div></div></a>
-      <nav class="main" aria-label="Navigasi utama"><a href="./">Ringkasan IRED</a><a href="jelajah.html" aria-current="page">Jelajah Data</a><a href="sumber.html">Sumber Data</a><a href="metodologi.html">Metodologi</a></nav>
+      <nav class="main" data-nav aria-label="Navigasi utama" data-en-aria-label="Main navigation"><a href="./" data-en="IRED Summary">Ringkasan IRED</a><a href="jelajah.html" aria-current="page" data-en="Explore Data">Jelajah Data</a><a href="sumber.html" data-en="Data Sources">Sumber Data</a><a href="metodologi.html" data-en="Methodology">Metodologi</a></nav>
     </div>
-    <div class="headline"><h1>Jelajah Data</h1><p>Telusuri indikator penyusun dan pendukung IRED: deret waktu nasional, sebaran antarprovinsi dan kab/kota, serta posisi Indonesia di antara negara pembanding.</p></div>
+    <div class="headline"><h1 data-en="Explore Data">Jelajah Data</h1><p data-en="Browse the indicators that make up and support IRED: national time series, the spread across provinces and regencies/cities, and Indonesia's position among peer countries.">Telusuri indikator penyusun dan pendukung IRED: deret waktu nasional, sebaran antarprovinsi dan kab/kota, serta posisi Indonesia di antara negara pembanding.</p></div>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="tabs" role="tablist" aria-label="Tampilan">
-    <button role="tab" data-tab="nasional" aria-selected="true"><span class="ic">📈</span>Nasional</button>
+  <div class="tabs" role="tablist" aria-label="Tampilan" data-en-aria-label="Views">
+    <button role="tab" data-tab="nasional" aria-selected="true"><span class="ic">📈</span><span data-en="National">Nasional</span></button>
     <button role="tab" data-tab="regional" aria-selected="false"><span class="ic">🗺️</span>Regional</button>
-    <button role="tab" data-tab="dunia" aria-selected="false"><span class="ic">🌏</span>Indonesia &amp; Dunia</button>
-    <button role="tab" data-tab="unduh" aria-selected="false"><span class="ic">⬇️</span>Unduh data</button>
+    <button role="tab" data-tab="dunia" aria-selected="false"><span class="ic">🌏</span><span data-en="Indonesia &amp; the World">Indonesia &amp; Dunia</span></button>
+    <button role="tab" data-tab="unduh" aria-selected="false"><span class="ic">⬇️</span><span data-en="Download data">Unduh data</span></button>
   </div>
-  <div class="mock" role="status" id="banner">Data per indikator, tarikan <span id="snap">–</span>. Angka baru tayang lewat pull request yang disetujui analis.</div>
+  <div class="mock" role="status" id="banner"><span data-l="id">Data per indikator, tarikan </span><span data-l="en">Data by indicator, retrieved </span><span id="snap">–</span><span data-l="id">. Angka baru tayang lewat pull request yang disetujui analis.</span><span data-l="en">. New figures are published through a pull request approved by an analyst. Row-level source descriptions and notes are kept in Indonesian, as compiled from the publishers.</span></div>
 
   <!-- ============ NASIONAL ============ -->
   <section id="tab-nasional" class="layout" role="tabpanel">
-    <aside class="side" id="sideNas" aria-label="Pilih indikator nasional"></aside>
+    <aside class="side" id="sideNas" aria-label="Pilih indikator nasional" data-en-aria-label="Choose a national indicator"></aside>
     <div class="stack">
       <div class="card stack">
         <div class="ttl"><div><div class="muted" id="nKel"></div><h2 id="nTitle">–</h2><div class="muted" id="nMeta"></div></div>
-          <div class="seg" id="nRange" role="group" aria-label="Rentang"><button data-y="5" aria-pressed="false">5 th</button><button data-y="10" aria-pressed="false">10 th</button><button data-y="0" aria-pressed="true">Semua</button></div></div>
+          <div class="seg" id="nRange" role="group" aria-label="Rentang" data-en-aria-label="Range"><button data-y="5" aria-pressed="false" data-en="5 yr">5 th</button><button data-y="10" aria-pressed="false" data-en="10 yr">10 th</button><button data-y="0" aria-pressed="true" data-en="All">Semua</button></div></div>
         <div class="kpis" id="nKpis"></div>
-        <div id="nChart" class="chart" role="img" aria-label="Grafik deret waktu indikator nasional"></div>
-        <div class="ctrl"><label>Bandingkan dengan <select id="nCmp"><option value="">(tidak ada)</option></select></label><span class="muted">Grafik kedua ditampilkan terpisah dengan sumbu sendiri; garis waktu disinkronkan.</span></div>
+        <div id="nChart" class="chart" role="img" aria-label="Grafik deret waktu indikator nasional" data-en-aria-label="Time series chart of the national indicator"></div>
+        <div class="ctrl"><label><span data-en="Compare with">Bandingkan dengan</span> <select id="nCmp"><option value="">(tidak ada)</option></select></label><span class="muted" data-en="The second chart is shown separately with its own axis; the time axes are synchronised.">Grafik kedua ditampilkan terpisah dengan sumbu sendiri; garis waktu disinkronkan.</span></div>
         <div id="nChart2" class="chart" style="height:240px" hidden></div>
-        <details class="tv"><summary>Lihat sebagai tabel</summary><div class="tvwrap"><table id="nTable"></table></div></details>
+        <details class="tv"><summary data-en="View as table">Lihat sebagai tabel</summary><div class="tvwrap"><table id="nTable"></table></div></details>
         <div class="src" id="nSrc"></div>
       </div>
     </div>
@@ -130,22 +131,22 @@ td.r,th.r{text-align:right}
 
   <!-- ============ REGIONAL ============ -->
   <section id="tab-regional" class="layout" role="tabpanel" hidden>
-    <aside class="side" id="sideReg" aria-label="Pilih indikator regional"></aside>
+    <aside class="side" id="sideReg" aria-label="Pilih indikator regional" data-en-aria-label="Choose a regional indicator"></aside>
     <div class="stack">
       <div class="card stack">
         <div class="ttl"><div><div class="muted" id="rKel"></div><h2 id="rTitle">–</h2><div class="muted" id="rMeta"></div></div>
-          <div class="ctrl"><div class="seg" id="rLevel" role="group" aria-label="Level wilayah"><button data-l="provinsi" aria-pressed="true">Provinsi</button><button data-l="kabkota" aria-pressed="false">Kab/kota</button></div>
-            <label>Periode <select id="rPer"></select></label></div></div>
+          <div class="ctrl"><div class="seg" id="rLevel" role="group" aria-label="Level wilayah" data-en-aria-label="Region level"><button data-l="provinsi" aria-pressed="true" data-en="Province">Provinsi</button><button data-l="kabkota" aria-pressed="false" data-en="Regency/city">Kab/kota</button></div>
+            <label><span data-en="Period">Periode</span> <select id="rPer"></select></label></div></div>
         <div class="two">
-          <div><div id="rMap" class="chart" role="img" aria-label="Peta sebaran indikator"></div><div class="muted" id="rMapNote"></div></div>
-          <div><div class="muted" style="font-weight:600;color:var(--ink)" id="rRankTitle">Peringkat</div><div style="max-height:420px;overflow-y:auto;border-top:1px solid var(--hair)"><div id="rRank" class="chart" style="height:420px"></div></div></div>
+          <div><div id="rMap" class="chart" role="img" aria-label="Peta sebaran indikator" data-en-aria-label="Map of the indicator across regions"></div><div class="muted" id="rMapNote"></div></div>
+          <div><div class="muted" style="font-weight:600;color:var(--ink)" id="rRankTitle"><span data-l="id">Peringkat</span><span data-l="en">Ranking</span></div><div style="max-height:420px;overflow-y:auto;border-top:1px solid var(--hair)"><div id="rRank" class="chart" style="height:420px"></div></div></div>
         </div>
       </div>
       <div class="card stack">
-        <div class="ttl"><div><h2 style="font-size:17px" id="rTsTitle">Klik daerah di peta atau peringkat</h2><div class="muted">Perkembangan daerah terpilih dibandingkan angka nasional</div></div>
-          <div class="legend"><span><i style="background:var(--s-ired)"></i><b id="rTsName">Daerah</b></span><span><i style="background:var(--muted-line)"></i>Indonesia</span></div></div>
+        <div class="ttl"><div><h2 style="font-size:17px" id="rTsTitle"><span data-l="id">Klik daerah di peta atau peringkat</span><span data-l="en">Click a region on the map or in the ranking</span></h2><div class="muted" data-en="The selected region compared with the national figure">Perkembangan daerah terpilih dibandingkan angka nasional</div></div>
+          <div class="legend"><span><i style="background:var(--s-ired)"></i><b id="rTsName"><span data-l="id">Daerah</span><span data-l="en">Region</span></b></span><span><i style="background:var(--muted-line)"></i>Indonesia</span></div></div>
         <div id="rTs" class="chart" style="height:280px"></div>
-        <details class="tv"><summary>Lihat data periode ini sebagai tabel</summary><div class="tvwrap"><table id="rTable"></table></div></details>
+        <details class="tv"><summary data-en="View this period's data as a table">Lihat data periode ini sebagai tabel</summary><div class="tvwrap"><table id="rTable"></table></div></details>
         <div class="src" id="rSrc"></div>
       </div>
     </div>
@@ -153,7 +154,7 @@ td.r,th.r{text-align:right}
 
   <!-- ============ DUNIA ============ -->
   <section id="tab-dunia" class="layout" role="tabpanel" hidden>
-    <aside class="side" id="sideDun" aria-label="Pilih indikator antarnegara"></aside>
+    <aside class="side" id="sideDun" aria-label="Pilih indikator antarnegara" data-en-aria-label="Choose a cross-country indicator"></aside>
     <div class="stack">
       <div class="card stack">
         <div class="ttl"><div><div class="muted" id="dKel"></div><h2 id="dTitle">–</h2><div class="muted" id="dMeta"></div></div><span id="dBadge"></span></div>
@@ -161,20 +162,20 @@ td.r,th.r{text-align:right}
         <div class="src" id="dSrc"></div>
       </div>
       <div class="card stack">
-        <div class="ttl"><div><h2 style="font-size:17px">Harga komoditas dunia dan Nilai Tukar Petani</h2><div class="muted">Harga sawit dan karet dunia (World Bank) dibandingkan NTP provinsi sentra dan NTP Indonesia, semua diindeks rata-rata 2019 = 100 supaya satu sumbu</div></div></div>
+        <div class="ttl"><div><h2 style="font-size:17px" data-en="World commodity prices and farmers' terms of trade">Harga komoditas dunia dan Nilai Tukar Petani</h2><div class="muted" data-en="World palm oil and rubber prices (World Bank) compared with the farmers' terms of trade (NTP) of producing provinces and of Indonesia, all indexed to the 2019 average = 100 to share one axis">Harga sawit dan karet dunia (World Bank) dibandingkan NTP provinsi sentra dan NTP Indonesia, semua diindeks rata-rata 2019 = 100 supaya satu sumbu</div></div></div>
         <div id="dKom"></div>
       </div>
       <div class="card pangea"><div><div class="muted" style="font-weight:600;color:var(--navy)">PANGEA · Center of Food, Energy and Sustainable Development, INDEF</div>
-        <h2 style="font-size:17px;margin-top:2px">Harga pangan dan energi lengkap ada di PANGEA</h2>
-        <div class="muted" style="font-size:13px;margin-top:4px">NADI hanya memuat harga komoditas yang menjelaskan daya beli: sawit, karet, Brent dan beras. Harga dunia lainnya (gandum, jagung, kedelai, gula, batu bara, LNG, gas, pupuk, nikel, tembaga), FAO Food Price Index, serta harga beras dan gabah dalam negeri ada di dashboard PANGEA, dari sumber yang sama.</div></div>
-        <a class="btn-pangea" href="https://rabdulah85.github.io/pangea-dashboard/#harga-dunia" target="_blank" rel="noopener">Buka PANGEA →</a></div>
+        <h2 style="font-size:17px;margin-top:2px" data-en="Full food and energy prices are in PANGEA">Harga pangan dan energi lengkap ada di PANGEA</h2>
+        <div class="muted" style="font-size:13px;margin-top:4px" data-en="NADI only carries commodity prices that explain purchasing power: palm oil, rubber, Brent and rice. Other world prices (wheat, maize, soybeans, sugar, coal, LNG, gas, fertiliser, nickel, copper), the FAO Food Price Index, and domestic rice and paddy prices are in the PANGEA dashboard, from the same sources.">NADI hanya memuat harga komoditas yang menjelaskan daya beli: sawit, karet, Brent dan beras. Harga dunia lainnya (gandum, jagung, kedelai, gula, batu bara, LNG, gas, pupuk, nikel, tembaga), FAO Food Price Index, serta harga beras dan gabah dalam negeri ada di dashboard PANGEA, dari sumber yang sama.</div></div>
+        <a class="btn-pangea" href="https://rabdulah85.github.io/pangea-dashboard/#harga-dunia" target="_blank" rel="noopener" data-en="Open PANGEA →">Buka PANGEA →</a></div>
     </div>
   </section>
 
   <!-- ============ UNDUH ============ -->
   <section id="tab-unduh" role="tabpanel" hidden style="margin-top:16px">
     <div class="card stack">
-      <div class="ttl"><div><h2>Unduh data per indikator</h2><div class="muted">Satu file CSV per indikator, format panjang sama dengan PANGEA: <code>kode_wilayah, nama_wilayah, level, tahun, bulan, nilai, sumber, catatan</code></div></div>
+      <div class="ttl"><div><h2 data-en="Download data by indicator">Unduh data per indikator</h2><div class="muted"><span data-l="id">Satu file CSV per indikator, format panjang sama dengan PANGEA:</span><span data-l="en">One CSV file per indicator, in the same long format as PANGEA:</span> <code>kode_wilayah, nama_wilayah, level, tahun, bulan, nilai, sumber, catatan</code></div></div>
         <div class="ctrl"><a href="data/indikator.csv" download>indikator.csv</a> · <a href="data/katalog.csv" download>katalog.csv</a> · <a href="data/wilayah/provinsi.csv" download>provinsi.csv</a> · <a href="data/wilayah/kabkota.csv" download>kabkota.csv</a></div></div>
       <div style="overflow-x:auto"><table id="uTable"></table></div>
     </div>
@@ -182,8 +183,8 @@ td.r,th.r{text-align:right}
 </main>
 
 <footer style="margin-top:30px;background:var(--navy-900);color:#CFDBF2;font-size:12.5px"><div class="wrap" style="padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px">
-  <div><b style="color:#fff">NADI</b> · Center of Macroeconomics and Finance, INDEF. Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi. Batas wilayah: Indonesia514 (Mendez, Abdulah, Arvianto &amp; Leiva, 2026; MIT).</div>
-  <div><a href="./" style="color:#fff">Ringkasan IRED</a> · <a href="metodologi.html" style="color:#fff">Metodologi</a></div></div></footer>
+  <div><b style="color:#fff">NADI</b> · Center of Macroeconomics and Finance, INDEF. <span data-l="id">Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi. Batas wilayah:</span><span data-l="en">Data processed by NADI–INDEF from their respective sources (listed with each indicator); rights to the data remain with the original publishers, and source data may be revised. Boundaries:</span> Indonesia514 (Mendez, Abdulah, Arvianto &amp; Leiva, 2026; MIT).</div>
+  <div><a href="./" style="color:#fff" data-en="IRED Summary">Ringkasan IRED</a> · <a href="metodologi.html" style="color:#fff" data-en="Methodology">Metodologi</a></div></div></footer>
 
 <script>
 const DATA = 'data/';
@@ -194,14 +195,16 @@ const csvLink = kode => UNDUH ? ` <a href="${DATA}nilai/${kode}.csv" download>Un
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const C = {ired: css('--s-ired'), ink: css('--ink'), ink2: css('--ink-2'), grid: css('--grid'), axis: css('--axis'), navy: css('--navy'), muted: css('--muted-line')};
 const RAMP = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e'];
-const BULAN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
-const TW = {1: 'Tw I', 4: 'Tw II', 7: 'Tw III', 10: 'Tw IV'};
+// BULAN dari i18n.js (nama bulan sesuai bahasa)
+const TW = EN ? {1: 'Q1', 4: 'Q2', 7: 'Q3', 10: 'Q4'} : {1: 'Tw I', 4: 'Tw II', 7: 'Tw III', 10: 'Tw IV'};
 const AX = {axisLine: {lineStyle: {color: C.axis}}, axisTick: {show: false}, axisLabel: {color: C.ink2, fontSize: 11}, splitLine: {lineStyle: {color: C.grid}}};
 const TT = {backgroundColor: '#fff', borderColor: '#E3E7EE', textStyle: {color: C.ink, fontSize: 12}, extraCssText: 'box-shadow:0 6px 20px rgba(16,32,60,.14);border-radius:10px;'};
 // Padanan nasional untuk indikator regional (garis pembanding dan garis rata-rata di peringkat)
 // sumber utama: kolom `padanan` di indikator.csv (config/sources.yaml); peta ini cadangan untuk data lama
 const PADANAN = {ntp_provinsi: 'ntp_nasional', inflasi_provinsi: 'inflasi_umum_yoy', inflasi_kabkota: 'inflasi_umum_yoy'};
 const pad = k => meta(k)?.padanan || PADANAN[k];
+// baris sumber di bawah grafik: teks sumber per baris data tetap berbahasa Indonesia (dari penerbit), catatan indikator mengikuti bahasa
+const srcLine = (sumber, m) => `${T('Sumber', 'Source')}: ${EN ? String(sumber).replace(/, diambil (\d{4}-\d{2}-\d{2})/g, ', retrieved $1') : sumber}. ${m.catatan ? T('Catatan', 'Note') + ': ' + tr(m, 'catatan') + '. ' : ''}`;
 
 /* ---------- utilitas ---------- */
 function parseCSV(t) {
@@ -216,7 +219,7 @@ function parseCSV(t) {
   return r.map(x => Object.fromEntries(h.map((k, i) => [k, x[i] ?? ''])));
 }
 const getCSV = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u); return parseCSV(await r.text()); };
-const fmt = (v, d = 2) => v == null || v === '' || isNaN(v) ? '–' : Number(v).toLocaleString('id-ID', {minimumFractionDigits: d, maximumFractionDigits: d});
+const fmt = (v, d = 2) => v == null || v === '' || isNaN(v) ? '–' : Number(v).toLocaleString(LOC, {minimumFractionDigits: d, maximumFractionDigits: d});
 const perKey = r => r.bulan ? `${r.tahun}-${String(r.bulan).padStart(2, '0')}` : `${r.tahun}`;
 const perLbl = (k, freq) => { const [y, m] = k.split('-'); if (!m) return y; return freq === 'triwulanan' ? `${TW[+m]} ${y}` : `${BULAN[+m - 1]} ${y}`; };
 const ECH = {};
@@ -241,10 +244,10 @@ const dec = kode => +(meta(kode)?.desimal ?? 2);
 function sidebar(el, filter, avail, onPick, current) {
   const groups = {};
   IND.filter(filter).forEach(i => (groups[i.kelompok] ??= []).push(i));
-  el.innerHTML = Object.entries(groups).map(([g, list]) => `<h3>${g}</h3>` + list.map(i => {
+  el.innerHTML = Object.entries(groups).map(([g, list]) => `<h3>${tr(list[0], 'kelompok')}</h3>` + list.map(i => {
     const ok = avail(i.kode), lv = levelsOf(i.kode).filter(l => l !== 'negara');
-    return `<button class="ind" data-k="${i.kode}" aria-pressed="${i.kode === current}" ${ok ? '' : 'disabled title="Belum tersedia: ' + (i.catatan || 'sumber belum siap').replace(/"/g, '') + '"'}>
-      <span>${i.nama}</span>${ok ? (lv.length ? `<span class="tag lv">${lv.map(l => l === 'kabkota' ? 'kab/kota' : 'prov').join(' · ')}</span>` : '') : '<span class="tag">belum</span>'}</button>`;
+    return `<button class="ind" data-k="${i.kode}" aria-pressed="${i.kode === current}" ${ok ? '' : 'disabled title="' + T('Belum tersedia: ', 'Not yet available: ') + (tr(i, 'catatan') || T('sumber belum siap', 'source not ready')).replace(/"/g, '') + '"'}>
+      <span>${tr(i, 'nama')}</span>${ok ? (lv.length ? `<span class="tag lv">${lv.map(l => l === 'kabkota' ? T('kab/kota', 'regency/city') : 'prov').join(' · ')}</span>` : '') : `<span class="tag">${T('belum', 'not yet')}</span>`}</button>`;
   }).join('')).join('');
   el.querySelectorAll('.ind:not([disabled])').forEach(b => b.onclick = () => {
     el.querySelectorAll('.ind').forEach(x => x.setAttribute('aria-pressed', x === b)); onPick(b.dataset.k); });
@@ -255,54 +258,54 @@ const NAS = {kode: null, years: 0, cmp: ''};
 async function natSeries(kode) { return (await nilai(kode)).filter(r => r.kode_wilayah === 'IDN').sort((a, b) => a.key.localeCompare(b.key)); }
 async function renderNas() {
   const m = meta(NAS.kode), rows = await natSeries(NAS.kode), d = dec(NAS.kode);
-  document.getElementById('nKel').textContent = `${m.kelompok} · ${m.pilar}`;
-  document.getElementById('nTitle').textContent = m.nama;
-  document.getElementById('nMeta').textContent = `${m.satuan} · ${m.frekuensi} · arah: ${({naik: 'makin tinggi makin baik', turun: 'makin rendah makin baik', netral: 'netral'})[m.arah]}`;
+  document.getElementById('nKel').textContent = `${tr(m, 'kelompok')} · ${tr(m, 'pilar')}`;
+  document.getElementById('nTitle').textContent = tr(m, 'nama');
+  document.getElementById('nMeta').textContent = `${tr(m, 'satuan')} · ${tr(m, 'frekuensi')} · ${T('arah', 'direction')}: ${(EN ? {naik: 'higher is better', turun: 'lower is better', netral: 'neutral'} : {naik: 'makin tinggi makin baik', turun: 'makin rendah makin baik', netral: 'netral'})[m.arah]}`;
   const L = rows.length - 1, last = rows[L], step = ({triwulanan: 4, semesteran: 2, tahunan: 1})[m.frekuensi] ?? 12;
   const chg = (a, b) => a == null || b == null ? null : a - b;
   const dPrev = chg(last.nilai, rows[L - 1]?.nilai), dYoy = chg(last.nilai, rows[L - step]?.nilai);
   const vals = rows.map(r => r.nilai), mn = Math.min(...vals), mx = Math.max(...vals);
   const sgn = v => v == null ? '–' : `<span class="${(m.arah === 'turun' ? -v : v) >= 0 ? 'up' : 'down'}">${v >= 0 ? '▲' : '▼'} ${fmt(Math.abs(v), d)}</span>`;
-  const unitTail = /persen/.test(m.satuan) ? ' poin' : '';
+  const unitTail = /persen/.test(m.satuan) ? T(' poin', ' pts') : '';
   // seri nilai rupiah (kredit, simpanan, uang beredar): tambahkan pertumbuhan dalam persen
   const pct = b => !/^rp/i.test(m.satuan) || b == null || !b ? '' : ` <span style="font-size:13px;color:var(--ink-2)">(${fmt((last.nilai / b - 1) * 100, 1)}%)</span>`;
   document.getElementById('nKpis').innerHTML = `
-    <div class="kpi"><div class="l">Terakhir · ${perLbl(last.key, m.frekuensi)}</div><div class="v num">${fmt(last.nilai, d)}</div></div>
-    <div class="kpi"><div class="l">Dibanding periode sebelumnya</div><div class="v num" style="font-size:18px">${sgn(dPrev)}${dPrev == null ? '' : unitTail + pct(rows[L - 1]?.nilai)}</div></div>
-    <div class="kpi"><div class="l">Dibanding setahun lalu</div><div class="v num" style="font-size:18px">${sgn(dYoy)}${dYoy == null ? '' : unitTail + pct(rows[L - step]?.nilai)}</div></div>
-    <div class="kpi"><div class="l">Rentang ${perLbl(rows[0].key, m.frekuensi).slice(-4)}–${perLbl(last.key, m.frekuensi).slice(-4)}</div><div class="v num" style="font-size:18px">${fmt(mn, d)} – ${fmt(mx, d)}</div></div>`;
+    <div class="kpi"><div class="l">${T('Terakhir', 'Latest')} · ${perLbl(last.key, m.frekuensi)}</div><div class="v num">${fmt(last.nilai, d)}</div></div>
+    <div class="kpi"><div class="l">${T('Dibanding periode sebelumnya', 'Change from previous period')}</div><div class="v num" style="font-size:18px">${sgn(dPrev)}${dPrev == null ? '' : unitTail + pct(rows[L - 1]?.nilai)}</div></div>
+    <div class="kpi"><div class="l">${T('Dibanding setahun lalu', 'Change from a year earlier')}</div><div class="v num" style="font-size:18px">${sgn(dYoy)}${dYoy == null ? '' : unitTail + pct(rows[L - step]?.nilai)}</div></div>
+    <div class="kpi"><div class="l">${T('Rentang', 'Range')} ${perLbl(rows[0].key, m.frekuensi).slice(-4)}–${perLbl(last.key, m.frekuensi).slice(-4)}</div><div class="v num" style="font-size:18px">${fmt(mn, d)} – ${fmt(mx, d)}</div></div>`;
   const minYear = NAS.years ? +last.tahun - NAS.years + 1 : 0;
   const view = rows.filter(r => +r.tahun >= minYear);
   const xs = view.map(r => r.key);
   const ref = /yoy|y-on-y|persen/.test(m.satuan + m.kode) && Math.min(...vals) < 0 ? 0 : null;
   const opt = (data, name, color, kodeD, refLine) => ({
     animation: false, grid: {left: 8, right: 72, top: 16, bottom: 28, containLabel: true},
-    tooltip: {...TT, trigger: 'axis', formatter: p => `<b>${perLbl(p[0].axisValue, meta(kodeD).frekuensi)}</b><br>${name}: <b>${fmt(p[0].value, dec(kodeD))}</b> ${meta(kodeD).satuan}`},
+    tooltip: {...TT, trigger: 'axis', formatter: p => `<b>${perLbl(p[0].axisValue, meta(kodeD).frekuensi)}</b><br>${name}: <b>${fmt(p[0].value, dec(kodeD))}</b> ${tr(meta(kodeD), 'satuan')}`},
     xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(xs)}},
     yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
     series: [{type: 'line', name, data, showSymbol: data.length < 30, symbolSize: 7, connectNulls: false, lineStyle: {width: 2.5, color}, itemStyle: {color},
       areaStyle: {color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{offset: 0, color: color + '26'}, {offset: 1, color: color + '00'}])},
       endLabel: {show: true, formatter: p => fmt(p.value, dec(kodeD)), color: C.ink, fontSize: 11, fontWeight: 600},
       markLine: refLine == null ? undefined : {silent: true, symbol: 'none', label: {show: false}, lineStyle: {color: C.ink2, type: 'solid', width: 1, opacity: .5}, data: [{yAxis: refLine}]}}]});
-  const c1 = chart('nChart'); c1.setOption(opt(view.map(r => r.nilai), m.nama, C.ired, NAS.kode, ref)); c1.group = 'nas';
+  const c1 = chart('nChart'); c1.setOption(opt(view.map(r => r.nilai), tr(m, 'nama'), C.ired, NAS.kode, ref)); c1.group = 'nas';
   const box2 = document.getElementById('nChart2');
   if (NAS.cmp) {
     box2.hidden = false;
     const r2 = await natSeries(NAS.cmp), map2 = Object.fromEntries(r2.map(r => [r.key, r.nilai]));
-    const c2 = chart('nChart2'); c2.setOption(opt(xs.map(k => map2[k] ?? null), meta(NAS.cmp).nama, css('--s-b'), NAS.cmp, null));
-    c2.setOption({title: {text: `${meta(NAS.cmp).nama} (${meta(NAS.cmp).satuan})`, textStyle: {fontSize: 12, color: C.ink2, fontWeight: 600}, left: 0, top: 0}, grid: {top: 30}});
+    const c2 = chart('nChart2'); c2.setOption(opt(xs.map(k => map2[k] ?? null), tr(meta(NAS.cmp), 'nama'), css('--s-b'), NAS.cmp, null));
+    c2.setOption({title: {text: `${tr(meta(NAS.cmp), 'nama')} (${tr(meta(NAS.cmp), 'satuan')})`, textStyle: {fontSize: 12, color: C.ink2, fontWeight: 600}, left: 0, top: 0}, grid: {top: 30}});
     c2.group = 'nas'; echarts.connect('nas');
   } else { box2.hidden = true; ECH.nChart2?.dispose(); delete ECH.nChart2; }
-  document.getElementById('nTable').innerHTML = `<thead><tr><th>Periode</th><th class="r">${m.nama}</th></tr></thead><tbody>` +
+  document.getElementById('nTable').innerHTML = `<thead><tr><th>${T('Periode', 'Period')}</th><th class="r">${tr(m, 'nama')}</th></tr></thead><tbody>` +
     [...rows].reverse().map(r => `<tr><td>${perLbl(r.key, m.frekuensi)}</td><td class="r num">${fmt(r.nilai, d)}</td></tr>`).join('') + '</tbody>';
-  document.getElementById('nSrc').innerHTML = `Sumber: ${last.sumber}. ${m.catatan ? 'Catatan: ' + m.catatan + '. ' : ''}${csvLink(NAS.kode)}`;
+  document.getElementById('nSrc').innerHTML = srcLine(last.sumber, m) + csvLink(NAS.kode);
 }
 function initNas() {
   const avail = k => isNasional(k);
   NAS.kode = IND.find(i => avail(i.kode) && i.pilar.startsWith('B'))?.kode || IND.find(i => avail(i.kode)).kode;
   sidebar(document.getElementById('sideNas'), i => !isDunia(i) && !(levelsOf(i.kode).length && !isNasional(i.kode)), avail, k => { NAS.kode = k; renderNas(); }, NAS.kode);
   const sel = document.getElementById('nCmp');
-  sel.innerHTML = '<option value="">(tidak ada)</option>' + IND.filter(i => avail(i.kode)).map(i => `<option value="${i.kode}">${i.nama}</option>`).join('');
+  sel.innerHTML = `<option value="">${T('(tidak ada)', '(none)')}</option>` + IND.filter(i => avail(i.kode)).map(i => `<option value="${i.kode}">${tr(i, 'nama')}</option>`).join('');
   sel.onchange = () => { NAS.cmp = sel.value; renderNas(); };
   document.querySelectorAll('#nRange button').forEach(b => b.onclick = () => {
     document.querySelectorAll('#nRange button').forEach(x => x.setAttribute('aria-pressed', x === b)); NAS.years = +b.dataset.y; renderNas(); });
@@ -330,9 +333,9 @@ async function renderReg() {
   sel.innerHTML = [...pers].reverse().map(p => `<option value="${p}" ${p === REG.per ? 'selected' : ''}>${perLbl(p, m.frekuensi)}</option>`).join('');
   sel.onchange = () => { REG.per = sel.value; renderReg(); };
   document.querySelectorAll('#rLevel button').forEach(b => { const ok = levelsOf(REG.kode).includes(b.dataset.l); b.disabled = !ok; b.setAttribute('aria-pressed', b.dataset.l === REG.level); });
-  document.getElementById('rKel').textContent = `${m.kelompok} · ${m.pilar}`;
-  document.getElementById('rTitle').textContent = m.nama;
-  document.getElementById('rMeta').textContent = `${m.satuan} · ${perLbl(REG.per, m.frekuensi)} · ${REG.level === 'provinsi' ? '38 provinsi' : 'kab/kota'}`;
+  document.getElementById('rKel').textContent = `${tr(m, 'kelompok')} · ${tr(m, 'pilar')}`;
+  document.getElementById('rTitle').textContent = tr(m, 'nama');
+  document.getElementById('rMeta').textContent = `${tr(m, 'satuan')} · ${perLbl(REG.per, m.frekuensi)} · ${REG.level === 'provinsi' ? T('38 provinsi', '38 provinces') : T('kab/kota', 'regencies/cities')}`;
   const cur = all.filter(r => r.key === REG.per);
   const nat = pad(REG.kode) && KAT.some(k => k.kode === pad(REG.kode)) ? (await natSeries(pad(REG.kode))).find(r => r.key === REG.per) : null;
   await maps();
@@ -346,33 +349,34 @@ async function renderReg() {
   box.style.height = Math.round(W * 0.48 + 70) + 'px';  // Indonesia ~2,7:1, ruang untuk skala warna
   const mp = chart('rMap');
   mp.setOption({
-    tooltip: {...TT, trigger: 'item', formatter: p => p.value == null || isNaN(p.value) ? `${nameOf[p.name] || p.name}<br><span style="color:${C.ink2}">tidak diukur</span>` : `<b>${p.data?.nm || nameOf[p.name]}</b><br>${fmt(p.value, d)} ${m.satuan}` + (nat ? `<br><span style="color:${C.ink2}">Indonesia: ${fmt(nat.nilai, d)}</span>` : '')},
+    tooltip: {...TT, trigger: 'item', formatter: p => p.value == null || isNaN(p.value) ? `${nameOf[p.name] || p.name}<br><span style="color:${C.ink2}">${T('tidak diukur', 'not measured')}</span>` : `<b>${p.data?.nm || nameOf[p.name]}</b><br>${fmt(p.value, d)} ${tr(m, 'satuan')}` + (nat ? `<br><span style="color:${C.ink2}">Indonesia: ${fmt(nat.nilai, d)}</span>` : '')},
     visualMap: {min: lo, max: hi, calculable: false, orient: 'horizontal', left: 'center', bottom: 0, itemWidth: 10, itemHeight: 180, text: [fmt(hi, d), fmt(lo, d)], textStyle: {color: C.ink2, fontSize: 11}, inRange: {color: RAMP}, outOfRange: {color: '#E9EDF3'}},
     series: [{type: 'map', map: REG.level === 'provinsi' ? 'prov' : 'kab', roam: true, aspectScale: .9, layoutCenter: ['50%', '44%'], layoutSize: W - 16, data: mapData,
       itemStyle: {areaColor: '#E9EDF3', borderColor: '#fff', borderWidth: REG.level === 'provinsi' ? .8 : .3},
       emphasis: {label: {show: false}, itemStyle: {areaColor: css('--gold')}}, select: {label: {show: false}, itemStyle: {areaColor: css('--gold')}}}]});
   mp.off('click'); mp.on('click', p => { const r = cur.find(x => x.kode_wilayah === p.name) || (p.name.startsWith('31') && REG.level === 'kabkota' ? cur.find(x => x.kode_wilayah === '31JKT') : null); if (r) pickRegion(r.kode_wilayah); });
   const ihk = cur.some(r => r.kode_wilayah === '31JKT' || r.kode_wilayah.startsWith('IHK'));
-  document.getElementById('rMapNote').textContent = REG.level !== 'kabkota' ? 'Geser dan perbesar peta dengan tetikus.'
-    : ihk ? `Abu-abu: kab/kota yang tidak termasuk ${cur.length} kota IHK. Kota Jakarta mewakili seluruh DKI Jakarta. Geser dan perbesar peta dengan tetikus.`
-    : `Abu-abu: tidak ada data untuk periode ini${m.kelompok.startsWith('Fiskal Daerah') ? ' (kab/kota di DKI Jakarta tidak punya APBD sendiri)' : ''}. Geser dan perbesar peta dengan tetikus.`;
+  const geser = T('Geser dan perbesar peta dengan tetikus.', 'Drag and zoom the map with the mouse.');
+  document.getElementById('rMapNote').textContent = REG.level !== 'kabkota' ? geser
+    : ihk ? T(`Abu-abu: kab/kota yang tidak termasuk ${cur.length} kota IHK. Kota Jakarta mewakili seluruh DKI Jakarta. `, `Grey: regencies/cities outside the ${cur.length} CPI cities. Jakarta represents all of DKI Jakarta. `) + geser
+    : T(`Abu-abu: tidak ada data untuk periode ini${m.kelompok.startsWith('Fiskal Daerah') ? ' (kab/kota di DKI Jakarta tidak punya APBD sendiri)' : ''}. `, `Grey: no data for this period${m.kelompok.startsWith('Fiskal Daerah') ? ' (regencies/cities in DKI Jakarta have no budget of their own)' : ''}. `) + geser;
   // peringkat
   const sorted = [...cur].sort((a, b) => (m.arah === 'turun' ? a.nilai - b.nilai : b.nilai - a.nilai));
   const show = REG.level === 'kabkota' ? [...sorted.slice(0, 10), ...sorted.slice(-10)] : sorted;
-  document.getElementById('rRankTitle').textContent = REG.level === 'kabkota' ? `10 teratas dan 10 terbawah dari ${cur.length} ${ihk ? 'kota' : 'kab/kota'}` : `Peringkat ${cur.length} provinsi`;
+  document.getElementById('rRankTitle').textContent = REG.level === 'kabkota' ? T(`10 teratas dan 10 terbawah dari ${cur.length} ${ihk ? 'kota' : 'kab/kota'}`, `Top 10 and bottom 10 of ${cur.length} ${ihk ? 'cities' : 'regencies/cities'}`) : T(`Peringkat ${cur.length} provinsi`, `Ranking of ${cur.length} provinces`);
   document.getElementById('rRank').style.height = Math.max(420, show.length * 17 + 40) + 'px';
   const rk = chart('rRank');
   rk.setOption({animation: false, grid: {left: 6, right: 46, top: 4, bottom: 18, containLabel: true},
-    tooltip: {...TT, trigger: 'item', formatter: p => `<b>${p.name}</b><br>${fmt(p.value, d)} ${m.satuan}`},
+    tooltip: {...TT, trigger: 'item', formatter: p => `<b>${p.name}</b><br>${fmt(p.value, d)} ${tr(m, 'satuan')}`},
     xAxis: {type: 'value', ...AX, axisLabel: {...AX.axisLabel, formatter: fmtAx}},  // batang selalu dari 0
     yAxis: {type: 'category', inverse: true, data: show.map(r => r.nama_wilayah), ...AX, splitLine: {show: false}, axisLabel: {color: C.ink, fontSize: 10.5, width: 130, overflow: 'truncate'}},
     series: [{type: 'bar', barWidth: '62%', data: show.map(r => ({value: r.nilai, kode: r.kode_wilayah, itemStyle: {color: r.kode_wilayah === REG.sel ? css('--gold') : C.ired, borderRadius: [0, 3, 3, 0]}})),
       label: {show: true, position: 'right', fontSize: 10, color: C.ink, formatter: p => fmt(p.value, d)},
       markLine: nat ? {silent: true, symbol: 'none', label: {formatter: `Indonesia ${fmt(nat.nilai, d)}`, color: C.ink2, fontSize: 10, position: 'start', distance: 4}, lineStyle: {color: C.ink2, type: 'dashed', width: 1}, data: [{xAxis: nat.nilai}]} : undefined}]});
   rk.off('click'); rk.on('click', p => pickRegion(p.data.kode));
-  document.getElementById('rTable').innerHTML = `<thead><tr><th>#</th><th>Wilayah</th><th>Kode</th><th class="r">Nilai</th></tr></thead><tbody>` +
+  document.getElementById('rTable').innerHTML = `<thead><tr><th>#</th><th>${T('Wilayah', 'Region')}</th><th>${T('Kode', 'Code')}</th><th class="r">${T('Nilai', 'Value')}</th></tr></thead><tbody>` +
     sorted.map((r, i) => `<tr><td>${i + 1}</td><td>${r.nama_wilayah}</td><td>${r.kode_wilayah}</td><td class="r num">${fmt(r.nilai, d)}</td></tr>`).join('') + '</tbody>';
-  document.getElementById('rSrc').innerHTML = `Sumber: ${cur[0]?.sumber || '–'}. ${m.catatan ? 'Catatan: ' + m.catatan + '. ' : ''}${csvLink(REG.kode)}`;
+  document.getElementById('rSrc').innerHTML = srcLine(cur[0]?.sumber || '–', m) + csvLink(REG.kode);
   if (!REG.sel || !cur.some(r => r.kode_wilayah === REG.sel)) REG.sel = sorted[0]?.kode_wilayah;
   renderRegTs();
 }
@@ -382,7 +386,7 @@ async function renderRegTs() {
   if (!all.length) return;
   const nat = pad(REG.kode) && KAT.some(k => k.kode === pad(REG.kode)) ? Object.fromEntries((await natSeries(pad(REG.kode))).map(r => [r.key, r.nilai])) : {};
   const xs = all.map(r => r.key);
-  document.getElementById('rTsTitle').textContent = `${all[0].nama_wilayah}: ${m.nama}`;
+  document.getElementById('rTsTitle').textContent = `${all[0].nama_wilayah}: ${tr(m, 'nama')}`;
   document.getElementById('rTsName').textContent = all[0].nama_wilayah;
   chart('rTs').setOption({animation: false, grid: {left: 8, right: 80, top: 14, bottom: 28, containLabel: true},
     tooltip: {...TT, trigger: 'axis', formatter: ps => `<b>${perLbl(ps[0].axisValue, m.frekuensi)}</b><br>` + ps.filter(p => p.value != null).map(p => `${p.seriesName}: <b>${fmt(p.value, d)}</b>`).join('<br>')},
@@ -401,79 +405,80 @@ function initReg() {
 }
 
 /* ---------- DUNIA ---------- */
-const PEER = {IDN: 'Indonesia', MYS: 'Malaysia', THA: 'Thailand', PHL: 'Filipina', VNM: 'Vietnam', SGP: 'Singapura', IND: 'India', CHN: 'Tiongkok', BRA: 'Brasil', MEX: 'Meksiko'};
+const PEER = EN ? {IDN: 'Indonesia', MYS: 'Malaysia', THA: 'Thailand', PHL: 'Philippines', VNM: 'Vietnam', SGP: 'Singapore', IND: 'India', CHN: 'China', BRA: 'Brazil', MEX: 'Mexico', USA: 'United States', WLD: 'World'}
+  : {IDN: 'Indonesia', MYS: 'Malaysia', THA: 'Thailand', PHL: 'Filipina', VNM: 'Vietnam', SGP: 'Singapura', IND: 'India', CHN: 'Tiongkok', BRA: 'Brasil', MEX: 'Meksiko'};
 async function renderDun(kode) {
   const m = meta(kode), has = KAT.some(k => k.kode === kode);
   const rows = has ? await nilai(kode) : [];
-  document.getElementById('dKel').textContent = m.kelompok;
-  document.getElementById('dTitle').textContent = m.nama;
-  document.getElementById('dMeta').textContent = `${m.satuan} · ${m.frekuensi} · ${m.sumber}`;
+  document.getElementById('dKel').textContent = tr(m, 'kelompok');
+  document.getElementById('dTitle').textContent = tr(m, 'nama');
+  document.getElementById('dMeta').textContent = `${tr(m, 'satuan')} · ${tr(m, 'frekuensi')} · ${tr(m, 'sumber')}`;
   document.getElementById('dBadge').innerHTML = '';
-  if (!has) { document.getElementById('dBody').innerHTML = `<div class="empty">Data <b>${m.nama}</b> belum tersedia. Sumber: ${m.sumber}.</div>`; document.getElementById('dSrc').textContent = ''; return; }
+  if (!has) { document.getElementById('dBody').innerHTML = `<div class="empty">${T(`Data <b>${m.nama}</b> belum tersedia. Sumber: ${m.sumber}.`, `<b>${tr(m, 'nama')}</b> is not yet available. Source: ${tr(m, 'sumber')}.`)}</div>`; document.getElementById('dSrc').textContent = ''; return; }
   const countries = [...new Set(rows.map(r => r.kode_wilayah))], d = dec(kode);
   if (countries.length === 1) return renderKomoditas(kode, m, rows.sort((a, b) => a.key.localeCompare(b.key)), d);
   const xs = [...new Set(rows.map(r => r.key))].sort(), last = xs.at(-1);
   // nilai terakhir tiap negara: rilis antarnegara tidak serempak (data IMF bulanan pembanding bisa tertinggal beberapa bulan)
   const lastRows = countries.map(c => rows.filter(r => r.kode_wilayah === c).sort((a, b) => a.key.localeCompare(b.key)).at(-1)).sort((a, b) => b.nilai - a.nilai);
   const sama = lastRows.every(r => r.key === lastRows[0].key), lblP = r => perLbl(r.key, m.frekuensi);
-  document.getElementById('dBody').innerHTML = `<div class="legend"><span><i style="background:${C.navy};height:3px"></i><b>Indonesia</b></span><span><i style="background:${C.muted}"></i>negara pembanding (arahkan tetikus untuk nama)</span><span><i style="background:${css('--s-b')};height:0;border-top:2px dashed ${css('--s-b')}"></i>median pembanding</span></div>
-    <div class="two"><div id="dLine" class="chart" style="height:340px"></div><div><div class="muted" style="font-weight:600;color:var(--ink)">${sama ? 'Posisi ' + lblP(lastRows[0]) : 'Posisi terakhir tiap negara'}</div><div id="dBar" class="chart" style="height:320px"></div></div></div>
-    <details class="tv"><summary>Lihat posisi terakhir sebagai tabel</summary><div class="tvwrap"><table id="dTable"></table></div></details>`;
+  document.getElementById('dBody').innerHTML = `<div class="legend"><span><i style="background:${C.navy};height:3px"></i><b>Indonesia</b></span><span><i style="background:${C.muted}"></i>${T('negara pembanding (arahkan tetikus untuk nama)', 'peer countries (hover for names)')}</span><span><i style="background:${css('--s-b')};height:0;border-top:2px dashed ${css('--s-b')}"></i>${T('median pembanding', 'peer median')}</span></div>
+    <div class="two"><div id="dLine" class="chart" style="height:340px"></div><div><div class="muted" style="font-weight:600;color:var(--ink)">${sama ? T('Posisi ', 'Position, ') + lblP(lastRows[0]) : T('Posisi terakhir tiap negara', 'Latest position of each country')}</div><div id="dBar" class="chart" style="height:320px"></div></div></div>
+    <details class="tv"><summary>${T('Lihat posisi terakhir sebagai tabel', 'View latest positions as a table')}</summary><div class="tvwrap"><table id="dTable"></table></div></details>`;
   const by = c => xs.map(k => rows.find(r => r.kode_wilayah === c && r.key === k)?.nilai ?? null);
   const med = xs.map(k => { const v = rows.filter(r => r.key === k && r.kode_wilayah !== 'IDN').map(r => r.nilai).sort((a, b) => a - b); return v.length ? +(v[Math.floor((v.length - 1) / 2)] + v[Math.ceil((v.length - 1) / 2)]) / 2 : null; });
   const nm = c => PEER[c] || rows.find(r => r.kode_wilayah === c)?.nama_wilayah || c;
   chart('dLine').setOption({animation: false, grid: {left: 8, right: 96, top: 14, bottom: 28, containLabel: true},
-    tooltip: {...TT, trigger: 'item', formatter: p => `<b>${p.seriesName}</b> · ${p.name}<br>${fmt(p.value, d)} ${m.satuan}`},
+    tooltip: {...TT, trigger: 'item', formatter: p => `<b>${p.seriesName}</b> · ${p.name}<br>${fmt(p.value, d)} ${tr(m, 'satuan')}`},
     xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(xs)}}, yAxis: {type: 'value', ...AX, axisLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
     series: [...countries.filter(c => c !== 'IDN').map(c => ({name: nm(c), type: 'line', data: by(c), showSymbol: false, symbolSize: 8, lineStyle: {width: 1.2, color: C.muted}, itemStyle: {color: C.muted}, emphasis: {focus: 'series', lineStyle: {width: 2.5, color: C.ink2}}, z: 1})),
-      {name: 'Median pembanding', type: 'line', data: med, showSymbol: false, lineStyle: {width: 2, type: [6, 4], color: css('--s-b')}, itemStyle: {color: css('--s-b')}, z: 2},
+      {name: T('Median pembanding', 'Peer median'), type: 'line', data: med, showSymbol: false, lineStyle: {width: 2, type: [6, 4], color: css('--s-b')}, itemStyle: {color: css('--s-b')}, z: 2},
       {name: 'Indonesia', type: 'line', data: by('IDN'), showSymbol: false, symbolSize: 8, lineStyle: {width: 3.2, color: C.navy}, itemStyle: {color: C.navy}, z: 3, endLabel: {show: true, formatter: p => `Indonesia ${fmt(p.value, 1)}`, color: C.ink, fontSize: 11, fontWeight: 600}}]});
   chart('dBar').setOption({animation: false, grid: {left: 6, right: 40, top: 4, bottom: 18, containLabel: true},
     tooltip: {...TT, trigger: 'item', formatter: p => `${p.name}: <b>${fmt(p.value, d)}</b> (${lblP(lastRows[p.dataIndex])})`},
     xAxis: {type: 'value', ...AX}, yAxis: {type: 'category', inverse: true, data: lastRows.map(r => nm(r.kode_wilayah) + (sama ? '' : ` (${lblP(r)})`)), ...AX, splitLine: {show: false}, axisLabel: {color: C.ink, fontSize: 11}},
     series: [{type: 'bar', barWidth: '60%', data: lastRows.map(r => ({value: r.nilai, itemStyle: {color: r.kode_wilayah === 'IDN' ? C.navy : C.muted, borderRadius: r.nilai >= 0 ? [0, 3, 3, 0] : [3, 0, 0, 3]}})), label: {show: true, position: 'right', fontSize: 10, color: C.ink, formatter: p => fmt(p.value, 1)}}]});
-  document.getElementById('dTable').innerHTML = `<thead><tr><th>Negara</th><th>Periode</th><th class="r">${m.satuan}</th></tr></thead><tbody>` + lastRows.map(r => `<tr><td>${nm(r.kode_wilayah)}</td><td>${lblP(r)}</td><td class="r num">${fmt(r.nilai, d)}</td></tr>`).join('') + '</tbody>';
-  document.getElementById('dSrc').innerHTML = `Sumber: ${rows[0].sumber}. ${m.catatan ? 'Catatan: ' + m.catatan + '. ' : ''}${csvLink(kode)}`;
+  document.getElementById('dTable').innerHTML = `<thead><tr><th>${T('Negara', 'Country')}</th><th>${T('Periode', 'Period')}</th><th class="r">${tr(m, 'satuan')}</th></tr></thead><tbody>` + lastRows.map(r => `<tr><td>${nm(r.kode_wilayah)}</td><td>${lblP(r)}</td><td class="r num">${fmt(r.nilai, d)}</td></tr>`).join('') + '</tbody>';
+  document.getElementById('dSrc').innerHTML = srcLine(rows[0].sumber, m) + csvLink(kode);
 }
 function renderKomoditas(kode, m, rows, d) {
   // seri bersatuan persen (mis. suku bunga): perubahan dalam poin; harga dan indeks: perubahan dalam persen
   const rate = /^persen/.test(m.satuan || ''), L = rows.length - 1, last = rows[L];
   const ch = p => !p ? null : rate ? last.nilai - p.nilai : (last.nilai / p.nilai - 1) * 100;
-  const sgn = v => v == null ? '–' : `<span style="color:var(--ink)">${v >= 0 ? '▲' : '▼'} ${rate ? fmt(Math.abs(v), 2) + ' poin' : fmt(Math.abs(v), 1) + '%'}</span>`;  // arah netral, tanpa warna baik/buruk
+  const sgn = v => v == null ? '–' : `<span style="color:var(--ink)">${v >= 0 ? '▲' : '▼'} ${rate ? fmt(Math.abs(v), 2) + T(' poin', ' pts') : fmt(Math.abs(v), 1) + '%'}</span>`;  // arah netral, tanpa warna baik/buruk
   const mom = ch(rows[L - 1]), yoy = ch(rows[L - 12]);
   document.getElementById('dBody').innerHTML = `<div class="kpis3">
-      <div class="kpi"><div class="l">Terakhir · ${perLbl(last.key, 'bulanan')}</div><div class="v num">${fmt(last.nilai, d)}</div><div class="muted">${m.satuan}</div></div>
-      <div class="kpi"><div class="l">Dibanding bulan lalu</div><div class="v num" style="font-size:20px">${sgn(mom)}</div></div>
-      <div class="kpi"><div class="l">Dibanding setahun lalu</div><div class="v num" style="font-size:20px">${sgn(yoy)}</div></div></div>
+      <div class="kpi"><div class="l">${T('Terakhir', 'Latest')} · ${perLbl(last.key, 'bulanan')}</div><div class="v num">${fmt(last.nilai, d)}</div><div class="muted">${tr(m, 'satuan')}</div></div>
+      <div class="kpi"><div class="l">${T('Dibanding bulan lalu', 'Change from last month')}</div><div class="v num" style="font-size:20px">${sgn(mom)}</div></div>
+      <div class="kpi"><div class="l">${T('Dibanding setahun lalu', 'Change from a year earlier')}</div><div class="v num" style="font-size:20px">${sgn(yoy)}</div></div></div>
     <div id="dLine" class="chart" style="height:320px"></div>`;
   chart('dLine').setOption({animation: false, grid: {left: 8, right: 70, top: 14, bottom: 28, containLabel: true},
-    tooltip: {...TT, trigger: 'axis', formatter: p => `<b>${perLbl(p[0].axisValue, 'bulanan')}</b><br>${fmt(p[0].value, d)} ${m.satuan}`},
+    tooltip: {...TT, trigger: 'axis', formatter: p => `<b>${perLbl(p[0].axisValue, 'bulanan')}</b><br>${fmt(p[0].value, d)} ${tr(m, 'satuan')}`},
     xAxis: {type: 'category', data: rows.map(r => r.key), ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, ...yearTicks(rows.map(r => r.key))}},
     yAxis: {type: 'value', ...AX, axisLine: {show: false}, scale: true, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
     series: [{type: 'line', data: rows.map(r => r.nilai), showSymbol: false, symbolSize: 8, lineStyle: {width: 2, color: C.ired}, itemStyle: {color: C.ired},
       endLabel: {show: true, formatter: p => fmt(p.value, d), color: C.ink, fontSize: 11, fontWeight: 600}}]});
-  const pg = m.pangea ? ` <a href="https://rabdulah85.github.io/pangea-dashboard/#harga-dunia/${m.pangea}" target="_blank" rel="noopener">Seri yang sama di PANGEA →</a>` : '';
-  document.getElementById('dSrc').innerHTML = `Sumber: ${last.sumber}.${m.catatan ? ' Catatan: ' + m.catatan + '.' : ''}${pg}${csvLink(kode)}`;
+  const pg = m.pangea ? ` <a href="https://rabdulah85.github.io/pangea-dashboard/#harga-dunia/${m.pangea}" target="_blank" rel="noopener">${T('Seri yang sama di PANGEA →', 'Same series in PANGEA →')}</a>` : '';
+  document.getElementById('dSrc').innerHTML = srcLine(last.sumber, m) + pg + csvLink(kode);
 }
 /* Harga komoditas vs NTP: semua diindeks rata-rata 2019 = 100 supaya satu sumbu (tanpa sumbu ganda) */
 const SENTRA = [['14', 'Riau'], ['15', 'Jambi'], ['61', 'Kalimantan Barat'], ['17', 'Bengkulu'], ['16', 'Sumatera Selatan']];
 async function renderKom(prov) {
   const need = ['dunia_harga_sawit', 'dunia_harga_karet', 'ntp_provinsi', 'ntp_nasional'];
   const box = document.getElementById('dKom');
-  if (!need.every(k => KAT.some(x => x.kode === k))) { box.innerHTML = `<div class="empty">Panel ini membutuhkan harga sawit dan karet (World Bank) serta NTP provinsi dan nasional (BPS). Sebagian belum diterbitkan.</div>`; return; }
+  if (!need.every(k => KAT.some(x => x.kode === k))) { box.innerHTML = `<div class="empty">${T('Panel ini membutuhkan harga sawit dan karet (World Bank) serta NTP provinsi dan nasional (BPS). Sebagian belum diterbitkan.', 'This panel needs palm oil and rubber prices (World Bank) and provincial and national farmers\' terms of trade (BPS). Some have not been published yet.')}</div>`; return; }
   const [saw, kar, ntpP, ntpN] = await Promise.all(need.map(nilai));
   const idx = rs => { const base = rs.filter(r => r.tahun === '2019').map(r => r.nilai); const b = base.reduce((a, v) => a + v, 0) / base.length;
     return Object.fromEntries(rs.filter(r => +r.tahun >= 2019).map(r => [r.key, r.nilai / b * 100])); };
   const S = [
-    {name: 'Harga sawit', d: idx(saw), c: css('--s-b')}, {name: 'Harga karet', d: idx(kar), c: css('--s-c')},
+    {name: T('Harga sawit', 'Palm oil price'), short: T('sawit', 'palm oil'), d: idx(saw), c: css('--s-b')}, {name: T('Harga karet', 'Rubber price'), short: T('karet', 'rubber'), d: idx(kar), c: css('--s-c')},
     {name: `NTP ${SENTRA.find(p => p[0] === prov)[1]}`, d: idx(ntpP.filter(r => r.kode_wilayah === prov)), c: css('--s-a')},
     {name: 'NTP Indonesia', d: idx(ntpN.filter(r => r.kode_wilayah === 'IDN')), c: C.ired}];
   const xs = [...new Set(S.flatMap(s => Object.keys(s.d)))].sort();
-  box.innerHTML = `<div class="row" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><label class="muted" for="kProv">Provinsi sentra</label>
+  box.innerHTML = `<div class="row" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><label class="muted" for="kProv">${T('Provinsi sentra', 'Producing province')}</label>
       <select id="kProv">${SENTRA.map(([k, n]) => `<option value="${k}" ${k === prov ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
     <div class="legend">${S.map(s => `<span><i style="background:${s.c};height:3px"></i>${s.name}</span>`).join('')}</div>
     <div id="kChart" class="chart" style="height:340px"></div>
-    <div class="src">Indeks rata-rata 2019 = 100. Harga: World Bank Pink Sheet (USD; karet mutu TSR20/SIR 20). NTP: BPS, WebAPI var 1741 (2018=100), dibagi rata-rata 2019. NTP Indonesia memakai baris INDONESIA tabel yang sama. Korelasi bukan sebab-akibat: NTP juga dipengaruhi harga yang dibayar petani dan subsektor lain.</div>`;
+    <div class="src">${T('Indeks rata-rata 2019 = 100. Harga: World Bank Pink Sheet (USD; karet mutu TSR20/SIR 20). NTP: BPS, WebAPI var 1741 (2018=100), dibagi rata-rata 2019. NTP Indonesia memakai baris INDONESIA tabel yang sama. Korelasi bukan sebab-akibat: NTP juga dipengaruhi harga yang dibayar petani dan subsektor lain.', 'Index, 2019 average = 100. Prices: World Bank Pink Sheet (USD; rubber grade TSR20/SIR 20). NTP (farmers\' terms of trade): BPS, WebAPI var 1741 (2018=100), divided by the 2019 average. NTP Indonesia uses the INDONESIA row of the same table. Correlation is not causation: NTP also depends on the prices farmers pay and on other subsectors.')}</div>`;
   document.getElementById('kProv').onchange = e => renderKom(e.target.value);
   chart('kChart').setOption({animation: false, grid: {left: 8, right: 110, top: 14, bottom: 28, containLabel: true},
     tooltip: {...TT, trigger: 'axis', formatter: ps => `<b>${perLbl(ps[0].axisValue, 'bulanan')}</b><br>` + ps.filter(p => p.value != null).map(p => `${p.marker}${p.seriesName}: <b>${fmt(p.value, 1)}</b>`).join('<br>')},
@@ -481,7 +486,7 @@ async function renderKom(prov) {
     yAxis: {type: 'value', ...AX, axisLine: {show: false}, scale: true, axisLabel: {...AX.axisLabel, formatter: fmtAx}},
     series: S.map((s, i) => ({name: s.name, type: 'line', data: xs.map(k => s.d[k] ?? null), showSymbol: false, symbolSize: 8, connectNulls: false,
       lineStyle: {width: i === 3 ? 2.6 : 2, color: s.c}, itemStyle: {color: s.c},
-      endLabel: {show: true, formatter: p => `${s.name.replace('Harga ', '').replace('NTP ', 'NTP ')} ${fmt(p.value, 0)}`, color: C.ink, fontSize: 10.5}, labelLayout: {moveOverlap: 'shiftY'},
+      endLabel: {show: true, formatter: p => `${s.short || s.name} ${fmt(p.value, 0)}`, color: C.ink, fontSize: 10.5}, labelLayout: {moveOverlap: 'shiftY'},
       markLine: i ? undefined : {silent: true, symbol: 'none', lineStyle: {color: C.axis, type: 'solid', width: 1}, label: {show: false}, data: [{yAxis: 100}]}}))});
 }
 function initDun() {
@@ -495,11 +500,11 @@ function initDun() {
 /* ---------- UNDUH ---------- */
 function initUnduh() {
   const groups = {}; IND.forEach(i => (groups[i.kelompok] ??= []).push(i));
-  document.getElementById('uTable').innerHTML = '<thead><tr><th>Indikator</th><th>Pilar</th><th>Level</th><th>Frekuensi</th><th>Cakupan</th><th>Sumber</th><th>Unduh</th></tr></thead><tbody>' +
-    Object.entries(groups).map(([g, list]) => `<tr class="grp"><td colspan="7">${g}</td></tr>` + list.map(i => {
+  document.getElementById('uTable').innerHTML = `<thead><tr><th>${T('Indikator', 'Indicator')}</th><th>${T('Pilar', 'Pillar')}</th><th>Level</th><th>${T('Frekuensi', 'Frequency')}</th><th>${T('Cakupan', 'Coverage')}</th><th>${T('Sumber', 'Source')}</th><th>${T('Unduh', 'Download')}</th></tr></thead><tbody>` +
+    Object.entries(groups).map(([g, list]) => `<tr class="grp"><td colspan="7">${tr(list[0], 'kelompok')}</td></tr>` + list.map(i => {
       const k = KAT.filter(x => x.kode === i.kode), cov = k.length ? `${perLbl(k.map(x => x.awal).sort()[0], i.frekuensi)} – ${perLbl(k.map(x => x.akhir).sort().at(-1), i.frekuensi)}` : '–';
-      return `<tr><td>${i.nama}<div class="muted">${i.satuan}</div></td><td>${i.pilar}</td><td>${(k.length ? k.map(x => x.level === 'negara' ? 'nasional' : x.level === 'kabkota' ? 'kab/kota' : x.level) : ['–']).join(', ')}</td><td>${i.frekuensi}</td><td class="num">${cov}</td><td>${i.sumber}</td>
-        <td>${k.length ? `<a href="${DATA}nilai/${i.kode}.csv" download>CSV</a> <span class="muted">${k[0].ukuran_kb} KB</span>` : '<span class="tag">belum</span>'}</td></tr>`; }).join('')).join('') + '</tbody>';
+      return `<tr><td>${tr(i, 'nama')}<div class="muted">${tr(i, 'satuan')}</div></td><td>${tr(i, 'pilar')}</td><td>${(k.length ? k.map(x => x.level === 'negara' ? T('nasional', 'national') : x.level === 'kabkota' ? T('kab/kota', 'regency/city') : T(x.level, x.level === 'provinsi' ? 'province' : x.level)) : ['–']).join(', ')}</td><td>${tr(i, 'frekuensi')}</td><td class="num">${cov}</td><td>${tr(i, 'sumber')}</td>
+        <td>${k.length ? `<a href="${DATA}nilai/${i.kode}.csv" download>CSV</a> <span class="muted">${k[0].ukuran_kb} KB</span>` : `<span class="tag">${T('belum', 'not yet')}</span>`}</td></tr>`; }).join('')).join('') + '</tbody>';
 }
 
 /* ---------- tab & mulai ---------- */
@@ -516,7 +521,7 @@ document.querySelectorAll('[role=tab]').forEach(b => b.onclick = () => show(b.da
 (async () => {
   try { [IND, KAT, PROV, KAB] = await Promise.all(['indikator.csv', 'katalog.csv', 'wilayah/provinsi.csv', 'wilayah/kabkota.csv'].map(f => getCSV(DATA + f)));
   } catch (e) {
-    document.getElementById('banner').innerHTML = '<strong>Data belum diterbitkan</strong> · Data per indikator tayang setelah pull request pembaruan data disetujui analis.';
+    document.getElementById('banner').innerHTML = T('<strong>Data belum diterbitkan</strong> · Data per indikator tayang setelah pull request pembaruan data disetujui analis.', '<strong>Data not yet published</strong> · Indicator data appear once the data-update pull request is approved by an analyst.');
     document.querySelectorAll('[role=tabpanel]').forEach(p => p.hidden = true); return; }
   document.getElementById('snap').textContent = KAT[0]?.pembaruan || '–';
   show((location.hash || '#nasional').slice(1) in INIT ? location.hash.slice(1) || 'nasional' : 'nasional');

@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-title-en="NADI – Nowcast of Economic Activity and Purchasing Power in Indonesia | INDEF">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NADI – Nowcast Aktivitas dan Daya Beli Indonesia | INDEF</title>
 <meta name="robots" content="noindex"><!-- hapus saat peluncuran publik -->
+<script src="i18n.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
@@ -148,32 +149,32 @@ footer b{color:#fff}
         <div class="mark" aria-hidden="true">
           <svg width="30" height="30" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.6" fill="#FFFF00" stroke="#0B3B8C" stroke-width="1"/></svg>
         </div>
-        <div><div class="t1">NADI</div><div class="t2">Nowcast Aktivitas dan Daya Beli Indonesia</div></div>
+        <div><div class="t1">NADI</div><div class="t2" data-en="Nowcast of Economic Activity and Purchasing Power in Indonesia">Nowcast Aktivitas dan Daya Beli Indonesia</div></div>
       </div>
-      <nav aria-label="Navigasi utama"><a href="#ringkas">Ringkasan</a><a href="#indeks">Indeks</a><a href="#kontribusi">Kontribusi</a><a href="#proyeksi">Proyeksi</a><a href="#regional">Regional</a><a href="sumber.html">Sumber data</a><a href="metodologi.html">Metodologi</a><a href="jelajah.html" style="background:rgba(255,255,0,.18);color:#fff">Jelajah Data →</a></nav>
+      <nav data-nav aria-label="Navigasi utama" data-en-aria-label="Main navigation"><a href="#ringkas" data-en="Summary">Ringkasan</a><a href="#indeks" data-en="Index">Indeks</a><a href="#kontribusi" data-en="Contributions">Kontribusi</a><a href="#proyeksi" data-en="Projection">Proyeksi</a><a href="#regional">Regional</a><a href="sumber.html" data-en="Data sources">Sumber data</a><a href="metodologi.html" data-en="Methodology">Metodologi</a><a href="jelajah.html" style="background:rgba(255,255,0,.18);color:#fff" data-en="Explore Data →">Jelajah Data →</a></nav>
     </div>
     <div class="hero">
       <div>
         <span class="eyebrow">Center of Macroeconomics and Finance · INDEF</span>
-        <h1>Denyut ekonomi riil dan daya beli, diukur setiap bulan</h1>
-        <p>IRED (Indeks Realitas Ekonomi dan Daya Beli) menggabungkan data BPS, satelit, Bank Indonesia, OJK, Google Trends dan big data INDEF menjadi satu indeks bulanan. Rata-rata 2019 = 100.</p>
+        <h1 data-en="The pulse of the real economy and purchasing power, measured every month">Denyut ekonomi riil dan daya beli, diukur setiap bulan</h1>
+        <p data-en="IRED (Indeks Realitas Ekonomi dan Daya Beli, the Economic Reality and Purchasing Power Index) combines data from BPS, satellites, Bank Indonesia, OJK, Google Trends and INDEF big data into a single monthly index. 2019 average = 100.">IRED (Indeks Realitas Ekonomi dan Daya Beli) menggabungkan data BPS, satelit, Bank Indonesia, OJK, Google Trends dan big data INDEF menjadi satu indeks bulanan. Rata-rata 2019 = 100.</p>
       </div>
-      <div class="formula" aria-label="Rumus IRED">
-        <div class="eq">IRED = <b>0,6</b> × Kondisi + <b>0,4</b> × Ekspektasi</div>
-        <div class="muted" style="color:#CFDBF2;font-size:12px;margin-top:2px">Kondisi = 0,5 × Aktivitas Riil + 0,5 × Daya Beli</div>
-        <div class="wbar" role="img" aria-label="Bobot efektif: Aktivitas Riil 30 persen, Daya Beli 30 persen, Ekspektasi 40 persen">
+      <div class="formula" aria-label="Rumus IRED" data-en-aria-label="IRED formula">
+        <div class="eq"><span data-l="id">IRED = <b>0,6</b> × Kondisi + <b>0,4</b> × Ekspektasi</span><span data-l="en">IRED = <b>0.6</b> × Conditions + <b>0.4</b> × Expectations</span></div>
+        <div class="muted" style="color:#CFDBF2;font-size:12px;margin-top:2px" data-en="Conditions = 0.5 × Real Activity + 0.5 × Purchasing Power">Kondisi = 0,5 × Aktivitas Riil + 0,5 × Daya Beli</div>
+        <div class="wbar" role="img" aria-label="Bobot efektif: Aktivitas Riil 30 persen, Daya Beli 30 persen, Ekspektasi 40 persen" data-en-aria-label="Effective weights: Real Activity 30 percent, Purchasing Power 30 percent, Expectations 40 percent">
           <div style="flex:30;background:var(--s-a)">A · 30%</div>
           <div style="flex:30;background:var(--s-b);color:#1a1a00">B · 30%</div>
           <div style="flex:40;background:var(--s-c)">C · 40%</div>
         </div>
-        <div class="wlegend"><span>Aktivitas Riil</span><span>Daya Beli</span><span>Ekspektasi</span></div>
+        <div class="wlegend"><span data-en="Real Activity">Aktivitas Riil</span><span data-en="Purchasing Power">Daya Beli</span><span data-en="Expectations">Ekspektasi</span></div>
       </div>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="mock" role="status" id="banner"><strong>Memuat</strong><span>Membaca data terbaru…</span></div>
+  <div class="mock" role="status" id="banner"><strong><span data-l="id">Memuat</span><span data-l="en">Loading</span></strong><span><span data-l="id">Membaca data terbaru…</span><span data-l="en">Reading the latest data…</span></span></div>
 
   <!-- ======================= Ringkasan ======================= -->
   <section id="ringkas" style="padding-top:0">
@@ -186,22 +187,22 @@ footer b{color:#fff}
         </div>
         <div id="sparkI" class="spark" style="height:56px"></div>
       </div>
-      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-a)"></span>A · Aktivitas Riil</div><div class="mid num" id="vA">–</div><div class="delta" id="dA"></div><div id="sparkA" class="spark"></div></div>
-      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-b)"></span>B · Daya Beli</div><div class="mid num" id="vB">–</div><div class="delta" id="dB"></div><div id="sparkB" class="spark"></div></div>
-      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-c)"></span>C · Ekspektasi</div><div class="mid num" id="vC">–</div><div class="delta" id="dC"></div><div id="sparkC" class="spark"></div></div>
+      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-a)"></span><span data-en="A · Real Activity">A · Aktivitas Riil</span></div><div class="mid num" id="vA">–</div><div class="delta" id="dA"></div><div id="sparkA" class="spark"></div></div>
+      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-b)"></span><span data-en="B · Purchasing Power">B · Daya Beli</span></div><div class="mid num" id="vB">–</div><div class="delta" id="dB"></div><div id="sparkB" class="spark"></div></div>
+      <div class="card"><div class="label pill-tag"><span class="dot" style="background:var(--s-c)"></span><span data-en="C · Expectations">C · Ekspektasi</span></div><div class="mid num" id="vC">–</div><div class="delta" id="dC"></div><div id="sparkC" class="spark"></div></div>
     </div>
   </section>
 
   <!-- ======================= Indeks ======================= -->
   <section id="indeks">
     <div class="sec-h">
-      <div><h2>IRED dan tiga pilarnya</h2><div class="muted" id="idxNote">Versi utama ala The Conference Board · garis 100 = rata-rata 2019</div></div>
-      <div class="seg" role="group" aria-label="Rentang waktu" id="range"><button aria-pressed="false" data-m="12">1 th</button><button aria-pressed="false" data-m="36">3 th</button><button aria-pressed="true" data-m="0">Semua</button></div>
+      <div><h2 data-en="IRED and its three pillars">IRED dan tiga pilarnya</h2><div class="muted" id="idxNote"><span data-l="id">Versi utama ala The Conference Board · garis 100 = rata-rata 2019</span><span data-l="en">Main version following The Conference Board · line at 100 = 2019 average</span></div></div>
+      <div class="seg" role="group" aria-label="Rentang waktu" data-en-aria-label="Time range" id="range"><button aria-pressed="false" data-m="12" data-en="1 yr">1 th</button><button aria-pressed="false" data-m="36" data-en="3 yr">3 th</button><button aria-pressed="true" data-m="0" data-en="All">Semua</button></div>
     </div>
     <div class="card">
       <div class="legend" id="legMain"></div>
-      <div id="chartMain" class="chart" role="img" aria-label="Grafik garis IRED dan pilarnya"></div>
-      <details class="tv"><summary>Lihat sebagai tabel</summary><div class="tvwrap"><table id="tblMain"></table></div></details>
+      <div id="chartMain" class="chart" role="img" aria-label="Grafik garis IRED dan pilarnya" data-en-aria-label="Line chart of IRED and its pillars"></div>
+      <details class="tv"><summary data-en="View as table">Lihat sebagai tabel</summary><div class="tvwrap"><table id="tblMain"></table></div></details>
     </div>
   </section>
 
@@ -209,16 +210,16 @@ footer b{color:#fff}
   <section id="kontribusi">
     <div class="two">
       <div>
-        <div class="sec-h"><div><h2>Kontribusi bulan ini</h2><div class="muted">Sumbangan tiap komponen terhadap perubahan IRED (poin)</div></div></div>
+        <div class="sec-h"><div><h2 data-en="This month's contributions">Kontribusi bulan ini</h2><div class="muted" data-en="Contribution of each component to the change in IRED (points)">Sumbangan tiap komponen terhadap perubahan IRED (poin)</div></div></div>
         <div class="card">
-          <div id="chartContrib" class="chart" style="height:360px" role="img" aria-label="Kontribusi komponen terhadap perubahan IRED"></div>
-          <div class="legend" style="margin-top:4px"><span><span class="dot" style="background:var(--s-a)"></span>Pilar A</span><span><span class="dot" style="background:var(--s-b)"></span>Pilar B</span><span><span class="dot" style="background:var(--s-c)"></span>Pilar C</span></div>
+          <div id="chartContrib" class="chart" style="height:360px" role="img" aria-label="Kontribusi komponen terhadap perubahan IRED" data-en-aria-label="Component contributions to the change in IRED"></div>
+          <div class="legend" style="margin-top:4px"><span><span class="dot" style="background:var(--s-a)"></span><span data-en="Pillar A">Pilar A</span></span><span><span class="dot" style="background:var(--s-b)"></span><span data-en="Pillar B">Pilar B</span></span><span><span class="dot" style="background:var(--s-c)"></span><span data-en="Pillar C">Pilar C</span></span></div>
         </div>
       </div>
       <div id="proyeksi">
-        <div class="sec-h"><div><h2>Proyeksi 6 bulan</h2><div class="muted" id="projMeta">Keluaran model statistik sederhana, bukan prakiraan resmi INDEF</div></div></div>
+        <div class="sec-h"><div><h2 data-en="6-month projection">Proyeksi 6 bulan</h2><div class="muted" id="projMeta"><span data-l="id">Keluaran model statistik sederhana, bukan prakiraan resmi INDEF</span><span data-l="en">Output of a simple statistical model, not an official INDEF forecast</span></div></div></div>
         <div class="card">
-          <div id="chartProj" class="chart" style="height:360px" role="img" aria-label="Proyeksi 6 bulan dengan pita ketidakpastian"></div>
+          <div id="chartProj" class="chart" style="height:360px" role="img" aria-label="Proyeksi 6 bulan dengan pita ketidakpastian" data-en-aria-label="6-month projection with uncertainty band"></div>
           <div class="legend" style="margin-top:4px" id="legProj"></div>
         </div>
       </div>
@@ -227,28 +228,28 @@ footer b{color:#fff}
 
   <!-- ======================= Regional ======================= -->
   <section id="regional">
-    <div class="sec-h"><div><h2>Peta denyut regional: Nilai Tukar Petani</h2><div class="muted" id="ntpMeta">Memuat…</div></div><a href="jelajah.html#regional" class="muted" style="font-weight:600;color:var(--navy)">Peta lengkap provinsi dan kab/kota →</a></div>
+    <div class="sec-h"><div><h2 data-en="Regional pulse map: farmers' terms of trade (NTP)">Peta denyut regional: Nilai Tukar Petani</h2><div class="muted" id="ntpMeta"><span data-l="id">Memuat…</span><span data-l="en">Loading…</span></div></div><a href="jelajah.html#regional" class="muted" style="font-weight:600;color:var(--navy)" data-en="Full province and regency/city map →">Peta lengkap provinsi dan kab/kota →</a></div>
     <div class="two reg">
       <div class="card">
-        <div class="label">NTP gabungan per provinsi, <span id="ntpPeriode">–</span> (2018 = 100). Petak disusun mengikuti letak geografis, dari Aceh (kiri atas) sampai Papua (kanan).</div>
-        <div class="tilemap" id="tilemap" aria-label="Peta petak NTP per provinsi"></div>
-        <div class="ramp"><span id="rMin"></span><div class="bar" id="rBar"></div><span id="rMax"></span><span style="margin-left:8px">NTP > 100: harga yang diterima petani naik lebih cepat dari yang dibayar, dibanding 2018</span></div>
-        <details class="tv"><summary>Klaster provinsi (inflasi dan NTP 12 bulan terakhir)</summary><div class="tvwrap"><table id="tblKlaster"></table></div></details>
+        <div class="label"><span data-l="id">NTP gabungan per provinsi, </span><span data-l="en">Farmers' terms of trade (NTP), all subsectors, by province, </span><span id="ntpPeriode">–</span><span data-l="id"> (2018 = 100). Petak disusun mengikuti letak geografis, dari Aceh (kiri atas) sampai Papua (kanan).</span><span data-l="en"> (2018 = 100). Tiles follow geography, from Aceh (top left) to Papua (right).</span></div>
+        <div class="tilemap" id="tilemap" aria-label="Peta petak NTP per provinsi" data-en-aria-label="Tile map of NTP by province"></div>
+        <div class="ramp"><span id="rMin"></span><div class="bar" id="rBar"></div><span id="rMax"></span><span style="margin-left:8px" data-en="NTP > 100: prices received by farmers have risen faster than prices paid, relative to 2018">NTP > 100: harga yang diterima petani naik lebih cepat dari yang dibayar, dibanding 2018</span></div>
+        <details class="tv"><summary data-en="Provincial clusters (inflation and NTP, last 12 months)">Klaster provinsi (inflasi dan NTP 12 bulan terakhir)</summary><div class="tvwrap"><table id="tblKlaster"></table></div></details>
       </div>
       <div class="card">
-        <div class="label">Sebaran NTP antarprovinsi (konvergensi sigma, sd log)</div>
-        <div id="chartSigma" class="chart" style="height:300px" role="img" aria-label="Grafik garis sebaran NTP antarprovinsi"></div>
-        <p class="muted" style="margin:6px 0 0" id="betaNote">Karena semua provinsi berbasis 2018 = 100, sebaran menunjukkan perbedaan <i>perubahan</i>, bukan kesenjangan level.</p>
+        <div class="label" data-en="Dispersion of NTP across provinces (sigma convergence, sd of logs)">Sebaran NTP antarprovinsi (konvergensi sigma, sd log)</div>
+        <div id="chartSigma" class="chart" style="height:300px" role="img" aria-label="Grafik garis sebaran NTP antarprovinsi" data-en-aria-label="Line chart of NTP dispersion across provinces"></div>
+        <p class="muted" style="margin:6px 0 0" id="betaNote"><span data-l="id">Karena semua provinsi berbasis 2018 = 100, sebaran menunjukkan perbedaan <i>perubahan</i>, bukan kesenjangan level.</span><span data-l="en">Because all provinces are based on 2018 = 100, the dispersion shows differences in <i>changes</i>, not gaps in levels.</span></p>
       </div>
     </div>
   </section>
 
   <!-- ======================= Sumber data ======================= -->
   <section id="sumber">
-    <div class="sec-h"><div><h2>Sumber data</h2></div></div>
+    <div class="sec-h"><div><h2 data-en="Data sources">Sumber data</h2></div></div>
     <div class="card srcbox">
-      <p id="srcRingkas" style="margin:0">NADI menggabungkan data BPS, Bank Indonesia, OJK, Kemenkeu, satelit, IMF, Bank Dunia dan sumber lain. Angka baru tayang hanya lewat pull request yang disetujui analis.</p>
-      <a class="srclink" href="sumber.html">Lihat status sumber data lengkap</a>
+      <p id="srcRingkas" style="margin:0"><span data-l="id">NADI menggabungkan data BPS, Bank Indonesia, OJK, Kemenkeu, satelit, IMF, Bank Dunia dan sumber lain. Angka baru tayang hanya lewat pull request yang disetujui analis.</span><span data-l="en">NADI combines data from BPS, Bank Indonesia, OJK, the Ministry of Finance, satellites, the IMF, the World Bank and other sources. New figures are published only through a pull request approved by an analyst.</span></p>
+      <a class="srclink" href="sumber.html" data-en="See full data source status">Lihat status sumber data lengkap</a>
     </div>
   </section>
 </main>
@@ -256,8 +257,8 @@ footer b{color:#fff}
 <footer>
   <svg aria-hidden="true" viewBox="0 0 1400 40" preserveAspectRatio="none" style="position:absolute;left:0;right:0;top:0;width:100%;height:40px;opacity:.25"><path d="M0 20 H560 l10 -14 14 28 12 -20 9 6 H1400" fill="none" stroke="#FFFF00" stroke-width="1.5"/></svg>
   <div class="wrap">
-    <div><b>NADI</b> dikembangkan oleh Center of Macroeconomics and Finance, INDEF.<br>Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi. Batas wilayah: Indonesia514 (MIT).</div>
-    <div><a href="https://www.indef.or.id" style="color:#fff">indef.or.id</a> · <a href="jelajah.html" style="color:#fff">Jelajah Data</a> · <a href="sumber.html" style="color:#fff">Sumber Data</a></div>
+    <div><span data-l="id"><b>NADI</b> dikembangkan oleh Center of Macroeconomics and Finance, INDEF.<br>Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi. Batas wilayah: Indonesia514 (MIT).</span><span data-l="en"><b>NADI</b> is developed by the Center of Macroeconomics and Finance, INDEF.<br>Data processed by NADI–INDEF from their respective sources (listed with each indicator); rights to the data remain with the original publishers, and source data may be revised. Boundaries: Indonesia514 (MIT).</span></div>
+    <div><a href="https://www.indef.or.id" style="color:#fff">indef.or.id</a> · <a href="jelajah.html" style="color:#fff" data-en="Explore Data">Jelajah Data</a> · <a href="sumber.html" style="color:#fff" data-en="Data Sources">Sumber Data</a></div>
   </div>
 </footer>
 
@@ -268,10 +269,10 @@ const DATA = 'data/';
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const C = {ired: css('--s-ired'), A: css('--s-a'), B: css('--s-b'), C: css('--s-c'), ink: css('--ink'), ink2: css('--ink-2'), grid: css('--grid'), axis: css('--axis'), navy: css('--navy')};
 const PCOL = {A: C.A, B: C.B, C: C.C};
-const PNAMA = {A: 'A · Aktivitas Riil', B: 'B · Daya Beli', C: 'C · Ekspektasi'};
-const fmt = (v, d = 1) => v == null || v === '' || isNaN(v) ? '–' : Number(v).toLocaleString('id-ID', {minimumFractionDigits: d, maximumFractionDigits: d});
+const PNAMA = EN ? {A: 'A · Real Activity', B: 'B · Purchasing Power', C: 'C · Expectations'} : {A: 'A · Aktivitas Riil', B: 'B · Daya Beli', C: 'C · Ekspektasi'};
+const fmt = (v, d = 1) => v == null || v === '' || isNaN(v) ? '–' : Number(v).toLocaleString(LOC, {minimumFractionDigits: d, maximumFractionDigits: d});
 const num = v => v === '' || v == null ? null : +v;
-const BULAN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+// BULAN dari i18n.js; gen() menerjemahkan teks bentukan pipeline di JSON
 const lbl = ym => { const [y, m] = ym.split('-'); return m ? `${BULAN[+m - 1]} ${y}` : y; };
 const ECH = [];
 const mk = (id, opt) => { const c = echarts.init(document.getElementById(id), null, {renderer: 'svg'}); c.setOption(opt); ECH.push(c); return c; };
@@ -301,13 +302,13 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
 
   /* ---------- Banner status ---------- */
   const SIM = L?.status_rilis || null;   // selama ada: IRED = simulasi/placeholder, tidak untuk dikutip
+  const SIM_L = SIM && gen(SIM.label), SIM_T = SIM && gen(SIM.teks), NOQ = T('tidak untuk dikutip', 'not for citation');
   const WM = (pos = {left: 'center', top: '14%'}, px = 26) => SIM ? {graphic: [{type: 'text', ...pos, silent: true, z: 0,
-    style: {text: `${SIM.label.toUpperCase()} · TIDAK UNTUK DIKUTIP`, fill: 'rgba(25,75,128,.16)', font: `700 ${px}px Inter, sans-serif`}}]} : {};
-  if (!L) banner('Data belum diterbitkan', 'Angka IRED tayang setelah pull request pembaruan data disetujui analis. Sementara itu, lihat <a href="jelajah.html">Jelajah Data</a>.', 'warn');
-  else if (SIM) banner(`IRED ${SIM.label.toLowerCase()} · tidak untuk dikutip`, `${SIM.teks} Data ${lbl(L.periode)}, diperbarui ${L.dibuat.slice(0, 10)}. ${L.catatan ?? ''}` +
-    (L.peringatan?.length ? `<br>${L.peringatan.map(w => `⚠ ${w}`).join('<br>')}` : ''), 'warn');
-  else banner(`Data ${lbl(L.periode)}`, `diperbarui ${L.dibuat.slice(0, 10)} · ${L.metode_utama}. ${L.catatan ?? ''}` +
-    (L.peringatan?.length ? `<br>${L.peringatan.map(w => `⚠ ${w}`).join('<br>')}` : ''), L.peringatan?.length ? 'warn' : 'ok');
+    style: {text: `${SIM_L.toUpperCase()} · ${NOQ.toUpperCase()}`, fill: 'rgba(25,75,128,.16)', font: `700 ${px}px Inter, sans-serif`}}]} : {};
+  const warnHtml = L?.peringatan?.length ? `<br>${L.peringatan.map(w => `⚠ ${gen(w)}`).join('<br>')}` : '';
+  if (!L) banner(T('Data belum diterbitkan', 'Data not yet published'), T('Angka IRED tayang setelah pull request pembaruan data disetujui analis. Sementara itu, lihat <a href="jelajah.html">Jelajah Data</a>.', 'IRED figures appear once the data-update pull request is approved by an analyst. Meanwhile, see <a href="jelajah.html">Explore Data</a>.'), 'warn');
+  else if (SIM) banner(`IRED ${SIM_L.toLowerCase()} · ${NOQ}`, `${SIM_T} ${T('Data', 'Data for')} ${lbl(L.periode)}, ${T('diperbarui', 'updated')} ${L.dibuat.slice(0, 10)}. ${gen(L.catatan) ?? ''}` + warnHtml, 'warn');
+  else banner(`Data ${lbl(L.periode)}`, `${T('diperbarui', 'updated')} ${L.dibuat.slice(0, 10)} · ${gen(L.metode_utama)}. ${gen(L.catatan) ?? ''}` + warnHtml, L.peringatan?.length ? 'warn' : 'ok');
 
   /* ---------- Ringkasan ---------- */
   const hist = (H || []).filter(r => r.ired_cb !== '' || r.A || r.B || r.C).map(r => ({...r, date: r.date.slice(0, 7)}));
@@ -315,7 +316,7 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
   const has = k => hist.some(r => num(r[k]) != null);
   const dlt = (s) => { const v = s.filter(x => x != null); if (v.length < 2) return ''; const L1 = v.length - 1; const r = (x, k) => Math.round(x * 10 ** k) / 10 ** k + 0;
     const d = r(v[L1] - v[L1 - 1], 2), y = v.length > 12 ? r(v[L1] - v[L1 - 12], 1) : null;
-    return `<span class="${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲' : '▼'} ${fmt(Math.abs(d), 2)}</span> dari bulan lalu` + (y == null ? '' : ` · <span class="${y >= 0 ? 'up' : 'down'}">${y >= 0 ? '+' : '−'}${fmt(Math.abs(y), 1)}</span> yoy`); };
+    return `<span class="${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲' : '▼'} ${fmt(Math.abs(d), 2)}</span> ${T('dari bulan lalu', 'from last month')}` + (y == null ? '' : ` · <span class="${y >= 0 ? 'up' : 'down'}">${y >= 0 ? '+' : '−'}${fmt(Math.abs(y), 1)}</span> yoy`); };
   const spark = (id, s, colr) => { const v = s.slice(-24); if (!v.some(x => x != null)) return;
     mk(id, {animation: false, grid: {left: 0, right: 4, top: 4, bottom: 2}, xAxis: {type: 'category', show: false, data: hist.slice(-24).map(r => r.date)}, yAxis: {type: 'value', show: false, scale: true},
       tooltip: {...TT, trigger: 'axis', formatter: p => `${lbl(p[0].axisValue)}: <b>${fmt(p[0].value)}</b>`},
@@ -325,19 +326,19 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
     document.getElementById('metode').textContent = L.ired_dfm != null ? `· DFM ${fmt(L.ired_dfm)}` : '';
     document.getElementById('iredVal').textContent = fmt(L.ired);
     document.getElementById('iredDelta').innerHTML = dlt(col('ired_cb'));
-    if (SIM) document.querySelectorAll('#ringkas .card .label').forEach(el => el.insertAdjacentHTML('beforeend', `<span class="chip warn sim" title="${SIM.teks}">${SIM.label}</span>`));
-    document.getElementById('iredStatus').innerHTML = L.ired == null ? '' : SIM ? '<span class="chip warn">! Simulasi, tidak untuk dikutip</span>' : L.ired >= 100 ? '<span class="chip good">✓ Di atas rata-rata 2019</span>' : '<span class="chip crit">! Di bawah rata-rata 2019</span>';
+    if (SIM) document.querySelectorAll('#ringkas .card .label').forEach(el => el.insertAdjacentHTML('beforeend', `<span class="chip warn sim" title="${SIM_T}">${SIM_L}</span>`));
+    document.getElementById('iredStatus').innerHTML = L.ired == null ? '' : SIM ? `<span class="chip warn">! ${SIM_L}, ${NOQ}</span>` : L.ired >= 100 ? `<span class="chip good">${T('✓ Di atas rata-rata 2019', '✓ Above the 2019 average')}</span>` : `<span class="chip crit">${T('! Di bawah rata-rata 2019', '! Below the 2019 average')}</span>`;
     for (const p of ['A', 'B', 'C']) {
       const v = L.pilar?.[p]?.nilai;
-      document.getElementById('v' + p).innerHTML = v == null ? '<span class="muted" style="font:500 14px Inter">belum dihitung</span>' : fmt(v);
-      document.getElementById('d' + p).innerHTML = v == null ? '<span class="chip idle">menunggu data komponen</span>' : dlt(col(p));
+      document.getElementById('v' + p).innerHTML = v == null ? `<span class="muted" style="font:500 14px Inter">${T('belum dihitung', 'not yet computed')}</span>` : fmt(v);
+      document.getElementById('d' + p).innerHTML = v == null ? `<span class="chip idle">${T('menunggu data komponen', 'awaiting component data')}</span>` : dlt(col(p));
       spark('spark' + p, col(p), PCOL[p]);
     }
     spark('sparkI', col('ired_cb'), C.ired);
   }
 
   /* ---------- Grafik utama ---------- */
-  if (!hist.length || !has('ired_cb')) empty('chartMain', 'Riwayat IRED belum tersedia.');
+  if (!hist.length || !has('ired_cb')) empty('chartMain', T('Riwayat IRED belum tersedia.', 'IRED history is not yet available.'));
   else {
     const months = hist.map(r => r.date), N = months.length;
     const line = (name, data, colr, w, extra = {}) => ({name, type: 'line', data, showSymbol: false, symbolSize: 8, color: colr, lineStyle: {width: w, color: colr}, emphasis: {focus: 'series'}, connectNulls: false, ...extra});
@@ -347,56 +348,57 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
     const covid = months.includes('2020-03');
     series.push(line('IRED', col('ired_cb'), C.ired, 3, {endLabel: {show: true, formatter: p => `IRED ${fmt(p.value)}`, color: C.ink, fontSize: 11, fontWeight: 600},
       markLine: {silent: true, symbol: 'none', label: {formatter: '2019 = 100', color: C.ink2, fontSize: 10, position: 'insideMiddleBottom'}, lineStyle: {color: C.ink2, type: 'solid', width: 1, opacity: .5}, data: [{yAxis: 100}]},
-      markArea: covid ? {silent: true, itemStyle: {color: 'rgba(11,59,140,.05)'}, label: {color: C.ink2, fontSize: 10, position: 'insideTop'}, data: [[{name: 'Pandemi', xAxis: '2020-03'}, {xAxis: months.includes('2021-09') ? '2021-09' : months.at(-1)}]]} : undefined}));
+      markArea: covid ? {silent: true, itemStyle: {color: 'rgba(11,59,140,.05)'}, label: {color: C.ink2, fontSize: 10, position: 'insideTop'}, data: [[{name: T('Pandemi', 'Pandemic'), xAxis: '2020-03'}, {xAxis: months.includes('2021-09') ? '2021-09' : months.at(-1)}]]} : undefined}));
     leg.unshift(`<span><i style="background:${C.ired};height:3px"></i>IRED</span>`);
     document.getElementById('legMain').innerHTML = leg.join('');
-    if (!['A', 'C'].every(has)) document.getElementById('idxNote').innerHTML += ' · <b>pilar yang belum punya data tidak digambar</b>';
+    if (!['A', 'C'].every(has)) document.getElementById('idxNote').innerHTML += ` · <b>${T('pilar yang belum punya data tidak digambar', 'pillars without data are not drawn')}</b>`;
     const main = mk('chartMain', {grid: {left: 44, right: 84, top: 18, bottom: 30},
       tooltip: {...TT, trigger: 'axis', axisPointer: {type: 'line', lineStyle: {color: C.axis}}, formatter: ps => `<b>${lbl(ps[0].axisValue)}</b><br>` + ps.filter(p => p.value != null).map(p => `<span class="dot" style="background:${p.color};margin-right:6px"></span>${p.seriesName}: <b>${fmt(p.value)}</b>`).join('<br>')},
       xAxis: {type: 'category', data: months, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => v.endsWith('-01') ? v.slice(0, 4) : '', interval: 0}},
       yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}}, series, dataZoom: [{type: 'inside', zoomOnMouseWheel: false, moveOnMouseMove: false}], ...WM()});
-    if (SIM) { document.getElementById('idxNote').innerHTML += ` · <b>${SIM.label.toLowerCase()}, tidak untuk dikutip</b>`; document.getElementById('chartMain').setAttribute('aria-label', `Grafik garis IRED dan pilarnya (${SIM.label.toLowerCase()}, tidak untuk dikutip)`); }
+    if (SIM) { document.getElementById('idxNote').innerHTML += ` · <b>${SIM_L.toLowerCase()}, ${NOQ}</b>`; document.getElementById('chartMain').setAttribute('aria-label', `${T('Grafik garis IRED dan pilarnya', 'Line chart of IRED and its pillars')} (${SIM_L.toLowerCase()}, ${NOQ})`); }
     document.querySelectorAll('#range button').forEach(b => b.onclick = () => {
       document.querySelectorAll('#range button').forEach(x => x.setAttribute('aria-pressed', x === b));
       const m = +b.dataset.m; main.dispatchAction({type: 'dataZoom', startValue: m ? months[Math.max(0, N - m)] : months[0], endValue: months[N - 1]}); });
     const cols = ['ired_cb', 'ired_dfm', 'A', 'B', 'C'].filter(has), nm = {ired_cb: 'IRED', ired_dfm: 'IRED (DFM)', A: 'A', B: 'B', C: 'C'};
-    document.getElementById('tblMain').innerHTML = (SIM ? `<caption style="text-align:left;padding:6px 0;font-weight:600">${SIM.label}: tidak untuk dikutip</caption>` : '') + `<thead><tr><th>Bulan</th>${cols.map(c => `<th class="r">${nm[c]}</th>`).join('')}</tr></thead><tbody>` +
+    document.getElementById('tblMain').innerHTML = (SIM ? `<caption style="text-align:left;padding:6px 0;font-weight:600">${SIM_L}: ${NOQ}</caption>` : '') + `<thead><tr><th>${T('Bulan', 'Month')}</th>${cols.map(c => `<th class="r">${nm[c]}</th>`).join('')}</tr></thead><tbody>` +
       [...hist].reverse().map(r => `<tr><td>${lbl(r.date)}</td>${cols.map(c => `<td class="r num">${fmt(num(r[c]))}</td>`).join('')}</tr>`).join('') + '</tbody>';
   }
 
   /* ---------- Kontribusi ---------- */
   const KOMP = (L?.komponen || []).filter(k => k.kontribusi_bulan_ini != null).sort((a, b) => a.kontribusi_bulan_ini - b.kontribusi_bulan_ini);
-  if (!KOMP.length) empty('chartContrib', 'Kontribusi komponen belum tersedia.');
+  const nmK = k => (EN && IND?.find(i => i.kode === k.id)?.nama_en) || k.nama;
+  if (!KOMP.length) empty('chartContrib', T('Kontribusi komponen belum tersedia.', 'Component contributions are not yet available.'));
   else mk('chartContrib', {grid: {left: 8, right: 52, top: 8, bottom: 24, containLabel: true},
-    tooltip: {...TT, trigger: 'item', formatter: p => `${p.name}<br>Pilar ${KOMP[p.dataIndex].pilar} · <b>${p.value > 0 ? '+' : ''}${fmt(p.value, 2)}</b> poin`},
+    tooltip: {...TT, trigger: 'item', formatter: p => `${p.name}<br>${T('Pilar', 'Pillar')} ${KOMP[p.dataIndex].pilar} · <b>${p.value > 0 ? '+' : ''}${fmt(p.value, 2)}</b> ${T('poin', 'points')}`},
     xAxis: {type: 'value', ...AX, axisLabel: {...AX.axisLabel, formatter: v => (v > 0 ? '+' : '') + fmt(v, 1)}},
-    yAxis: {type: 'category', data: KOMP.map(k => k.nama), ...AX, splitLine: {show: false}, axisLine: {show: false}, axisLabel: {color: C.ink, fontSize: 11, width: 200, overflow: 'truncate'}},
+    yAxis: {type: 'category', data: KOMP.map(nmK), ...AX, splitLine: {show: false}, axisLine: {show: false}, axisLabel: {color: C.ink, fontSize: 11, width: 200, overflow: 'truncate'}},
     series: [{type: 'bar', barWidth: 14, data: KOMP.map(k => ({value: k.kontribusi_bulan_ini, itemStyle: {color: PCOL[k.pilar], borderRadius: k.kontribusi_bulan_ini >= 0 ? [0, 4, 4, 0] : [4, 0, 0, 4]}})),
       label: {show: true, position: 'right', color: C.ink, fontSize: 11, formatter: p => (p.value > 0 ? '+' : '') + fmt(p.value, 2)},
       markLine: {silent: true, symbol: 'none', label: {show: false}, lineStyle: {color: C.ink2, type: 'solid', width: 1}, data: [{xAxis: 0}]}}], ...WM({right: 12, bottom: 40}, 15)});
 
   /* ---------- Proyeksi ---------- */
-  if (!P?.length || !hist.length) empty('chartProj', 'Proyeksi belum dihitung.');
+  if (!P?.length || !hist.length) empty('chartProj', T('Proyeksi belum dihitung.', 'The projection has not been computed yet.'));
   else {
     const SIMP = PM?.status_rilis || SIM;
-    if (PM) document.getElementById('projMeta').innerHTML = (SIMP ? `<b>${SIMP.label}, tidak untuk dikutip.</b> ` : '') + `${PM.model}; pita ${PM.pita}${PM.metode_pita ? ` (${PM.metode_pita})` : ''}. ${PM.catatan}`;
+    if (PM) document.getElementById('projMeta').innerHTML = (SIMP ? `<b>${gen(SIMP.label)}, ${NOQ}.</b> ` : '') + `${gen(PM.model)}; ${T('pita', 'band')} ${PM.pita}${PM.metode_pita ? ` (${gen(PM.metode_pita)})` : ''}. ${gen(PM.catatan)}`;
     const pil = [...new Set(P.map(r => r.pilar))], target = pil.includes('ired') ? 'ired' : pil[0];
     const key = target === 'ired' ? 'ired_cb' : target, colr = target === 'ired' ? C.ired : PCOL[target] || C.ired;
     const name = target === 'ired' ? 'IRED' : PNAMA[target] || target;
     const past = hist.filter(r => num(r[key]) != null).slice(-24), f = P.filter(r => r.pilar === target);
     const xs = [...past.map(r => r.date), ...f.map(r => r.date.slice(0, 7))], H0 = past.length, last = num(past.at(-1)[key]);
     const pad = Array(H0 - 1).fill(null), lo = f.map(r => +r.batas_bawah), hi = f.map(r => +r.batas_atas), fc = f.map(r => +r.proyeksi);
-    document.getElementById('legProj').innerHTML = `<span><i style="background:${colr};height:3px"></i>${name}</span><span><i style="height:0;border-top:2px dashed ${colr}"></i>Proyeksi</span><span><i style="background:${colr}2e;height:10px"></i>Pita ${PM?.pita ?? ''}</span>`;
+    document.getElementById('legProj').innerHTML = `<span><i style="background:${colr};height:3px"></i>${name}</span><span><i style="height:0;border-top:2px dashed ${colr}"></i>${T('Proyeksi', 'Projection')}</span><span><i style="background:${colr}2e;height:10px"></i>${T('Pita', 'Band')} ${PM?.pita ?? ''}</span>`;
     mk('chartProj', {grid: {left: 44, right: 64, top: 18, bottom: 30},
       tooltip: {...TT, trigger: 'axis', formatter: ps => { const i = ps[0].dataIndex - H0; const head = `<b>${lbl(ps[0].axisValue)}</b><br>`;
-        return i < 0 ? head + `${name}: <b>${fmt(num(past[i + H0][key]))}</b>` : head + `Proyeksi: <b>${fmt(fc[i])}</b><br><span style="color:${C.ink2}">pita: ${fmt(lo[i])} – ${fmt(hi[i])}</span>`; }},
+        return i < 0 ? head + `${name}: <b>${fmt(num(past[i + H0][key]))}</b>` : head + `${T('Proyeksi', 'Projection')}: <b>${fmt(fc[i])}</b><br><span style="color:${C.ink2}">${T('pita', 'band')}: ${fmt(lo[i])} – ${fmt(hi[i])}</span>`; }},
       xAxis: {type: 'category', data: xs, ...AX, splitLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => +v.slice(5) % 6 === 1 ? lbl(v) : '', interval: 0}},
       yAxis: {type: 'value', scale: true, ...AX, axisLine: {show: false}},
       series: [
         {type: 'line', stack: 'pita', data: [...pad, last, ...lo], lineStyle: {opacity: 0}, showSymbol: false, silent: true, tooltip: {show: false}},
         {type: 'line', stack: 'pita', data: [...pad, 0, ...hi.map((v, i) => +(v - lo[i]).toFixed(3))], lineStyle: {opacity: 0}, showSymbol: false, silent: true, areaStyle: {color: colr + '2e'}},
         {name, type: 'line', data: [...past.map(r => num(r[key])), ...Array(f.length).fill(null)], showSymbol: false, lineStyle: {width: 3, color: colr}, itemStyle: {color: colr}},
-        {name: 'Proyeksi', type: 'line', data: [...pad, last, ...fc], showSymbol: false, lineStyle: {width: 2, type: [6, 4], color: colr}, itemStyle: {color: colr},
+        {name: T('Proyeksi', 'Projection'), type: 'line', data: [...pad, last, ...fc], showSymbol: false, lineStyle: {width: 2, type: [6, 4], color: colr}, itemStyle: {color: colr},
           endLabel: {show: true, formatter: p => fmt(p.value), color: C.ink, fontSize: 11, fontWeight: 600},
           markLine: {silent: true, symbol: 'none', label: {formatter: 'nowcast', color: C.ink2, fontSize: 10}, lineStyle: {color: C.axis, type: 'solid'}, data: [{xAxis: past.at(-1).date}]}}], ...WM({left: 56, top: 26}, 15)});
   }
@@ -408,12 +410,12 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
   const SING = Object.fromEntries((PROV || []).map(p => [p.kode, p.singkatan]));
   const tip = document.getElementById('tip');
   const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = Math.min(e.clientX + 14, innerWidth - 200) + 'px'; tip.style.top = (e.clientY + 14) + 'px'; };
-  if (!NTP?.length) { document.getElementById('ntpMeta').textContent = 'Data NTP provinsi belum diterbitkan.'; empty('tilemap', 'Belum ada data.'); }
+  if (!NTP?.length) { document.getElementById('ntpMeta').textContent = T('Data NTP provinsi belum diterbitkan.', 'Provincial NTP data have not been published yet.'); empty('tilemap', T('Belum ada data.', 'No data yet.')); }
   else {
     const key = r => `${r.tahun}-${String(r.bulan).padStart(2, '0')}`;
     const per = NTP.map(key).sort().at(-1), prevY = `${+per.slice(0, 4) - 1}${per.slice(4)}`;
     const cur = NTP.filter(r => key(r) === per), old = Object.fromEntries(NTP.filter(r => key(r) === prevY).map(r => [r.kode_wilayah, +r.nilai]));
-    document.getElementById('ntpMeta').textContent = `Sumber: ${cur[0].sumber}.`;
+    document.getElementById('ntpMeta').textContent = `${T('Sumber', 'Source')}: ${cur[0].sumber}.`;
     document.getElementById('ntpPeriode').textContent = lbl(per);
     const vals = cur.map(r => +r.nilai), lo = Math.floor(Math.min(...vals) / 10) * 10, hi = Math.ceil(Math.max(...vals) / 10) * 10;
     const step = v => Math.min(RAMP.length - 1, Math.floor((v - lo) / (hi - lo) * RAMP.length));
@@ -425,15 +427,15 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
       t.className = 'tile'; t.tabIndex = 0; t.textContent = SING[r.kode_wilayah] || r.kode_wilayah;
       t.style.gridColumn = pos[0] + 1; t.style.gridRow = pos[1] + 1; t.style.background = RAMP[s]; t.style.color = s >= 3 ? '#fff' : '#0b2148';
       t.setAttribute('aria-label', `${r.nama_wilayah}: NTP ${fmt(v, 2)}`);
-      const html = `<b>${r.nama_wilayah}</b><br>NTP: <b class="num">${fmt(v, 2)}</b>` + (yoy == null ? '' : `<br><span style="color:${C.ink2}">${yoy >= 0 ? '▲' : '▼'} ${fmt(Math.abs(yoy), 2)}% dibanding setahun lalu</span>`);
+      const html = `<b>${r.nama_wilayah}</b><br>NTP: <b class="num">${fmt(v, 2)}</b>` + (yoy == null ? '' : `<br><span style="color:${C.ink2}">${yoy >= 0 ? '▲' : '▼'} ${fmt(Math.abs(yoy), 2)}% ${T('dibanding setahun lalu', 'vs a year earlier')}</span>`);
       t.onmousemove = e => showTip(e, html); t.onmouseleave = () => tip.style.opacity = 0;
       t.onfocus = () => { const b = t.getBoundingClientRect(); showTip({clientX: b.right, clientY: b.bottom}, html); }; t.onblur = () => tip.style.opacity = 0;
       tm.appendChild(t); }
   }
-  if (K?.length) document.getElementById('tblKlaster').innerHTML = '<thead><tr><th>Provinsi</th><th class="r">Inflasi yoy (rata-rata 12 bln)</th><th class="r">NTP (rata-rata 12 bln)</th><th class="r">Klaster</th></tr></thead><tbody>' +
+  if (K?.length) document.getElementById('tblKlaster').innerHTML = `<thead><tr><th>${T('Provinsi', 'Province')}</th><th class="r">${T('Inflasi yoy (rata-rata 12 bln)', 'Inflation y-on-y (12-month average)')}</th><th class="r">${T('NTP (rata-rata 12 bln)', 'NTP (12-month average)')}</th><th class="r">${T('Klaster', 'Cluster')}</th></tr></thead><tbody>` +
     [...K].sort((a, b) => a.klaster - b.klaster || a.provinsi.localeCompare(b.provinsi)).map(r => `<tr><td>${r.provinsi}</td><td class="r num">${fmt(r.inflasi_yoy_12b, 2)}</td><td class="r num">${fmt(r.ntp_12b, 1)}</td><td class="r">${r.klaster}</td></tr>`).join('') + '</tbody>';
-  else document.getElementById('tblKlaster').innerHTML = '<tbody><tr><td class="muted">Klaster belum dihitung.</td></tr></tbody>';
-  if (!S?.length) empty('chartSigma', 'Analisis konvergensi belum dihitung.');
+  else document.getElementById('tblKlaster').innerHTML = `<tbody><tr><td class="muted">${T('Klaster belum dihitung.', 'Clusters have not been computed yet.')}</td></tr></tbody>`;
+  if (!S?.length) empty('chartSigma', T('Analisis konvergensi belum dihitung.', 'The convergence analysis has not been computed yet.'));
   else {
     mk('chartSigma', {grid: {left: 44, right: 54, top: 18, bottom: 30},
       tooltip: {...TT, trigger: 'axis', formatter: ps => `<b>${lbl(ps[0].axisValue)}</b><br>sd log NTP: <b>${fmt(ps[0].value, 3)}</b>`},
@@ -441,13 +443,15 @@ const banner = (title, html, tone = 'info') => { const b = document.getElementBy
       yAxis: {type: 'value', ...AX, axisLine: {show: false}, axisLabel: {...AX.axisLabel, formatter: v => fmt(v, 2)}},
       series: [{type: 'line', data: S.map(r => +r.sd_log_ntp), showSymbol: false, lineStyle: {width: 2.5, color: C.navy}, itemStyle: {color: C.navy}, areaStyle: {color: 'rgba(11,59,140,.07)'},
         endLabel: {show: true, formatter: p => fmt(p.value, 3), color: C.ink, fontSize: 11, fontWeight: 600}}]});
-    if (B?.beta) document.getElementById('betaNote').innerHTML = `Konvergensi beta ${B.beta.periode} (${B.beta.n_provinsi} provinsi): koefisien ${fmt(B.beta.koefisien, 2)}, p = ${fmt(B.beta.p_value, 3)}, artinya <b>${B.beta.tafsir}</b>. Karena semua provinsi berbasis 2018 = 100, ini menunjukkan perbedaan <i>perubahan</i>, bukan kesenjangan level.`;
+    if (B?.beta) document.getElementById('betaNote').innerHTML = T(`Konvergensi beta ${B.beta.periode} (${B.beta.n_provinsi} provinsi): koefisien ${fmt(B.beta.koefisien, 2)}, p = ${fmt(B.beta.p_value, 3)}, artinya <b>${B.beta.tafsir}</b>. Karena semua provinsi berbasis 2018 = 100, ini menunjukkan perbedaan <i>perubahan</i>, bukan kesenjangan level.`,
+      `Beta convergence ${B.beta.periode} (${B.beta.n_provinsi} provinces): coefficient ${fmt(B.beta.koefisien, 2)}, p = ${fmt(B.beta.p_value, 3)}, meaning <b>${gen(B.beta.tafsir)}</b>. Because all provinces are based on 2018 = 100, this shows differences in <i>changes</i>, not gaps in levels.`);
   }
 
   /* ---------- Sumber data: ringkasan saja, rincian di sumber.html ---------- */
   if (IND?.length) {
     const n = IND.filter(i => i.tersedia === 'ya').length, ired = IND.filter(i => /^[ABC] ·/.test(i.pilar)), ok = ired.filter(i => i.tersedia === 'ya').length;
-    document.getElementById('srcRingkas').innerHTML = `NADI menggabungkan data BPS, Bank Indonesia, OJK, Kemenkeu, satelit, IMF, Bank Dunia dan sumber lain. <b>${n} dari ${IND.length}</b> indikator sudah tayang; komponen IRED yang berisi data <b>${ok} dari ${ired.length}</b>. Angka baru tayang hanya lewat pull request yang disetujui analis.`;
+    document.getElementById('srcRingkas').innerHTML = T(`NADI menggabungkan data BPS, Bank Indonesia, OJK, Kemenkeu, satelit, IMF, Bank Dunia dan sumber lain. <b>${n} dari ${IND.length}</b> indikator sudah tayang; komponen IRED yang berisi data <b>${ok} dari ${ired.length}</b>. Angka baru tayang hanya lewat pull request yang disetujui analis.`,
+      `NADI combines data from BPS, Bank Indonesia, OJK, the Ministry of Finance, satellites, the IMF, the World Bank and other sources. <b>${n} of ${IND.length}</b> indicators are published; IRED components with data: <b>${ok} of ${ired.length}</b>. New figures are published only through a pull request approved by an analyst.`);
   }
 })();
 </script>

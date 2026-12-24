@@ -31,6 +31,7 @@ site/data/
 | `status` | Status jalur sumber di `config/sources.yaml`: `siap`, `perlu_id`, `perlu_akses`, `manual` |
 | `pangea` | Untuk harga komoditas: kode seri yang sama di PANGEA (tautan `#harga-dunia/<kode>`) |
 | `padanan` | Untuk indikator regional: kode indikator nasional pembandingnya (mis. `tpt_provinsi` → `tpt_nasional`) |
+| `nama_en`, `kelompok_en`, `pilar_en`, `satuan_en`, `frekuensi_en`, `sumber_en`, `catatan_en` | Terjemahan bahasa Inggris dari kolom berpadanan, untuk tampilan EN situs (`?lang=en`); dari `config/terjemahan_en.yaml`. Kosong atau sama dengan teks asli bila belum diterjemahkan. Kolom `sumber` dan `catatan` di `nilai/<kode>.csv` tetap berbahasa Indonesia |
 
 ## `nilai/<kode>.csv`
 

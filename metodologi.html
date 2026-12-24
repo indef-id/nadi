@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-title-en="Methodology – NADI | INDEF">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Metodologi – NADI | INDEF</title>
 <meta name="robots" content="noindex">
+<script src="i18n.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -126,37 +127,37 @@ article li{margin:3px 0}
     <div class="top">
       <a class="brand" href="./"><div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.6" fill="#FFFF00" stroke="#0B3B8C" stroke-width="1"/></svg></div>
         <div><div class="t1">NADI</div><div class="t2">Center of Macroeconomics and Finance · INDEF</div></div></a>
-      <nav class="main" aria-label="Navigasi utama"><a href="./">Ringkasan IRED</a><a href="jelajah.html">Jelajah Data</a><a href="sumber.html">Sumber Data</a><a href="metodologi.html" aria-current="page">Metodologi</a></nav>
+      <nav class="main" data-nav aria-label="Navigasi utama" data-en-aria-label="Main navigation"><a href="./" data-en="IRED Summary">Ringkasan IRED</a><a href="jelajah.html" data-en="Explore Data">Jelajah Data</a><a href="sumber.html" data-en="Data Sources">Sumber Data</a><a href="metodologi.html" aria-current="page" data-en="Methodology">Metodologi</a></nav>
     </div>
-    <div class="headline" style="padding-bottom:40px"><h1>Metodologi IRED</h1><p>Bagaimana Indeks Realitas Ekonomi dan Daya Beli dihitung: data, praproses, dua versi indeks, penggabungan pilar, proyeksi, analisis spasial, dan tata kelola rilis.</p></div>
+    <div class="headline" style="padding-bottom:40px"><h1 data-en="IRED Methodology">Metodologi IRED</h1><p data-en="How the Economic Reality and Purchasing Power Index is computed: data, preprocessing, two index versions, combining the pillars, projection, spatial analysis and release governance.">Bagaimana Indeks Realitas Ekonomi dan Daya Beli dihitung: data, praproses, dua versi indeks, penggabungan pilar, proyeksi, analisis spasial, dan tata kelola rilis.</p></div>
   </div>
 </header>
 
 <main class="wrap">
   <div class="doc">
-    <nav class="toc" aria-label="Daftar isi">
-      <h3>Daftar isi</h3>
-      <a href="#ringkas">1. Ringkasan</a>
-      <a href="#kerangka">2. Kerangka tiga pilar</a>
-      <a href="#komponen">3. Komponen</a>
-      <a href="#alur">4. Alur perhitungan</a>
-      <a href="#praproses">5. Praproses</a>
-      <a href="#cb">6. Versi transparan</a>
-      <a href="#dfm">7. Versi DFM</a>
-      <a href="#komposit">8. Komposit IRED</a>
-      <a href="#analisis">9. Proyeksi dan spasial</a>
-      <a href="#tatakelola">10. Data dan tata kelola</a>
-      <a href="#jadwal">11. Jadwal dan revisi</a>
-      <a href="#batas">12. Keterbatasan</a>
-      <a href="#rujukan">13. Rujukan</a>
+    <nav class="toc" aria-label="Daftar isi" data-en-aria-label="Contents">
+      <h3 data-en="Contents">Daftar isi</h3>
+      <a href="#ringkas" data-en-href="#ringkas-en" data-en="1. Summary">1. Ringkasan</a>
+      <a href="#kerangka" data-en-href="#kerangka-en" data-en="2. Three-pillar framework">2. Kerangka tiga pilar</a>
+      <a href="#komponen" data-en-href="#komponen-en" data-en="3. Components">3. Komponen</a>
+      <a href="#alur" data-en-href="#alur-en" data-en="4. Calculation flow">4. Alur perhitungan</a>
+      <a href="#praproses" data-en-href="#praproses-en" data-en="5. Preprocessing">5. Praproses</a>
+      <a href="#cb" data-en-href="#cb-en" data-en="6. Transparent version">6. Versi transparan</a>
+      <a href="#dfm" data-en-href="#dfm-en" data-en="7. DFM version">7. Versi DFM</a>
+      <a href="#komposit" data-en-href="#komposit-en" data-en="8. IRED composite">8. Komposit IRED</a>
+      <a href="#analisis" data-en-href="#analisis-en" data-en="9. Projection and spatial">9. Proyeksi dan spasial</a>
+      <a href="#tatakelola" data-en-href="#tatakelola-en" data-en="10. Data and governance">10. Data dan tata kelola</a>
+      <a href="#jadwal" data-en-href="#jadwal-en" data-en="11. Schedule and revisions">11. Jadwal dan revisi</a>
+      <a href="#batas" data-en-href="#batas-en" data-en="12. Limitations">12. Keterbatasan</a>
+      <a href="#rujukan" data-en-href="#rujukan-en" data-en="13. References">13. Rujukan</a>
     </nav>
 
-    <article>
+    <article data-l="id">
       <section id="ringkas">
         <h2><span class="no">1</span>Ringkasan</h2>
         <p><b>IRED (Indeks Realitas Ekonomi dan Daya Beli)</b> adalah indeks bulanan yang memantau kondisi ekonomi rumah tangga Indonesia. Indeks ini memisahkan ramainya <b>aktivitas</b> dari kemampuan <b>belanja</b> rumah tangga, lalu menambahkan <b>ekspektasi</b> ke depan. Keduanya bisa bergerak tidak searah, dan divergensi itu adalah sinyal kebijakan yang paling penting.</p>
         <p>Semua indeks dinormalisasi sehingga <b>rata-rata 2019 = 100</b>. Nilai di atas 100 berarti kondisi lebih baik daripada rata-rata 2019; kenaikan dari bulan ke bulan berarti membaik. Metodologi mengikuti <i>Concept Note IRED Draft v0.1</i> (INDEF, Desember 2026). Bobot pilar masih usulan dan akan ditetapkan setelah validasi.</p>
-        <div class="note" id="statusNote">Memuat status data…</div>
+        <div class="note statusNote">Memuat status data…</div>
       </section>
 
       <section id="kerangka">
@@ -168,14 +169,14 @@ article li{margin:3px 0}
         </ul>
         <p>Pilar A dan B membentuk sub-indeks <b>Kondisi Saat Ini</b>; Pilar C menjadi sub-indeks <b>Ekspektasi</b>:</p>
         <div class="eq" id="eqKomposit"><span class="tag2">(1)</span><var>K</var><sub>t</sub> = <var>α</var>·<var>A</var><sub>t</sub> + (1 − <var>α</var>)·<var>B</var><sub>t</sub><br><var>IRED</var><sub>t</sub> = <var>ω</var>·<var>K</var><sub>t</sub> + (1 − <var>ω</var>)·<var>C</var><sub>t</sub></div>
-        <p id="bobotTeks">Dengan bobot usulan <var>α</var> = 0,5 dan <var>ω</var> = 0,6, bobot efektif tiap pilar dalam IRED adalah:</p>
-        <div class="wbar" id="wbar" role="img" aria-label="Bobot efektif pilar"></div>
+        <p class="bobotTeks">Dengan bobot usulan <var>α</var> = 0,5 dan <var>ω</var> = 0,6, bobot efektif tiap pilar dalam IRED adalah:</p>
+        <div class="wbar" role="img" aria-label="Bobot efektif pilar"></div>
       </section>
 
       <section id="komponen">
         <h2><span class="no">3</span>Komponen</h2>
         <p>Daftar di bawah dibaca langsung dari konfigurasi indeks (<code>config/ired_spec.yaml</code>), jadi selalu sama dengan yang dihitung pipeline. <b>Arah</b> menunjukkan apakah kenaikan komponen berarti membaik (↑) atau memburuk (↓); komponen ber-arah ↓ dikalikan −1 sebelum digabung. Komponen <b>MVP</b> adalah set minimum untuk rilis perdana.</p>
-        <div class="tblwrap"><table id="tKomp"><tbody><tr><td class="muted">Memuat…</td></tr></tbody></table></div>
+        <div class="tblwrap"><table class="tKomp"><tbody><tr><td class="muted">Memuat…</td></tr></tbody></table></div>
         <p class="muted">Selain komponen, NADI menerbitkan indikator <b>pendukung</b> (misalnya inflasi provinsi dan kab/kota, NTP provinsi, kemiskinan, pengangguran, harga komoditas dunia) di <a href="jelajah.html">Jelajah Data</a>. Indikator pendukung tidak masuk perhitungan IRED. Konsumsi rumah tangga dalam PDB (triwulanan) dipakai sebagai target validasi dan sebagai seri triwulanan di versi DFM.</p>
       </section>
 
@@ -214,7 +215,7 @@ article li{margin:3px 0}
         <div class="eq"><span class="tag2">(3)</span><var>w</var><sub><var>i</var></sub> = (1/<var>σ</var><sub><var>i</var></sub>) / Σ<sub><var>j</var>∈<var>p</var></sub> (1/<var>σ</var><sub><var>j</var></sub>)</div>
         <p>dengan <var>σ</var><sub><var>i</var></sub> simpangan baku <var>r</var><sub><var>i</var></sub> sejak Januari 2018. Bila sebuah komponen belum rilis pada bulan <var>t</var>, bobotnya dibagi ulang di antara komponen pilar yang sudah tersedia. Perubahan pilar <var>p</var> dan levelnya:</p>
         <div class="eq"><span class="tag2">(4)</span><var>c</var><sub><var>p</var>,<var>t</var></sub> = Σ<sub><var>i</var>∈<var>p</var></sub> <var>w</var><sub><var>i</var>,<var>t</var></sub> · <var>d</var><sub><var>i</var></sub> · <var>r</var><sub><var>i</var>,<var>t</var></sub><br><var>I</var><sub><var>p</var>,<var>t</var></sub> = <var>I</var><sub><var>p</var>,<var>t</var>−1</sub> · (200 + <var>c</var><sub><var>p</var>,<var>t</var></sub>) / (200 − <var>c</var><sub><var>p</var>,<var>t</var></sub>),&nbsp;&nbsp;<var>I</var><sub><var>p</var>,0</sub> = 100</div>
-        <p>dengan <var>d</var><sub><var>i</var></sub> ∈ {+1, −1} arah komponen. Level pilar lalu dibagi rata-ratanya selama 2019 dan dikali 100. Suku <var>w</var><sub><var>i</var>,<var>t</var></sub>·<var>d</var><sub><var>i</var></sub>·<var>r</var><sub><var>i</var>,<var>t</var></sub> adalah <b>kontribusi</b> komponen terhadap perubahan pilar, yang ditampilkan di Ringkasan IRED. Sebuah pilar dihitung pada bulan <var>t</var> bila minimal <span id="minKomp">1</span> komponennya tersedia.</p>
+        <p>dengan <var>d</var><sub><var>i</var></sub> ∈ {+1, −1} arah komponen. Level pilar lalu dibagi rata-ratanya selama 2019 dan dikali 100. Suku <var>w</var><sub><var>i</var>,<var>t</var></sub>·<var>d</var><sub><var>i</var></sub>·<var>r</var><sub><var>i</var>,<var>t</var></sub> adalah <b>kontribusi</b> komponen terhadap perubahan pilar, yang ditampilkan di Ringkasan IRED. Sebuah pilar dihitung pada bulan <var>t</var> bila minimal <span class="minKomp">1</span> komponennya tersedia.</p>
       </section>
 
       <section id="dfm">
@@ -299,18 +300,170 @@ article li{margin:3px 0}
         <p class="muted">Kode pipeline, konfigurasi bobot dan katalog sumber ada di repositori NADI. Pertanyaan metodologi: Center of Macroeconomics and Finance, INDEF.</p>
       </section>
     </article>
+    <article data-l="en" lang="en">
+      <section id="ringkas-en">
+        <h2><span class="no">1</span>Summary</h2>
+        <p><b>IRED (Indeks Realitas Ekonomi dan Daya Beli, the Economic Reality and Purchasing Power Index)</b> is a monthly index that tracks the economic conditions of Indonesian households. It separates how busy economic <b>activity</b> is from households' ability to <b>spend</b>, and adds forward-looking <b>expectations</b>. The two can move in different directions, and that divergence is the most important policy signal.</p>
+        <p>All indices are normalised so that the <b>2019 average = 100</b>. A value above 100 means conditions are better than the 2019 average; a month-on-month rise means improvement. The methodology follows the <i>IRED Concept Note Draft v0.1</i> (INDEF, December 2026). The pillar weights are still proposals and will be set after validation.</p>
+        <div class="note statusNote">Loading data status…</div>
+      </section>
+
+      <section id="kerangka-en">
+        <h2><span class="no">2</span>Three-pillar framework</h2>
+        <ul>
+          <li><span class="pd" style="background:var(--s-a)"></span><b>Pillar A · Real Activity.</b> The volume of economic activity: night-time lights and NO₂ from satellites, vehicle sales, cement, electricity.</li>
+          <li><span class="pd" style="background:var(--s-b)"></span><b>Pillar B · Purchasing Power.</b> Households' ability to spend: inflation, farmers' terms of trade, real wages, retail sales, online lending defaults, small deposits.</li>
+          <li><span class="pd" style="background:var(--s-c)"></span><b>Pillar C · Expectations.</b> The outlook: BI's Consumer Expectations Index, sentiment in public conversation (Continuum INDEF), Google searches for job vacancies, online loans and pawning.</li>
+        </ul>
+        <p>Pillars A and B form the <b>Current Conditions</b> sub-index; Pillar C forms the <b>Expectations</b> sub-index:</p>
+        <div class="eq"><span class="tag2">(1)</span><var>K</var><sub>t</sub> = <var>α</var>·<var>A</var><sub>t</sub> + (1 − <var>α</var>)·<var>B</var><sub>t</sub><br><var>IRED</var><sub>t</sub> = <var>ω</var>·<var>K</var><sub>t</sub> + (1 − <var>ω</var>)·<var>C</var><sub>t</sub></div>
+        <p class="bobotTeks">With the proposed weights <var>α</var> = 0.5 and <var>ω</var> = 0.6, the effective weight of each pillar in IRED is:</p>
+        <div class="wbar" role="img" aria-label="Effective pillar weights"></div>
+      </section>
+
+      <section id="komponen-en">
+        <h2><span class="no">3</span>Components</h2>
+        <p>The list below is read directly from the index configuration (<code>config/ired_spec.yaml</code>), so it always matches what the pipeline computes. <b>Direction</b> shows whether a rise in the component means improvement (↑) or deterioration (↓); components with direction ↓ are multiplied by −1 before being combined. <b>MVP</b> components are the minimum set for the first release.</p>
+        <div class="tblwrap"><table class="tKomp"><tbody><tr><td class="muted">Loading…</td></tr></tbody></table></div>
+        <p class="muted">Besides the components, NADI publishes <b>supporting</b> indicators (for example provincial and regency/city inflation, provincial farmers' terms of trade, poverty, unemployment, world commodity prices) in <a href="jelajah.html">Explore Data</a>. Supporting indicators do not enter the IRED calculation. Household consumption in GDP (quarterly) is used as a validation target and as the quarterly series in the DFM version.</p>
+      </section>
+
+      <section id="alur-en">
+        <h2><span class="no">4</span>Calculation flow</h2>
+        <p>The same Python pipeline runs automatically every time data are updated. Each stage writes its own output, so any stage can be rerun without fetching all the data again.</p>
+        <div class="flow">
+          <div><b>1. Fetch</b>Official web APIs (BPS, IMF), scheduled downloads (World Bank Pink Sheet, BI, OJK), satellites (NASA, GEE). Stored as dated <i>vintages</i>.</div>
+          <div><b>2. Preprocess</b>Seasonal and Lebaran (Eid al-Fitr) adjustment, satellite deweathering, transformation, direction alignment.</div>
+          <div><b>3. Pillar indices</b>A transparent version following The Conference Board; a Dynamic Factor Model as the comparison version.</div>
+          <div><b>4. Composite</b>Pillars combined with weights (1), normalised to 2019 = 100, component contributions.</div>
+          <div><b>5. Check and publish</b>Automatic checks, then a <i>pull request</i> that an analyst must approve before figures are published.</div>
+        </div>
+      </section>
+
+      <section id="praproses-en">
+        <h2><span class="no">5</span>Preprocessing</h2>
+        <h3>Seasonal adjustment and the Lebaran effect</h3>
+        <p>Monthly level series (for example farmers' terms of trade, sales, night-time lights) are seasonally adjusted before their changes are computed, because the transparent version uses month-on-month changes. The main method is <b>X-13ARIMA-SEATS</b> (U.S. Census Bureau) with a moving-holiday regressor for Eid al-Fitr. The regressor is the share of the 20 days before Eid al-Fitr that falls in each month, following the <i>genhol</i> pattern. If the X-13 binary is not available, the pipeline uses robust <b>STL</b> (Cleveland et al., 1990) on the log of the series after the Lebaran effect has been regressed out.</p>
+        <h3>Deweathering satellite data</h3>
+        <p>The Sentinel-5P tropospheric NO₂ column is strongly affected by weather (wind, temperature, radiation, boundary layer height). That influence is normalised with a random forest (Grange et al., 2018): NO₂ is modelled on ERA5 weather variables, calendar and trend; the predictions are then averaged over random samples of historical weather conditions for each region. The result is NO₂ under "average weather", which better reflects activity.</p>
+        <h3>Transformation and direction</h3>
+        <ul>
+          <li><b>Level series</b> (indices, sales, radiance): used as seasonally adjusted levels; the DFM version uses annual growth (<i>y-on-y</i>).</li>
+          <li><b>Rate series</b> (inflation, non-performing loan ratios): used as they are; the transparent version uses their differences.</li>
+          <li><b>Relative index series</b> (Google Trends, sentiment): used as levels.</li>
+          <li>Each component is multiplied by its direction (+1 or −1), so a rise always means improvement. For the DFM, components are then standardised (mean 0, standard deviation 1).</li>
+        </ul>
+      </section>
+
+      <section id="cb-en">
+        <h2><span class="no">6</span>Transparent version (following The Conference Board)</h2>
+        <p>The main public version follows The Conference Board's composite index method (2001), because every step can be replicated in a spreadsheet. For component <var>i</var> in month <var>t</var>:</p>
+        <div class="eq"><span class="tag2">(2)</span><var>r</var><sub><var>i</var>,<var>t</var></sub> = 200 · (<var>x</var><sub><var>i</var>,<var>t</var></sub> − <var>x</var><sub><var>i</var>,<var>t</var>−1</sub>) / (<var>x</var><sub><var>i</var>,<var>t</var></sub> + <var>x</var><sub><var>i</var>,<var>t</var>−1</sub>)&nbsp;&nbsp;for level series<br><var>r</var><sub><var>i</var>,<var>t</var></sub> = <var>x</var><sub><var>i</var>,<var>t</var></sub> − <var>x</var><sub><var>i</var>,<var>t</var>−1</sub>&nbsp;&nbsp;for rate series (percent)</div>
+        <p>The symmetric change (2) is bounded between −200 and 200 and treats rises and falls equally. More volatile components get a smaller weight, so that one noisy series does not dominate a pillar:</p>
+        <div class="eq"><span class="tag2">(3)</span><var>w</var><sub><var>i</var></sub> = (1/<var>σ</var><sub><var>i</var></sub>) / Σ<sub><var>j</var>∈<var>p</var></sub> (1/<var>σ</var><sub><var>j</var></sub>)</div>
+        <p>where <var>σ</var><sub><var>i</var></sub> is the standard deviation of <var>r</var><sub><var>i</var></sub> since January 2018. If a component has not been released for month <var>t</var>, its weight is redistributed among the pillar's available components. The change and level of pillar <var>p</var>:</p>
+        <div class="eq"><span class="tag2">(4)</span><var>c</var><sub><var>p</var>,<var>t</var></sub> = Σ<sub><var>i</var>∈<var>p</var></sub> <var>w</var><sub><var>i</var>,<var>t</var></sub> · <var>d</var><sub><var>i</var></sub> · <var>r</var><sub><var>i</var>,<var>t</var></sub><br><var>I</var><sub><var>p</var>,<var>t</var></sub> = <var>I</var><sub><var>p</var>,<var>t</var>−1</sub> · (200 + <var>c</var><sub><var>p</var>,<var>t</var></sub>) / (200 − <var>c</var><sub><var>p</var>,<var>t</var></sub>),&nbsp;&nbsp;<var>I</var><sub><var>p</var>,0</sub> = 100</div>
+        <p>where <var>d</var><sub><var>i</var></sub> ∈ {+1, −1} is the component's direction. The pillar level is then divided by its 2019 average and multiplied by 100. The term <var>w</var><sub><var>i</var>,<var>t</var></sub>·<var>d</var><sub><var>i</var></sub>·<var>r</var><sub><var>i</var>,<var>t</var></sub> is the component's <b>contribution</b> to the pillar's change, shown on the IRED Summary. A pillar is computed for month <var>t</var> when at least <span class="minKomp">1</span> of its components is available.</p>
+      </section>
+
+      <section id="dfm-en">
+        <h2><span class="no">7</span>Dynamic Factor Model version (comparison)</h2>
+        <p>The second version treats each pillar as a <b>latent factor</b> that drives its components. This mixed-frequency dynamic factor model is estimated with statsmodels' <code>DynamicFactorMQ</code> (EM algorithm and Kalman filter; Bańbura &amp; Modugno, 2014):</p>
+        <div class="eq"><span class="tag2">(5)</span><var>z</var><sub><var>i</var>,<var>t</var></sub> = <var>λ</var><sub><var>i</var></sub> · <var>f</var><sub><var>p</var>(<var>i</var>),<var>t</var></sub> + <var>e</var><sub><var>i</var>,<var>t</var></sub>,&nbsp;&nbsp;<var>f</var><sub><var>p</var>,<var>t</var></sub> = <var>φ</var><sub><var>p</var></sub> · <var>f</var><sub><var>p</var>,<var>t</var>−1</sub> + <var>η</var><sub><var>p</var>,<var>t</var></sub>,&nbsp;&nbsp;<var>e</var><sub><var>i</var>,<var>t</var></sub> ~ AR(1)</div>
+        <ul>
+          <li><b>Block restrictions:</b> each component loads only on its own pillar's factor (A, B or C).</li>
+          <li><b>Mixed frequency:</b> GDP household consumption growth (quarterly) is linked to the Purchasing Power factor through Mariano–Murasawa (2003) aggregation, so the monthly factor is "anchored" to the national accounts.</li>
+          <li><b>Missing data and ragged edges:</b> components not yet released are handled by the Kalman filter, without manual imputation.</li>
+          <li><b>Sign and scale:</b> the factor's sign is aligned with the average of its pillar's components. For display, the factor is scaled to 100 + 10 × (deviation from the 2019 average divided by the standard deviation). This scale is provisional and needs to be agreed by the team.</li>
+        </ul>
+        <p>The DFM version is used as a comparison and robustness check: when both versions move in the same direction, the signal is more convincing.</p>
+      </section>
+
+      <section id="komposit-en">
+        <h2><span class="no">8</span>IRED composite</h2>
+        <p>The pillars are combined with equation (1). If a pillar has no data for month <var>t</var>, the weights of the available pillars are <b>renormalised</b> so that they still sum to one. Therefore, while Pillars A and C are empty, IRED is mathematically equal to Pillar B; the dashboard flags this with a warning and hides the empty pillars.</p>
+        <p>How to read it: an IRED of 105 means household economic conditions are about 5% better than the 2019 average by this combined measure. The most informative parts are the <b>direction</b> of change and the <b>gap between pillars</b>, for example Real Activity rising while Purchasing Power falls.</p>
+      </section>
+
+      <section id="analisis-en">
+        <h2><span class="no">9</span>Projection and spatial analysis</h2>
+        <h3>6-month projection</h3>
+        <p>A <b>VAR</b> model on the monthly growth (log difference × 100) of pillars with more than 36 months of data; the lag length is chosen by AIC (maximum 4). If only one pillar is long enough, an <b>AR(2)</b> on that pillar is used. 68% uncertainty band (±1 standard deviation). The projection is the output of a simple statistical model, <b>not an official INDEF forecast</b>.</p>
+        <h3>Provincial clusters</h3>
+        <p>Provinces are grouped with <b>k-means</b> (4 clusters, standardised variables) on the 12-month averages of y-on-y inflation and farmers' terms of trade.</p>
+        <h3>Convergence across provinces</h3>
+        <ul>
+          <li><b>Sigma:</b> the standard deviation of log farmers' terms of trade across provinces each month, on the panel of provinces with complete data. A widening dispersion means divergence.</li>
+          <li><b>Beta:</b> OLS regression of the average annual growth of log farmers' terms of trade on its log in the initial year (Barro &amp; Sala-i-Martin, 1992). A negative coefficient means lagging provinces grow faster (convergence); a positive one means divergence.</li>
+        </ul>
+        <p class="muted">Note on interpretation: each province's farmers' terms of trade are based on 2018 = 100, so their dispersion shows differences in <i>changes</i> since 2018, not gaps in farmers' welfare levels.</p>
+      </section>
+
+      <section id="tatakelola-en">
+        <h2><span class="no">10</span>Data and governance</h2>
+        <ul>
+          <li><b>Access order:</b> official web API → scheduled file download → documented manual input. Each data row records its source, access path and retrieval date.</li>
+          <li><b>Vintages:</b> every fetch is stored with a date, so revisions to official data can be traced and <i>real-time</i> evaluation is possible.</li>
+          <li><b>Only data that may be redistributed</b> are published. Licensed data (for example CEIC) are only for internal testing and are not used in public releases.</li>
+          <li><b>Continuum INDEF big data</b> are processed and published only as aggregates, in line with Indonesia's Personal Data Protection Law.</li>
+          <li><b>Analyst approval:</b> new figures are published only through a <i>pull request</i> approved by an INDEF analyst, after automatic checks: an IRED change above 3 historical standard deviations, pillars without components, MVP components not yet available, components lagging more than 3 months, and use of licensed data.</li>
+          <li><b>Open format:</b> data per indicator in long format (<code>kode_wilayah, nama_wilayah, level, tahun, bulan, nilai, sumber, catatan</code>) with BPS region codes and ISO 3166, the same as the PANGEA dashboard. See <a href="jelajah.html">Explore Data</a>.</li>
+        </ul>
+      </section>
+
+      <section id="jadwal-en">
+        <h2><span class="no">11</span>Schedule and revisions</h2>
+        <ul>
+          <li>The pipeline fetches data automatically every day at 08:17 WIB (UTC+7) and recomputes IRED whenever a new monthly series arrives.</li>
+          <li>Official releases are planned once a month, around the 10th, after most of the previous month's data have been published.</li>
+          <li>Figures for earlier months can change when source data are revised, components arrive late, or the seasonal adjustment is updated. Revisions are recorded through vintages and the repository history.</li>
+        </ul>
+      </section>
+
+      <section id="batas-en">
+        <h2><span class="no">12</span>Current limitations</h2>
+        <ul>
+          <li>The pillar weights (<var>α</var>, <var>ω</var>) are still the Concept Note v0.1 proposals and have not been validated.</li>
+          <li>Pillar A (satellites, sales) and Pillar C (BI survey, Continuum, Google Trends) do not yet have automatically fetched data; until then IRED equals Pillar B.</li>
+          <li>Volatile food inflation is not available in the BPS Web API; the monthly real wages of farm and construction labourers stopped in 2020 and a replacement is being sought.</li>
+          <li>Before 2024, national y-on-y inflation is computed from a CPI spliced across base years (2018 = 100 to 2022 = 100) with official monthly inflation; from 2024 official BPS figures are used.</li>
+          <li>The Eid al-Fitr dates in the Lebaran regressor are still approximations and need to be checked against the official joint ministerial decree (SKB).</li>
+          <li>The display scale of the DFM version is provisional.</li>
+        </ul>
+      </section>
+
+      <section id="rujukan-en">
+        <h2><span class="no">13</span>References</h2>
+        <ol class="refs">
+          <li>INDEF (2026). <i>Concept Note Indeks Realitas Ekonomi dan Daya Beli (IRED), Draft v0.1</i>. Internal document, Center of Macroeconomics and Finance.</li>
+          <li>The Conference Board (2001). <i>Business Cycle Indicators Handbook</i>. New York: The Conference Board.</li>
+          <li>Bańbura, M., &amp; Modugno, M. (2014). Maximum likelihood estimation of factor models on datasets with arbitrary pattern of missing data. <i>Journal of Applied Econometrics</i>, 29(1), 133–160.</li>
+          <li>Mariano, R. S., &amp; Murasawa, Y. (2003). A new coincident index of business cycles based on monthly and quarterly series. <i>Journal of Applied Econometrics</i>, 18(4), 427–443.</li>
+          <li>Grange, S. K., Carslaw, D. C., Lewis, A. C., Boleti, E., &amp; Hueglin, C. (2018). Random forest meteorological normalisation models for Swiss PM<sub>10</sub> trend analysis. <i>Atmospheric Chemistry and Physics</i>, 18, 6223–6239.</li>
+          <li>Cleveland, R. B., Cleveland, W. S., McRae, J. E., &amp; Terpenning, I. (1990). STL: A seasonal-trend decomposition procedure based on loess. <i>Journal of Official Statistics</i>, 6(1), 3–73.</li>
+          <li>U.S. Census Bureau. <i>X-13ARIMA-SEATS Seasonal Adjustment Program</i>.</li>
+          <li>Barro, R. J., &amp; Sala-i-Martin, X. (1992). Convergence. <i>Journal of Political Economy</i>, 100(2), 223–251.</li>
+          <li>Mendez, C., Abdulah, R., Arvianto, &amp; Leiva, F. (2026). <i>Indonesia514</i>: administrative boundaries of 514 regencies/cities. MIT licence.</li>
+        </ol>
+        <p class="muted">The pipeline code, weight configuration and source catalogue are in the NADI repository. Questions about the methodology: Center of Macroeconomics and Finance, INDEF.</p>
+      </section>
+    </article>
   </div>
 </main>
 
 <footer style="margin-top:30px;background:var(--navy-900);color:#CFDBF2;font-size:12.5px"><div class="wrap" style="padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px">
-  <div><b style="color:#fff">NADI</b> · Center of Macroeconomics and Finance, INDEF. Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi.</div>
-  <div><a href="./" style="color:#fff">Ringkasan IRED</a> · <a href="jelajah.html" style="color:#fff">Jelajah Data</a> · <a href="sumber.html" style="color:#fff">Sumber Data</a></div></div></footer>
+  <div><b style="color:#fff">NADI</b> · Center of Macroeconomics and Finance, INDEF. <span data-l="id">Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi.</span><span data-l="en">Data processed by NADI–INDEF from their respective sources (listed with each indicator); rights to the data remain with the original publishers, and source data may be revised.</span></div>
+  <div><a href="./" style="color:#fff" data-en="IRED Summary">Ringkasan IRED</a> · <a href="jelajah.html" style="color:#fff" data-en="Explore Data">Jelajah Data</a> · <a href="sumber.html" style="color:#fff" data-en="Data Sources">Sumber Data</a></div></div></footer>
 
 <script>
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-const fmt = (v, d = 0) => Number(v).toLocaleString('id-ID', {minimumFractionDigits: d, maximumFractionDigits: d});
+const fmt = (v, d = 0) => Number(v).toLocaleString(LOC, {minimumFractionDigits: d, maximumFractionDigits: d});
 const PCOL = {A: '--s-a', B: '--s-b', C: '--s-c'};
-const TRANS = {pct_yoy: 'level → y-on-y (DFM)', pct_mom: 'level → m-to-m', rate: 'laju, apa adanya', level: 'level', gap_ma: 'selisih dari rata-rata bergerak'};
+const TRANS = EN ? {pct_yoy: 'level → y-on-y (DFM)', pct_mom: 'level → m-to-m', rate: 'rate, as is', level: 'level', gap_ma: 'gap from moving average'}
+  : {pct_yoy: 'level → y-on-y (DFM)', pct_mom: 'level → m-to-m', rate: 'laju, apa adanya', level: 'level', gap_ma: 'selisih dari rata-rata bergerak'};
+const PNAMA_EN = {A: 'Real Activity', B: 'Purchasing Power', C: 'Expectations'};
+// elemen dinamis ada di artikel Indonesia dan Inggris, jadi diisi lewat kelas
+const isi = (sel, f) => document.querySelectorAll(sel).forEach(f);
 function parseCSV(t) {
   const rows = []; let row = [], f = '', q = false;
   for (let i = 0; i < t.length; i++) { const c = t[i];
@@ -327,35 +480,41 @@ const get = async (u, kind) => { const r = await fetch(u); if (!r.ok) throw new 
 (async () => {
   const [spec, ind, latest] = await Promise.all([
     get('spesifikasi_ired.json').catch(() => null), get('data/indikator.csv', 'csv').catch(() => []), get('data/ired_latest.json').catch(() => null)]);
-  const tersedia = Object.fromEntries(ind.map(i => [i.kode, i.tersedia === 'ya']));
+  const tersedia = Object.fromEntries(ind.map(i => [i.kode, i.tersedia === 'ya'])), byKode = Object.fromEntries(ind.map(i => [i.kode, i]));
+  const pname = k => (EN && PNAMA_EN[k]) || spec.pilar[k].name;
   // status
-  const note = document.getElementById('statusNote');
-  if (!spec) note.textContent = 'Spesifikasi indeks belum dibangkitkan (python -m pipeline.run catalog).';
+  const setNote = html => isi('.statusNote', el => el.innerHTML = html);
+  if (!spec) setNote(T('Spesifikasi indeks belum dibangkitkan (python -m pipeline.run catalog).', 'The index specification has not been generated yet (python -m pipeline.run catalog).'));
   else {
     const per = {A: 0, B: 0, C: 0}, tot = {A: 0, B: 0, C: 0};
     spec.komponen.forEach(c => { tot[c.pilar]++; if (tersedia[c.series]) per[c.pilar]++; });
-    const pil = Object.entries(spec.pilar).map(([k, p]) => `Pilar ${k} ${per[k]}/${tot[k]}`).join(' · ');
-    note.innerHTML = ind.length
-      ? `<b>Status komponen yang sudah tayang:</b> ${pil}. ${latest?.periode ? `IRED terbaru: ${latest.periode}${latest.status_rilis ? ` (<b>${latest.status_rilis.label.toLowerCase()}, tidak untuk dikutip</b>)` : ''}. ` : ''}Pilar tanpa komponen belum dihitung dan bobotnya dibagi ulang ke pilar lain (lihat bagian 8).`
-      : `<b>Data belum diterbitkan.</b> Angka IRED tayang setelah pull request pembaruan data disetujui analis. Metodologi di halaman ini berlaku untuk semua rilis.`;
+    const pil = Object.entries(spec.pilar).map(([k, p]) => `${T('Pilar', 'Pillar')} ${k} ${per[k]}/${tot[k]}`).join(' · ');
+    const sim = latest?.status_rilis ? ` (<b>${gen(latest.status_rilis.label).toLowerCase()}, ${T('tidak untuk dikutip', 'not for citation')}</b>)` : '';
+    setNote(ind.length
+      ? T(`<b>Status komponen yang sudah tayang:</b> ${pil}. ${latest?.periode ? `IRED terbaru: ${latest.periode}${sim}. ` : ''}Pilar tanpa komponen belum dihitung dan bobotnya dibagi ulang ke pilar lain (lihat bagian 8).`,
+          `<b>Status of published components:</b> ${pil}. ${latest?.periode ? `Latest IRED: ${latest.periode}${sim}. ` : ''}Pillars without components are not computed and their weight is redistributed to the other pillars (see section 8).`)
+      : T(`<b>Data belum diterbitkan.</b> Angka IRED tayang setelah pull request pembaruan data disetujui analis. Metodologi di halaman ini berlaku untuk semua rilis.`,
+          `<b>Data not yet published.</b> IRED figures appear once the data-update pull request is approved by an analyst. The methodology on this page applies to all releases.`));
   }
   if (!spec) return;
   // bobot
   const a = spec.bobot.alpha, w = spec.bobot.omega_k, eff = {A: w * a, B: w * (1 - a), C: 1 - w};
-  document.getElementById('bobotTeks').innerHTML = `Dengan bobot usulan <var>α</var> = ${fmt(a, 1)} dan <var>ω</var> = ${fmt(w, 1)}, bobot efektif tiap pilar dalam IRED adalah:`;
-  document.getElementById('wbar').innerHTML = Object.entries(eff).map(([k, v]) =>
-    `<div${k === 'B' ? ' class="kuning"' : ''} style="flex:${v};background:${css(PCOL[k])}" title="Pilar ${k} ${spec.pilar[k].name}: ${fmt(v * 100)}%">${k} · ${spec.pilar[k].name} ${fmt(v * 100)}%</div>`).join('');
-  document.getElementById('wbar').setAttribute('aria-label', Object.entries(eff).map(([k, v]) => `Pilar ${k} ${fmt(v * 100)} persen`).join(', '));
-  document.getElementById('minKomp').textContent = spec.min_komponen_per_pilar;
+  isi('.bobotTeks', el => el.innerHTML = T(`Dengan bobot usulan <var>α</var> = ${fmt(a, 1)} dan <var>ω</var> = ${fmt(w, 1)}, bobot efektif tiap pilar dalam IRED adalah:`,
+    `With the proposed weights <var>α</var> = ${fmt(a, 1)} and <var>ω</var> = ${fmt(w, 1)}, the effective weight of each pillar in IRED is:`));
+  isi('article .wbar', el => { el.innerHTML = Object.entries(eff).map(([k, v]) =>
+    `<div${k === 'B' ? ' class="kuning"' : ''} style="flex:${v};background:${css(PCOL[k])}" title="${T('Pilar', 'Pillar')} ${k} ${pname(k)}: ${fmt(v * 100)}%">${k} · ${pname(k)} ${fmt(v * 100)}%</div>`).join('');
+    el.setAttribute('aria-label', Object.entries(eff).map(([k, v]) => `${T('Pilar', 'Pillar')} ${k} ${fmt(v * 100)} ${T('persen', 'percent')}`).join(', ')); });
+  isi('.minKomp', el => el.textContent = spec.min_komponen_per_pilar);
   // tabel komponen
-  const chip = c => tersedia[c.series] ? '<span class="chip ok">✓ tayang</span>'
-    : ({siap: '<span class="chip wait">siap, belum tertarik</span>', perlu_id: '<span class="chip wait">… perlu ID</span>', perlu_akses: '<span class="chip no">perlu akses</span>', manual: '<span class="chip no">manual</span>'})[c.status] || `<span class="chip no">${c.status}</span>`;
-  let html = '<thead><tr><th>Komponen</th><th>Arah</th><th>Perlakuan</th><th>Musiman</th><th>MVP</th><th>Sumber</th><th>Status</th></tr></thead><tbody>';
+  const chip = c => tersedia[c.series] ? `<span class="chip ok">${T('✓ tayang', '✓ published')}</span>`
+    : ({siap: `<span class="chip wait">${T('siap, belum tertarik', 'ready, not yet fetched')}</span>`, perlu_id: `<span class="chip wait">${T('… perlu ID', '… needs ID')}</span>`, perlu_akses: `<span class="chip no">${T('perlu akses', 'needs access')}</span>`, manual: '<span class="chip no">manual</span>'})[c.status] || `<span class="chip no">${c.status}</span>`;
+  const ya = T('ya', 'yes'), nmC = c => (EN && byKode[c.series]?.nama_en) || c.nama, srcC = c => (EN && byKode[c.series]?.sumber_en) || c.sumber;
+  let html = `<thead><tr><th>${T('Komponen', 'Component')}</th><th>${T('Arah', 'Direction')}</th><th>${T('Perlakuan', 'Treatment')}</th><th>${T('Musiman', 'Seasonal')}</th><th>MVP</th><th>${T('Sumber', 'Source')}</th><th>Status</th></tr></thead><tbody>`;
   for (const [k, p] of Object.entries(spec.pilar)) {
-    html += `<tr class="grp"><td colspan="7"><span class="pd" style="background:${css(PCOL[k])}"></span>Pilar ${k} · ${p.name}</td></tr>`;
-    html += spec.komponen.filter(c => c.pilar === k).map(c => `<tr><td>${c.nama}</td><td title="${c.arah > 0 ? 'kenaikan = membaik' : 'kenaikan = memburuk'}">${c.arah > 0 ? '↑' : '↓'}</td><td>${TRANS[c.transformasi] || c.transformasi}${c.jendela_bulan ? ` ${c.jendela_bulan} bulan` : ''}</td><td>${c.penyesuaian_musiman ? 'ya' : '–'}</td><td>${c.mvp ? 'ya' : '–'}</td><td>${c.sumber}</td><td>${chip(c)}</td></tr>`).join('');
+    html += `<tr class="grp"><td colspan="7"><span class="pd" style="background:${css(PCOL[k])}"></span>${T('Pilar', 'Pillar')} ${k} · ${pname(k)}</td></tr>`;
+    html += spec.komponen.filter(c => c.pilar === k).map(c => `<tr><td>${nmC(c)}</td><td title="${c.arah > 0 ? T('kenaikan = membaik', 'rise = improvement') : T('kenaikan = memburuk', 'rise = deterioration')}">${c.arah > 0 ? '↑' : '↓'}</td><td>${TRANS[c.transformasi] || c.transformasi}${c.jendela_bulan ? ` ${c.jendela_bulan} ${T('bulan', 'months')}` : ''}</td><td>${c.penyesuaian_musiman ? ya : '–'}</td><td>${c.mvp ? ya : '–'}</td><td>${srcC(c)}</td><td>${chip(c)}</td></tr>`).join('');
   }
-  document.getElementById('tKomp').innerHTML = html + '</tbody>';
+  isi('.tKomp', el => el.innerHTML = html + '</tbody>');
 })();
 
 // sorot daftar isi sesuai bagian yang sedang dibaca

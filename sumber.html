@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-title-en="Data Sources – NADI | INDEF">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sumber Data – NADI | INDEF</title>
 <meta name="robots" content="noindex">
+<script src="i18n.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -70,21 +71,21 @@ nav.main a:hover,nav.main a[aria-current=page]{background:rgba(255,255,255,.14);
     <div class="top">
       <a class="brand" href="./"><div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30"><path d="M2 17h6l3-8 5 15 3-9 2 2h7" fill="none" stroke="#0B3B8C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="19" r="2.6" fill="#FFFF00" stroke="#0B3B8C" stroke-width="1"/></svg></div>
         <div><div class="t1">NADI</div><div class="t2">Center of Macroeconomics and Finance · INDEF</div></div></a>
-      <nav class="main" aria-label="Navigasi utama"><a href="./">Ringkasan IRED</a><a href="jelajah.html">Jelajah Data</a><a href="sumber.html" aria-current="page">Sumber Data</a><a href="metodologi.html">Metodologi</a></nav>
+      <nav class="main" data-nav aria-label="Navigasi utama" data-en-aria-label="Main navigation"><a href="./" data-en="IRED Summary">Ringkasan IRED</a><a href="jelajah.html" data-en="Explore Data">Jelajah Data</a><a href="sumber.html" aria-current="page" data-en="Data Sources">Sumber Data</a><a href="metodologi.html" data-en="Methodology">Metodologi</a></nav>
     </div>
-    <div class="headline" style="padding-bottom:40px"><h1>Status Sumber Data</h1><p>Daftar seluruh indikator NADI: sumber, frekuensi, pilar IRED, dan apakah datanya sudah tayang. Angka baru tayang hanya lewat pull request yang disetujui analis.</p></div>
+    <div class="headline" style="padding-bottom:40px"><h1 data-en="Data Source Status">Status Sumber Data</h1><p data-en="All NADI indicators: source, frequency, IRED pillar, and whether the data are already published. New figures are published only through a pull request approved by an analyst.">Daftar seluruh indikator NADI: sumber, frekuensi, pilar IRED, dan apakah datanya sudah tayang. Angka baru tayang hanya lewat pull request yang disetujui analis.</p></div>
   </div>
 </header>
 
 <main class="wrap">
   <div class="ringkas" id="ringkas"></div>
-  <nav class="loncat" id="loncat" aria-label="Kelompok indikator"></nav>
-  <div id="srcs"><div class="empty">Memuat katalog indikator.</div></div>
+  <nav class="loncat" id="loncat" aria-label="Kelompok indikator" data-en-aria-label="Indicator groups"></nav>
+  <div id="srcs"><div class="empty" data-en="Loading the indicator catalogue.">Memuat katalog indikator.</div></div>
 </main>
 
 <footer style="margin-top:30px;background:var(--navy-900);color:#CFDBF2;font-size:12.5px"><div class="wrap" style="padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px">
-  <div><b style="color:#fff">NADI</b> · Center of Macroeconomics and Finance, INDEF. Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi.</div>
-  <div><a href="./" style="color:#fff">Ringkasan IRED</a> · <a href="jelajah.html" style="color:#fff">Jelajah Data</a> · <a href="metodologi.html" style="color:#fff">Metodologi</a></div></div></footer>
+  <div><b style="color:#fff">NADI</b> · Center of Macroeconomics and Finance, INDEF. <span data-l="id">Data diolah NADI–INDEF dari sumber masing-masing (tercantum di tiap indikator); hak atas data tetap pada penerbit aslinya, dan data sumber dapat direvisi.</span><span data-l="en">Data processed by NADI–INDEF from their respective sources (listed with each indicator); rights to the data remain with the original publishers, and source data may be revised.</span></div>
+  <div><a href="./" style="color:#fff" data-en="IRED Summary">Ringkasan IRED</a> · <a href="jelajah.html" style="color:#fff" data-en="Explore Data">Jelajah Data</a> · <a href="metodologi.html" style="color:#fff" data-en="Methodology">Metodologi</a></div></div></footer>
 
 <script>
 function parseCSV(t) {
@@ -104,21 +105,22 @@ const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, 
   const box = document.getElementById('srcs');
   let IND;
   try { const r = await fetch('data/indikator.csv', {cache: 'no-cache'}); if (r.status === 404) IND = []; else if (!r.ok) throw 0; else IND = parseCSV(await r.text()); }
-  catch { box.innerHTML = '<div class="empty">Katalog indikator gagal dimuat. Muat ulang halaman.</div>'; return; }
-  if (!IND.length) { box.innerHTML = '<div class="empty">Katalog indikator belum diterbitkan.</div>'; return; }
-  const chip = i => i.tersedia === 'ya' ? ['good', '✓ tayang'] : ({siap: ['warn', '◐ belum tertarik'], perlu_id: ['warn', '… perlu ID'], perlu_akses: ['crit', '! perlu akses'], manual: ['idle', '✎ manual']})[i.status] || ['idle', i.status || '–'];
+  catch { box.innerHTML = `<div class="empty">${T('Katalog indikator gagal dimuat. Muat ulang halaman.', 'The indicator catalogue failed to load. Please reload the page.')}</div>`; return; }
+  if (!IND.length) { box.innerHTML = `<div class="empty">${T('Katalog indikator belum diterbitkan.', 'The indicator catalogue has not been published yet.')}</div>`; return; }
+  const chip = i => i.tersedia === 'ya' ? ['good', T('✓ tayang', '✓ published')] : ({siap: ['warn', T('◐ belum tertarik', '◐ not yet fetched')], perlu_id: ['warn', T('… perlu ID', '… needs ID')], perlu_akses: ['crit', T('! perlu akses', '! needs access')], manual: ['idle', '✎ manual']})[i.status] || ['idle', i.status || '–'];
   const n = IND.filter(i => i.tersedia === 'ya').length, ired = IND.filter(i => /^[ABC] ·/.test(i.pilar)), iredOk = ired.filter(i => i.tersedia === 'ya').length;
   const akses = IND.filter(i => i.tersedia !== 'ya').length;
   document.getElementById('ringkas').innerHTML = [
-    ['Indikator tayang', `${n} dari ${IND.length}`], ['Komponen IRED berisi data', `${iredOk} dari ${ired.length}`],
-    ['Belum tersedia', akses], ['Kelompok data', new Set(IND.map(i => i.kelompok)).size]]
+    [T('Indikator tayang', 'Indicators published'), `${n} ${T('dari', 'of')} ${IND.length}`], [T('Komponen IRED berisi data', 'IRED components with data'), `${iredOk} ${T('dari', 'of')} ${ired.length}`],
+    [T('Belum tersedia', 'Not yet available'), akses], [T('Kelompok data', 'Data groups'), new Set(IND.map(i => i.kelompok)).size]]
     .map(([l, v]) => `<div><div class="l">${l}</div><div class="v">${v}</div></div>`).join('');
   const groups = {}; IND.forEach(i => (groups[i.kelompok] ??= []).push(i));
-  document.getElementById('loncat').innerHTML = Object.keys(groups).map(g => `<a href="#${slug(g)}">${esc(g)}</a>`).join('');
+  const gNama = g => tr(groups[g][0], 'kelompok');  // kelompok dikelompokkan dengan teks Indonesia, ditampilkan sesuai bahasa
+  document.getElementById('loncat').innerHTML = Object.keys(groups).map(g => `<a href="#${slug(g)}">${esc(gNama(g))}</a>`).join('');
   box.innerHTML = Object.entries(groups).map(([g, list]) => { const k = list.filter(i => i.tersedia === 'ya').length;
-    return `<section class="kel" id="${slug(g)}"><h2>${esc(g)} <span>${k} dari ${list.length} tayang</span></h2><div class="srcs">` + list.map(i => { const [c, t] = chip(i);
-      return `<div class="src"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><span class="n">${esc(i.nama)}</span><span class="chip ${c}">${t}</span></div>
-        <div class="m">${esc(i.sumber)} · ${esc(i.frekuensi)}${i.pilar ? ' · ' + esc(i.pilar) : ''}</div>${i.catatan ? `<div class="m">${esc(i.catatan)}</div>` : ''}</div>`; }).join('') + '</div></section>'; }).join('');
+    return `<section class="kel" id="${slug(g)}"><h2>${esc(gNama(g))} <span>${T(`${k} dari ${list.length} tayang`, `${k} of ${list.length} published`)}</span></h2><div class="srcs">` + list.map(i => { const [c, t] = chip(i);
+      return `<div class="src"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><span class="n">${esc(tr(i, 'nama'))}</span><span class="chip ${c}">${t}</span></div>
+        <div class="m">${esc(tr(i, 'sumber'))} · ${esc(tr(i, 'frekuensi'))}${i.pilar ? ' · ' + esc(tr(i, 'pilar')) : ''}</div>${i.catatan ? `<div class="m">${esc(tr(i, 'catatan'))}</div>` : ''}</div>`; }).join('') + '</div></section>'; }).join('');
 })();
 </script>
 </body>
