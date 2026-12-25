@@ -184,7 +184,7 @@ article li{margin:3px 0}
         <h2><span class="no">4</span>Alur perhitungan</h2>
         <p>Pipeline Python yang sama dijalankan otomatis setiap kali data diperbarui. Setiap tahap menulis keluarannya sendiri, sehingga tahap mana pun bisa diulang tanpa menarik ulang semua data.</p>
         <div class="flow">
-          <div><b>1. Tarik</b>Web API resmi (BPS, IMF), unduhan terjadwal (World Bank Pink Sheet, BI, OJK), satelit (NASA, GEE). Disimpan sebagai <i>vintage</i> bertanggal.</div>
+          <div><b>1. Tarik</b>Web API resmi (BPS, IMF, OECD, World Bank), unduhan berkas dan portal data (BI, OJK, DJPK Kemenkeu, AISI, World Bank Pink Sheet), Google Trends, satelit (NO₂ TROPOMI dari KNMI TEMIS; cahaya malam NASA Black Marble menyusul). Disimpan sebagai <i>vintage</i> bertanggal.</div>
           <div><b>2. Praproses</b>Penyesuaian musiman dan efek Lebaran, deweathering satelit, transformasi, penyelarasan arah.</div>
           <div><b>3. Indeks pilar</b>Versi transparan ala The Conference Board; versi pembanding Dynamic Factor Model.</div>
           <div><b>4. Komposit</b>Penggabungan pilar dengan bobot (1), normalisasi 2019 = 100, kontribusi komponen.</div>
@@ -197,12 +197,12 @@ article li{margin:3px 0}
         <h3>Penyesuaian musiman dan efek Lebaran</h3>
         <p>Seri level bulanan (misalnya NTP, penjualan, cahaya malam) disesuaikan musiman sebelum dihitung perubahannya, karena versi transparan memakai perubahan bulan ke bulan. Metode utama adalah <b>X-13ARIMA-SEATS</b> (U.S. Census Bureau) dengan regresor hari raya bergerak untuk Idul Fitri. Regresor itu adalah porsi 20 hari menjelang Idul Fitri yang jatuh di setiap bulan, mengikuti pola <i>genhol</i>. Bila binari X-13 tidak tersedia, pipeline memakai <b>STL</b> robust (Cleveland dkk., 1990) atas log seri setelah efek Lebaran diregresikan keluar.</p>
         <h3>Deweathering data satelit</h3>
-        <p>Kolom NO₂ troposferik Sentinel-5P sangat dipengaruhi cuaca (angin, suhu, radiasi, tinggi lapisan batas). Pengaruh itu dinormalkan dengan random forest (Grange dkk., 2018): NO₂ dimodelkan atas variabel cuaca ERA5, kalender dan tren; lalu prediksi dirata-ratakan atas sampel acak kondisi cuaca historis per wilayah. Hasilnya adalah NO₂ pada "cuaca rata-rata", yang lebih mencerminkan aktivitas.</p>
+        <p>Kolom NO₂ troposferik Sentinel-5P sangat dipengaruhi cuaca (angin, suhu, radiasi, tinggi lapisan batas). Pengaruh itu dinormalkan dengan random forest (Grange dkk., 2018): NO₂ dimodelkan atas variabel cuaca ERA5, kalender dan tren; lalu prediksi dirata-ratakan atas sampel acak kondisi cuaca historis per wilayah. Hasilnya adalah NO₂ pada "cuaca rata-rata", yang lebih mencerminkan aktivitas. Langkah ini belum berjalan: seri NO₂ yang tayang sekarang (KNMI TEMIS, rata-rata bulanan kota dan provinsi) belum dikoreksi cuaca dan belum masuk IRED.</p>
         <h3>Transformasi dan arah</h3>
         <ul>
           <li><b>Seri level</b> (indeks, penjualan, radiansi): dipakai sebagai level terkoreksi musim; versi DFM memakai pertumbuhan tahunan (<i>y-on-y</i>).</li>
           <li><b>Seri laju</b> (inflasi, rasio kredit macet): dipakai apa adanya; versi transparan memakai selisihnya.</li>
-          <li><b>Seri indeks relatif</b> (Google Trends, sentimen): dipakai sebagai level.</li>
+          <li><b>Seri indeks relatif:</b> sentimen dipakai sebagai level. Google Trends dipakai sebagai penyimpangan (%) dari rata-rata 24 bulan sebelumnya, supaya penurunan jangka panjang karena pergeseran istilah pencarian (misalnya "loker", "pindar") tidak terbaca sebagai perubahan ekspektasi; versi transparan memakai selisih bulanan penyimpangan itu.</li>
           <li>Setiap komponen dikalikan arahnya (+1 atau −1), sehingga kenaikan selalu berarti membaik. Untuk DFM, komponen lalu distandardisasi (rata-rata 0, simpangan baku 1).</li>
         </ul>
       </section>
@@ -233,14 +233,14 @@ article li{margin:3px 0}
 
       <section id="komposit">
         <h2><span class="no">8</span>Komposit IRED</h2>
-        <p>Pilar digabung dengan persamaan (1). Bila sebuah pilar belum punya data pada bulan <var>t</var>, bobot pilar yang tersedia <b>dinormalisasi ulang</b> agar tetap berjumlah satu. Karena itu, selama pilar A dan C belum terisi, IRED secara matematis sama dengan Pilar B; dashboard menandai keadaan ini dengan peringatan dan menyembunyikan pilar yang kosong.</p>
+        <p>Pilar digabung dengan persamaan (1). Bila sebuah pilar belum punya data pada bulan <var>t</var>, bobot pilar yang tersedia <b>dinormalisasi ulang</b> agar tetap berjumlah satu. Pilar yang kosong ditandai dengan peringatan dan disembunyikan di dashboard. Saat ini ketiga pilar sudah berisi data, tetapi belum semua komponennya (lihat tabel di bagian 3 dan bagian 12), sehingga IRED ditayangkan sebagai <b>simulasi</b> yang tidak untuk dikutip.</p>
         <p>Cara membaca: IRED 105 berarti kondisi ekonomi rumah tangga sekitar 5% lebih baik daripada rata-rata 2019 menurut ukuran gabungan ini. Yang paling informatif adalah <b>arah</b> perubahan dan <b>selisih antarpilar</b>, misalnya Aktivitas Riil naik sementara Daya Beli turun.</p>
       </section>
 
       <section id="analisis">
         <h2><span class="no">9</span>Proyeksi dan analisis spasial</h2>
         <h3>Proyeksi 6 bulan</h3>
-        <p>Model <b>VAR</b> atas pertumbuhan bulanan (selisih log × 100) pilar-pilar yang punya lebih dari 36 bulan data; panjang lag dipilih dengan AIC (maksimum 4). Bila baru satu pilar yang cukup panjang, dipakai <b>AR(2)</b> atas pilar itu. Pita ketidakpastian 68% (±1 simpangan baku). Proyeksi adalah keluaran model statistik sederhana, <b>bukan prakiraan resmi INDEF</b>.</p>
+        <p>Model <b>VAR</b> atas pertumbuhan bulanan (selisih log × 100) pilar-pilar yang punya lebih dari 36 bulan data; panjang lag dipilih dengan AIC (maksimum 4). Proyeksi IRED dirangkai dari proyeksi pilar dengan bobot persamaan (1). Bila baru satu pilar yang cukup panjang, dipakai <b>AR(2)</b> atas pilar itu. Pita ketidakpastian 68% berasal dari simulasi 5.000 jalur: residual model ditarik ulang (<i>bootstrap</i>) per bulan sehingga korelasi antarpilar terjaga, jalur pertumbuhan diakumulasi menjadi level, lalu batas pita adalah kuantil 16% dan 84% jalur pada tiap bulan. Proyeksi adalah keluaran model statistik sederhana, <b>bukan prakiraan resmi INDEF</b>.</p>
         <h3>Klaster provinsi</h3>
         <p>Provinsi dikelompokkan dengan <b>k-means</b> (4 klaster, variabel distandardisasi) berdasarkan rata-rata 12 bulan terakhir inflasi y-on-y dan NTP.</p>
         <h3>Konvergensi antarprovinsi</h3>
@@ -266,7 +266,7 @@ article li{margin:3px 0}
       <section id="jadwal">
         <h2><span class="no">11</span>Jadwal dan revisi</h2>
         <ul>
-          <li>Pipeline menarik data secara otomatis setiap hari pukul 08.17 WIB, dan menghitung ulang IRED setiap kali ada seri bulanan baru.</li>
+          <li>Pembaruan otomatis dijadwalkan setiap hari pukul 08.17 WIB dan akan mengajukan data baru sebagai <i>pull request</i>. Selama pengaturannya belum selesai, pipeline dijalankan tim secara manual; IRED dihitung ulang setiap kali ada seri bulanan baru.</li>
           <li>Rilis resmi direncanakan sekali sebulan, sekitar tanggal 10, setelah sebagian besar data bulan sebelumnya terbit.</li>
           <li>Angka bulan-bulan sebelumnya bisa berubah bila data sumber direvisi, komponen terlambat masuk, atau penyesuaian musiman diperbarui. Revisi dicatat lewat vintage dan riwayat repositori.</li>
         </ul>
@@ -276,8 +276,11 @@ article li{margin:3px 0}
         <h2><span class="no">12</span>Keterbatasan saat ini</h2>
         <ul id="batasList">
           <li>Bobot pilar (<var>α</var>, <var>ω</var>) masih usulan Concept Note v0.1 dan belum divalidasi.</li>
-          <li>Pilar A (satelit, penjualan) dan Pilar C (survei BI, Continuum, Google Trends) belum punya data yang tertarik otomatis; selama itu IRED sama dengan Pilar B.</li>
-          <li>Inflasi komponen bergejolak tidak tersedia di Web API BPS; upah riil buruh tani dan bangunan bulanan berhenti di 2020 dan sedang dicari penggantinya.</li>
+          <li>Komponen IRED belum lengkap, sehingga angkanya ditayangkan sebagai simulasi. Pilar A baru berisi penjualan sepeda motor (AISI); cahaya malam, NO₂ terkoreksi cuaca, penjualan mobil, semen dan listrik belum masuk. Pilar C berisi Indeks Ekspektasi Konsumen BI dan tiga seri Google Trends; sentimen Continuum belum masuk.</li>
+          <li>Nilai Google Trends berasal dari sampel Google yang sedikit berubah di setiap unduhan, dan pilihan kata kunci serta arahnya masih ditinjau.</li>
+          <li>Upah riil buruh tani dan bangunan bulanan tidak dirilis lagi oleh BPS sejak 2020. Upah bersih buruh pertanian dan konstruksi dari Sakernas (semesteran) tersedia sebagai indikator pendukung dan sedang dikaji sebagai penggantinya.</li>
+          <li>Inflasi komponen bergejolak sebelum 2024 dirangkai dari inflasi bulanan tabel statis BPS; sejak 2024 dihitung dari indeks resmi.</li>
+          <li>NO₂ TROPOMI (indikator pendukung) naik tajam sejak Maret 2026 di banyak provinsi, termasuk wilayah tanpa kebakaran; belum dipastikan apakah ini perubahan nyata atau akibat pembaruan pengolahan data satelit.</li>
           <li>Sebelum 2024, inflasi nasional y-on-y dihitung dari IHK yang disambung lintas tahun dasar (2018 = 100 ke 2022 = 100) dengan inflasi bulanan resmi; sejak 2024 memakai angka resmi BPS.</li>
           <li>Tanggal Idul Fitri dalam regresor Lebaran masih perkiraan dan perlu dicocokkan dengan SKB resmi.</li>
           <li>Skala tampilan versi DFM bersifat sementara.</li>
@@ -332,7 +335,7 @@ article li{margin:3px 0}
         <h2><span class="no">4</span>Calculation flow</h2>
         <p>The same Python pipeline runs automatically every time data are updated. Each stage writes its own output, so any stage can be rerun without fetching all the data again.</p>
         <div class="flow">
-          <div><b>1. Fetch</b>Official web APIs (BPS, IMF), scheduled downloads (World Bank Pink Sheet, BI, OJK), satellites (NASA, GEE). Stored as dated <i>vintages</i>.</div>
+          <div><b>1. Fetch</b>Official web APIs (BPS, IMF, OECD, World Bank), file downloads and data portals (BI, OJK, DJPK of the Ministry of Finance, AISI, World Bank Pink Sheet), Google Trends, satellites (TROPOMI NO₂ from KNMI TEMIS; NASA Black Marble night-time lights to follow). Stored as dated <i>vintages</i>.</div>
           <div><b>2. Preprocess</b>Seasonal and Lebaran (Eid al-Fitr) adjustment, satellite deweathering, transformation, direction alignment.</div>
           <div><b>3. Pillar indices</b>A transparent version following The Conference Board; a Dynamic Factor Model as the comparison version.</div>
           <div><b>4. Composite</b>Pillars combined with weights (1), normalised to 2019 = 100, component contributions.</div>
@@ -345,12 +348,12 @@ article li{margin:3px 0}
         <h3>Seasonal adjustment and the Lebaran effect</h3>
         <p>Monthly level series (for example farmers' terms of trade, sales, night-time lights) are seasonally adjusted before their changes are computed, because the transparent version uses month-on-month changes. The main method is <b>X-13ARIMA-SEATS</b> (U.S. Census Bureau) with a moving-holiday regressor for Eid al-Fitr. The regressor is the share of the 20 days before Eid al-Fitr that falls in each month, following the <i>genhol</i> pattern. If the X-13 binary is not available, the pipeline uses robust <b>STL</b> (Cleveland et al., 1990) on the log of the series after the Lebaran effect has been regressed out.</p>
         <h3>Deweathering satellite data</h3>
-        <p>The Sentinel-5P tropospheric NO₂ column is strongly affected by weather (wind, temperature, radiation, boundary layer height). That influence is normalised with a random forest (Grange et al., 2018): NO₂ is modelled on ERA5 weather variables, calendar and trend; the predictions are then averaged over random samples of historical weather conditions for each region. The result is NO₂ under "average weather", which better reflects activity.</p>
+        <p>The Sentinel-5P tropospheric NO₂ column is strongly affected by weather (wind, temperature, radiation, boundary layer height). That influence is normalised with a random forest (Grange et al., 2018): NO₂ is modelled on ERA5 weather variables, calendar and trend; the predictions are then averaged over random samples of historical weather conditions for each region. The result is NO₂ under "average weather", which better reflects activity. This step is not yet running: the NO₂ series published now (KNMI TEMIS, monthly city and provincial averages) are not weather-corrected and are not yet part of IRED.</p>
         <h3>Transformation and direction</h3>
         <ul>
           <li><b>Level series</b> (indices, sales, radiance): used as seasonally adjusted levels; the DFM version uses annual growth (<i>y-on-y</i>).</li>
           <li><b>Rate series</b> (inflation, non-performing loan ratios): used as they are; the transparent version uses their differences.</li>
-          <li><b>Relative index series</b> (Google Trends, sentiment): used as levels.</li>
+          <li><b>Relative index series:</b> sentiment is used as a level. Google Trends is used as the deviation (%) from its average over the previous 24 months, so that long-run declines caused by shifting search terms (for example "loker", "pindar") are not read as changes in expectations; the transparent version uses the monthly difference of that deviation.</li>
           <li>Each component is multiplied by its direction (+1 or −1), so a rise always means improvement. For the DFM, components are then standardised (mean 0, standard deviation 1).</li>
         </ul>
       </section>
@@ -381,14 +384,14 @@ article li{margin:3px 0}
 
       <section id="komposit-en">
         <h2><span class="no">8</span>IRED composite</h2>
-        <p>The pillars are combined with equation (1). If a pillar has no data for month <var>t</var>, the weights of the available pillars are <b>renormalised</b> so that they still sum to one. Therefore, while Pillars A and C are empty, IRED is mathematically equal to Pillar B; the dashboard flags this with a warning and hides the empty pillars.</p>
+        <p>The pillars are combined with equation (1). If a pillar has no data for month <var>t</var>, the weights of the available pillars are <b>renormalised</b> so that they still sum to one. Empty pillars are flagged with a warning and hidden on the dashboard. All three pillars now contain data, but not all of their components do (see the table in section 3 and section 12), so IRED is published as a <b>simulation</b> that is not for citation.</p>
         <p>How to read it: an IRED of 105 means household economic conditions are about 5% better than the 2019 average by this combined measure. The most informative parts are the <b>direction</b> of change and the <b>gap between pillars</b>, for example Real Activity rising while Purchasing Power falls.</p>
       </section>
 
       <section id="analisis-en">
         <h2><span class="no">9</span>Projection and spatial analysis</h2>
         <h3>6-month projection</h3>
-        <p>A <b>VAR</b> model on the monthly growth (log difference × 100) of pillars with more than 36 months of data; the lag length is chosen by AIC (maximum 4). If only one pillar is long enough, an <b>AR(2)</b> on that pillar is used. 68% uncertainty band (±1 standard deviation). The projection is the output of a simple statistical model, <b>not an official INDEF forecast</b>.</p>
+        <p>A <b>VAR</b> model on the monthly growth (log difference × 100) of pillars with more than 36 months of data; the lag length is chosen by AIC (maximum 4). The IRED projection is assembled from the pillar projections with the weights in equation (1). If only one pillar is long enough, an <b>AR(2)</b> on that pillar is used. The 68% uncertainty band comes from simulating 5,000 paths: the model residuals are resampled (<i>bootstrap</i>) month by month so that the correlation between pillars is preserved, growth paths are accumulated into levels, and the band limits are the 16th and 84th percentiles of the paths in each month. The projection is the output of a simple statistical model, <b>not an official INDEF forecast</b>.</p>
         <h3>Provincial clusters</h3>
         <p>Provinces are grouped with <b>k-means</b> (4 clusters, standardised variables) on the 12-month averages of y-on-y inflation and farmers' terms of trade.</p>
         <h3>Convergence across provinces</h3>
@@ -414,7 +417,7 @@ article li{margin:3px 0}
       <section id="jadwal-en">
         <h2><span class="no">11</span>Schedule and revisions</h2>
         <ul>
-          <li>The pipeline fetches data automatically every day at 08:17 WIB (UTC+7) and recomputes IRED whenever a new monthly series arrives.</li>
+          <li>An automatic update is scheduled every day at 08:17 WIB (UTC+7) and will submit new data as a <i>pull request</i>. Until its setup is complete, the team runs the pipeline manually; IRED is recomputed whenever a new monthly series arrives.</li>
           <li>Official releases are planned once a month, around the 10th, after most of the previous month's data have been published.</li>
           <li>Figures for earlier months can change when source data are revised, components arrive late, or the seasonal adjustment is updated. Revisions are recorded through vintages and the repository history.</li>
         </ul>
@@ -424,8 +427,11 @@ article li{margin:3px 0}
         <h2><span class="no">12</span>Current limitations</h2>
         <ul>
           <li>The pillar weights (<var>α</var>, <var>ω</var>) are still the Concept Note v0.1 proposals and have not been validated.</li>
-          <li>Pillar A (satellites, sales) and Pillar C (BI survey, Continuum, Google Trends) do not yet have automatically fetched data; until then IRED equals Pillar B.</li>
-          <li>Volatile food inflation is not available in the BPS Web API; the monthly real wages of farm and construction labourers stopped in 2020 and a replacement is being sought.</li>
+          <li>The IRED components are incomplete, so the figures are published as a simulation. Pillar A so far contains only motorcycle sales (AISI); night-time lights, weather-corrected NO₂, car sales, cement and electricity are not yet included. Pillar C contains BI's Consumer Expectations Index and three Google Trends series; Continuum sentiment is not yet included.</li>
+          <li>Google Trends values come from a Google sample that changes slightly with each download, and the choice of keywords and their direction is still under review.</li>
+          <li>BPS has not released the monthly real wages of farm and construction labourers since 2020. Net wages of agricultural and construction employees from Sakernas (half-yearly) are available as supporting indicators and are being assessed as a replacement.</li>
+          <li>Before 2024, volatile food inflation is chained from monthly inflation in a BPS static table; from 2024 it is computed from the official index.</li>
+          <li>TROPOMI NO₂ (a supporting indicator) has risen sharply since March 2026 in many provinces, including areas without fires; it is not yet clear whether this is a real change or the result of updated satellite data processing.</li>
           <li>Before 2024, national y-on-y inflation is computed from a CPI spliced across base years (2018 = 100 to 2022 = 100) with official monthly inflation; from 2024 official BPS figures are used.</li>
           <li>The Eid al-Fitr dates in the Lebaran regressor are still approximations and need to be checked against the official joint ministerial decree (SKB).</li>
           <li>The display scale of the DFM version is provisional.</li>
