@@ -19,6 +19,26 @@ inflasi_restoran_yoy,negara,1,71,2021-01,2026-11,2026-12-23,"BPS, WebAPI BPS var
 inflasi_perawatan_pribadi_yoy,negara,1,71,2021-01,2026-11,2026-12-23,"BPS, WebAPI BPS var 1916 + 2260, disambung NADI; diolah NADI: y-on-y dari indeks kelompok 2018=100 s.d. 2023, diambil 2026-12-23",12
 inflasi_makanan_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-23,"BPS, WebAPI BPS var 2305; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-23",117
 inflasi_makanan_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-23,"BPS, WebAPI BPS var 2250, diambil 2026-12-23",439
+inflasi_pakaian_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2306; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_pakaian_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2251, diambil 2026-12-25",440
+inflasi_perumahan_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2313; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_perumahan_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2252, diambil 2026-12-25",441
+inflasi_perlengkapan_rt_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2314; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_perlengkapan_rt_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2253, diambil 2026-12-25",440
+inflasi_kesehatan_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2315; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_kesehatan_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2254, diambil 2026-12-25",440
+inflasi_transportasi_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2317; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_transportasi_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2255, diambil 2026-12-25",440
+inflasi_infokom_keuangan_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2318; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_infokom_keuangan_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2256, diambil 2026-12-25",442
+inflasi_rekreasi_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2319; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_rekreasi_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2257, diambil 2026-12-25",440
+inflasi_pendidikan_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2320; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_pendidikan_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2258, diambil 2026-12-25",439
+inflasi_restoran_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2321; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_restoran_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2259, diambil 2026-12-25",439
+inflasi_perawatan_pribadi_provinsi,provinsi,38,874,2025-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2322; diolah NADI: y-on-y dari indeks kelompok 2022=100, diambil 2026-12-25",117
+inflasi_perawatan_pribadi_kabkota,kabkota,150,5250,2024-01,2026-11,2026-12-25,"BPS, WebAPI BPS var 2260, diambil 2026-12-25",441
 pdb_konsumsi_rt_yoy,negara,1,67,2010-01,2026-07,2026-12-19,"BPS, WebAPI BPS var 108, diambil 2026-12-19",6
 no2_kota,negara,1,103,2018-05,2026-11,2026-12-21,"KNMI TEMIS (TROPOMI, Copernicus Sentinel-5P), TROPOMI monthly-mean tropospheric NO2 v1.0 (www.temis.nl/airpollution/no2col/no2month_tropomi.php), grid 0,125 derajat; diolah NADI: rata-rata 98 kota (sel 0,125 derajat di dalam batas kota + setengah sel), terbobot cos lintang, batas wilayah Indonesia514 (config/arsip/no2_arsip.csv). We acknowledge the free use of tropospheric NO2 column data from the TROPOMI sensor from www.temis.nl; Boersma et al. (2004) doi:10.1029/2003JD003962; mengandung data Copernicus Sentinel-5P, diambil 2026-12-21",60
 no2_provinsi,provinsi,38,3914,2018-05,2026-11,2026-12-21,"KNMI TEMIS (TROPOMI, Copernicus Sentinel-5P), TROPOMI monthly-mean tropospheric NO2 v1.0 (www.temis.nl/airpollution/no2col/no2month_tropomi.php), grid 0,125 derajat; diolah NADI: rata-rata per provinsi, terbobot cos lintang, batas wilayah Indonesia514 (config/arsip/no2_arsip.csv). We acknowledge the free use of tropospheric NO2 column data from the TROPOMI sensor from www.temis.nl; Boersma et al. (2004) doi:10.1029/2003JD003962; mengandung data Copernicus Sentinel-5P, diambil 2026-12-21",2087
@@ -162,8 +182,8 @@ dunia_konsumsi_rt,negara,10,260,2000,2025,2026-12-19,"World Bank WDI (NE.CON.PRV
 dunia_suku_bunga_kebijakan,negara,6,1187,2010-01,2026-10,2026-12-22,"International Monetary Fund, Monetary and Financial Statistics (MFS), Interest Rate, seri MFS166_RT_PT_A_PT.M, https://api.imf.org/external/sdmx/2.1/data/MFS_IR, diambil 2026-12-22",250
 dunia_kurs_usd_yoy,negara,10,2024,2010-01,2026-11,2026-12-23,"International Monetary Fund, Exchange Rates (ER), seri XDC_USD.PA_RT.M, https://api.imf.org/external/sdmx/2.1/data/ER; diolah NADI: pertumbuhan y-on-y, diambil 2026-12-23",416
 dunia_suku_bunga_kredit,negara,6,1130,2010-01,2026-10,2026-12-22,"International Monetary Fund, Monetary and Financial Statistics (MFS), Interest Rate, seri MFS162_RT_PT_A_PT.M, https://api.imf.org/external/sdmx/2.1/data/MFS_IR, diambil 2026-12-22",239
-dunia_inflasi_bulanan,negara,10,1996,2010-01,2026-11,2026-12-23,"International Monetary Fund, Consumer Price Index (CPI), seri CPI._T.YOY_PCH_PA_PT.M, https://api.imf.org/external/sdmx/2.1/data/CPI, diambil 2026-12-23",374
-dunia_kredit_swasta_yoy,negara,7,1313,2010-01,2026-10,2026-12-23,"International Monetary Fund, Monetary and Financial Statistics (MFS), Depository Corporations, seri DCORP_A_ACO_PS.XDC.M, https://api.imf.org/external/sdmx/2.1/data/MFS_DC; diolah NADI: pertumbuhan y-on-y, diambil 2026-12-23",339
+dunia_inflasi_bulanan,negara,10,1998,2010-01,2026-11,2026-12-25,"International Monetary Fund, Consumer Price Index (CPI), seri CPI._T.YOY_PCH_PA_PT.M, https://api.imf.org/external/sdmx/2.1/data/CPI, diambil 2026-12-25",374
+dunia_kredit_swasta_yoy,negara,7,1315,2010-01,2026-10,2026-12-25,"International Monetary Fund, Monetary and Financial Statistics (MFS), Depository Corporations, seri DCORP_A_ACO_PS.XDC.M, https://api.imf.org/external/sdmx/2.1/data/MFS_DC; diolah NADI: pertumbuhan y-on-y, diambil 2026-12-25",339
 dunia_cadangan_devisa,negara,10,2018,2010-01,2026-11,2026-12-20,"International Monetary Fund, International Liquidity (IL), seri TRGMV_REVS.USD.M, https://api.imf.org/external/sdmx/2.1/data/IL; diolah NADI: dikonversi ke miliar, diambil 2026-12-20",441
 dunia_npl_bank,negara,8,482,2010-01,2026-07,2026-12-23,"International Monetary Fund, Financial Soundness Indicators (FSI), Balance Sheet, Income Statement and Memorandum Series, seri S12CFSI.NPF4_XDC+GF4_A_XDC.Q, https://api.imf.org/external/sdmx/2.1/data/FSIBSIS; diolah NADI: rasio NPF4_XDC / GF4_A_XDC x 100, diambil 2026-12-23",153
 dunia_kredit_swasta_pdb,negara,10,235,2000,2025,2026-12-19,"World Bank WDI (FS.AST.PRVT.GD.ZS), World Bank WDI FS.AST.PRVT.GD.ZS, diambil 2026-12-19",29
