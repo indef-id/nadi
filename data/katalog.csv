@@ -194,7 +194,7 @@ dunia_utang_pemerintah,negara,10,260,2000,2025,2026-12-20,"International Monetar
 dunia_saldo_fiskal,negara,10,259,2000,2025,2026-12-20,"International Monetary Fund, World Economic Outlook database, indikator GGXCNL_NGDP, https://www.imf.org/external/datamapper/GGXCNL_NGDP, diambil 2026-12-20",48
 dunia_transaksi_berjalan,negara,10,260,2000,2025,2026-12-20,"International Monetary Fund, World Economic Outlook database, indikator BCA_NGDPD, https://www.imf.org/external/datamapper/BCA_NGDPD, diambil 2026-12-20",47
 dunia_remitansi,negara,9,213,2000,2025,2026-12-19,"World Bank WDI (BX.TRF.PWKR.DT.GD.ZS), World Bank WDI BX.TRF.PWKR.DT.GD.ZS, diambil 2026-12-19",28
-dunia_konsumsi_rt_perkapita,negara,10,259,2000,2025,2026-12-19,"World Bank WDI (NE.CON.PRVT.PC.KD.ZG), World Bank WDI NE.CON.PRVT.PC.KD.ZG, diambil 2026-12-19",34
+dunia_konsumsi_rt_perkapita,negara,10,260,2000,2025,2026-12-26,"World Bank WDI (NE.CON.PRVT.PC.KD.ZG), World Bank WDI NE.CON.PRVT.PC.KD.ZG, diambil 2026-12-26",34
 dunia_gni_ppp,negara,10,260,2000,2025,2026-12-19,"World Bank WDI (NY.GNP.PCAP.PP.CD), World Bank WDI NY.GNP.PCAP.PP.CD, diambil 2026-12-19",32
 dunia_kemiskinan_300,negara,9,134,2000,2025,2026-12-19,"World Bank WDI (SI.POV.DDAY), World Bank WDI SI.POV.DDAY, diambil 2026-12-19",14
 dunia_gini,negara,9,134,2000,2025,2026-12-19,"World Bank WDI (SI.POV.GINI), World Bank WDI SI.POV.GINI, diambil 2026-12-19",15
